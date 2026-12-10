@@ -1,0 +1,7 @@
+{
+  "name": "family-english",
+  "private": true,
+  "type": "module",
+  "description": "No dependencies. Optional: `node tests/run.mjs` runs the logic tests.",
+  "scripts": { "test": "node tests/run.mjs" }
+}

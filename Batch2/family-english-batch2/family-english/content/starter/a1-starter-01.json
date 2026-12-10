@@ -1,0 +1,511 @@
+{
+ "schema": "family-english-vocab",
+ "schemaVersion": 1,
+ "packId": "a1-starter-01",
+ "level": "A1",
+ "title": {
+  "en": "A1 starter words",
+  "ar": "كلمات البداية A1"
+ },
+ "sets": [
+  {
+   "setId": "a1-starter-01-set1",
+   "title": {
+    "en": "Everyday words",
+    "ar": "كلمات كل يوم"
+   },
+   "entries": [
+    {
+     "id": "a1-water",
+     "level": "A1",
+     "headword": "water",
+     "pos": "noun",
+     "sense": "the clear liquid we drink",
+     "ar": "مية",
+     "arAlt": [
+      "ماء",
+      "ميه",
+      "مياه"
+     ],
+     "enAlt": [],
+     "example": "Can I have some water, please?",
+     "exampleAr": "ممكن شوية مية لو سمحت؟",
+     "pron": {
+      "ipa": "/ˈwɔːtə/",
+      "cueAr": "ووتَر"
+     },
+     "tags": [
+      "food",
+      "home"
+     ]
+    },
+    {
+     "id": "a1-bread",
+     "level": "A1",
+     "headword": "bread",
+     "pos": "noun",
+     "sense": "food made from flour and baked",
+     "ar": "عيش",
+     "arAlt": [
+      "خبز",
+      "عيش بلدي"
+     ],
+     "enAlt": [],
+     "example": "We buy fresh bread every morning.",
+     "exampleAr": "بنشتري عيش طازة كل يوم الصبح.",
+     "pron": {
+      "ipa": "/bred/",
+      "cueAr": "بريد"
+     },
+     "tags": [
+      "food"
+     ]
+    },
+    {
+     "id": "a1-house",
+     "level": "A1",
+     "headword": "house",
+     "pos": "noun",
+     "sense": "a building where a family lives",
+     "ar": "بيت",
+     "arAlt": [
+      "منزل",
+      "دار"
+     ],
+     "enAlt": [
+      "home"
+     ],
+     "example": "Our house is near the school.",
+     "exampleAr": "بيتنا قريب من المدرسة.",
+     "pron": {
+      "ipa": "/haʊs/",
+      "cueAr": "هاوس"
+     },
+     "tags": [
+      "home"
+     ]
+    },
+    {
+     "id": "a1-family",
+     "level": "A1",
+     "headword": "family",
+     "pos": "noun",
+     "sense": "parents, children and relatives",
+     "ar": "عيلة",
+     "arAlt": [
+      "عائلة",
+      "أسرة",
+      "عيله"
+     ],
+     "enAlt": [],
+     "example": "My family eats dinner together.",
+     "exampleAr": "عيلتي بتتعشى مع بعض.",
+     "pron": {
+      "ipa": "/ˈfæməli/",
+      "cueAr": "فامِلي"
+     },
+     "tags": [
+      "people"
+     ]
+    },
+    {
+     "id": "a1-friend",
+     "level": "A1",
+     "headword": "friend",
+     "pos": "noun",
+     "sense": "a person you like and know well",
+     "ar": "صاحب",
+     "arAlt": [
+      "صديق",
+      "صاحبة",
+      "صديقة",
+      "صاحبه"
+     ],
+     "enAlt": [
+      "mate"
+     ],
+     "example": "She is my best friend.",
+     "exampleAr": "هي أعز صاحبة ليا.",
+     "pron": {
+      "ipa": "/frend/",
+      "cueAr": "فريند"
+     },
+     "tags": [
+      "people"
+     ]
+    },
+    {
+     "id": "a1-work-v",
+     "level": "A1",
+     "headword": "work",
+     "pos": "verb",
+     "sense": "to do a job",
+     "ar": "يشتغل",
+     "arAlt": [
+      "يعمل",
+      "اشتغل",
+      "شغل",
+      "بيشتغل"
+     ],
+     "enAlt": [
+      "to work",
+      "job"
+     ],
+     "example": "I work in an office.",
+     "exampleAr": "أنا بشتغل في مكتب.",
+     "pron": {
+      "ipa": "/wɜːk/",
+      "cueAr": "وِرك"
+     },
+     "tags": [
+      "work"
+     ]
+    },
+    {
+     "id": "a1-eat",
+     "level": "A1",
+     "headword": "eat",
+     "pos": "verb",
+     "sense": "to put food in your mouth and swallow it",
+     "ar": "ياكل",
+     "arAlt": [
+      "يأكل",
+      "أكل",
+      "كل",
+      "بياكل"
+     ],
+     "enAlt": [
+      "to eat",
+      "have"
+     ],
+     "example": "We eat rice on Fridays.",
+     "exampleAr": "بناكل رز يوم الجمعة.",
+     "pron": {
+      "ipa": "/iːt/",
+      "cueAr": "إيت"
+     },
+     "tags": [
+      "food"
+     ]
+    },
+    {
+     "id": "a1-drink",
+     "level": "A1",
+     "headword": "drink",
+     "pos": "verb",
+     "sense": "to take liquid into your mouth",
+     "ar": "يشرب",
+     "arAlt": [
+      "شرب",
+      "اشرب",
+      "بيشرب"
+     ],
+     "enAlt": [
+      "to drink",
+      "have"
+     ],
+     "example": "Drink some water.",
+     "exampleAr": "اشرب شوية مية.",
+     "pron": {
+      "ipa": "/drɪŋk/",
+      "cueAr": "درينك"
+     },
+     "tags": [
+      "food"
+     ]
+    },
+    {
+     "id": "a1-go",
+     "level": "A1",
+     "headword": "go",
+     "pos": "verb",
+     "sense": "to move to another place",
+     "ar": "يروح",
+     "arAlt": [
+      "يذهب",
+      "راح",
+      "روح",
+      "بيروح"
+     ],
+     "enAlt": [
+      "to go"
+     ],
+     "example": "Let's go to the park.",
+     "exampleAr": "يلا نروح الجنينة.",
+     "pron": {
+      "ipa": "/ɡəʊ/",
+      "cueAr": "جو"
+     },
+     "tags": [
+      "daily"
+     ]
+    },
+    {
+     "id": "a1-big",
+     "level": "A1",
+     "headword": "big",
+     "pos": "adjective",
+     "sense": "large in size",
+     "ar": "كبير",
+     "arAlt": [
+      "ضخم",
+      "كبيره"
+     ],
+     "enAlt": [
+      "large"
+     ],
+     "example": "That is a big car.",
+     "exampleAr": "دي عربية كبيرة.",
+     "pron": {
+      "ipa": "/bɪɡ/",
+      "cueAr": "بيج"
+     },
+     "tags": [
+      "describe"
+     ]
+    },
+    {
+     "id": "a1-small",
+     "level": "A1",
+     "headword": "small",
+     "pos": "adjective",
+     "sense": "little in size",
+     "ar": "صغير",
+     "arAlt": [
+      "صغيّر",
+      "صغيره"
+     ],
+     "enAlt": [
+      "little"
+     ],
+     "example": "The cat is small.",
+     "exampleAr": "القطة صغيرة.",
+     "pron": {
+      "ipa": "/smɔːl/",
+      "cueAr": "سمول"
+     },
+     "tags": [
+      "describe"
+     ]
+    },
+    {
+     "id": "a1-happy",
+     "level": "A1",
+     "headword": "happy",
+     "pos": "adjective",
+     "sense": "feeling good and pleased",
+     "ar": "مبسوط",
+     "arAlt": [
+      "سعيد",
+      "فرحان",
+      "مبسوطه"
+     ],
+     "enAlt": [
+      "glad"
+     ],
+     "example": "I'm happy today.",
+     "exampleAr": "أنا مبسوط النهارده.",
+     "pron": {
+      "ipa": "/ˈhæpi/",
+      "cueAr": "هابي",
+      "tip": "It's P, not B: hap-py."
+     },
+     "tags": [
+      "feelings"
+     ]
+    },
+    {
+     "id": "a1-tired",
+     "level": "A1",
+     "headword": "tired",
+     "pos": "adjective",
+     "sense": "needing rest or sleep",
+     "ar": "تعبان",
+     "arAlt": [
+      "متعب",
+      "تعبانه",
+      "مرهق"
+     ],
+     "enAlt": [],
+     "example": "Dad is tired after work.",
+     "exampleAr": "بابا تعبان بعد الشغل.",
+     "pron": {
+      "ipa": "/ˈtaɪəd/",
+      "cueAr": "تايرد"
+     },
+     "tags": [
+      "feelings"
+     ]
+    },
+    {
+     "id": "a1-today",
+     "level": "A1",
+     "headword": "today",
+     "pos": "adverb",
+     "sense": "on this day",
+     "ar": "النهارده",
+     "arAlt": [
+      "اليوم",
+      "النهاردة",
+      "انهارده"
+     ],
+     "enAlt": [],
+     "example": "It's hot today.",
+     "exampleAr": "الجو حر النهارده.",
+     "pron": {
+      "ipa": "/təˈdeɪ/",
+      "cueAr": "تُداي"
+     },
+     "tags": [
+      "time"
+     ]
+    },
+    {
+     "id": "a1-tomorrow",
+     "level": "A1",
+     "headword": "tomorrow",
+     "pos": "adverb",
+     "sense": "on the day after today",
+     "ar": "بكرة",
+     "arAlt": [
+      "بكره",
+      "غدا",
+      "غداً",
+      "بكرا"
+     ],
+     "enAlt": [],
+     "example": "See you tomorrow!",
+     "exampleAr": "أشوفك بكرة!",
+     "pron": {
+      "ipa": "/təˈmɒrəʊ/",
+      "cueAr": "تُمورو"
+     },
+     "tags": [
+      "time"
+     ]
+    },
+    {
+     "id": "a1-morning",
+     "level": "A1",
+     "headword": "morning",
+     "pos": "noun",
+     "sense": "the early part of the day",
+     "ar": "الصبح",
+     "arAlt": [
+      "صباح",
+      "الصباح",
+      "صبح"
+     ],
+     "enAlt": [],
+     "example": "Good morning, everyone!",
+     "exampleAr": "صباح الخير يا جماعة!",
+     "pron": {
+      "ipa": "/ˈmɔːnɪŋ/",
+      "cueAr": "مورنينج"
+     },
+     "tags": [
+      "time"
+     ]
+    },
+    {
+     "id": "a1-school",
+     "level": "A1",
+     "headword": "school",
+     "pos": "noun",
+     "sense": "a place where children learn",
+     "ar": "مدرسة",
+     "arAlt": [
+      "مدرسه"
+     ],
+     "enAlt": [],
+     "example": "He walks to school.",
+     "exampleAr": "هو بيروح المدرسة مشي.",
+     "pron": {
+      "ipa": "/skuːl/",
+      "cueAr": "سكول"
+     },
+     "tags": [
+      "places"
+     ]
+    },
+    {
+     "id": "a1-car",
+     "level": "A1",
+     "headword": "car",
+     "pos": "noun",
+     "sense": "a vehicle with four wheels",
+     "ar": "عربية",
+     "arAlt": [
+      "سيارة",
+      "عربيه",
+      "سياره"
+     ],
+     "enAlt": [],
+     "example": "Our car is white.",
+     "exampleAr": "عربيتنا بيضا.",
+     "pron": {
+      "ipa": "/kɑː/",
+      "cueAr": "كار"
+     },
+     "tags": [
+      "places"
+     ]
+    },
+    {
+     "id": "a1-please",
+     "level": "A1",
+     "headword": "please",
+     "pos": "adverb",
+     "sense": "a polite word when you ask for something",
+     "ar": "لو سمحت",
+     "arAlt": [
+      "من فضلك",
+      "لو سمحتي",
+      "بعد اذنك"
+     ],
+     "enAlt": [
+      "pls"
+     ],
+     "example": "Close the door, please.",
+     "exampleAr": "اقفل الباب لو سمحت.",
+     "pron": {
+      "ipa": "/pliːz/",
+      "cueAr": "بليز",
+      "tip": "It's P, not B: please."
+     },
+     "tags": [
+      "polite"
+     ]
+    },
+    {
+     "id": "a1-thank-you",
+     "level": "A1",
+     "headword": "thank you",
+     "pos": "phrase",
+     "sense": "words you say when someone helps you",
+     "ar": "شكراً",
+     "arAlt": [
+      "شكرا",
+      "متشكر",
+      "متشكرة",
+      "شكرًا"
+     ],
+     "enAlt": [
+      "thanks",
+      "thank you very much"
+     ],
+     "example": "Thank you for your help.",
+     "exampleAr": "شكراً على مساعدتك.",
+     "pron": {
+      "ipa": "/ˈθæŋk juː/",
+      "cueAr": "ثانك يو",
+      "tip": "Put your tongue between your teeth for “th”."
+     },
+     "tags": [
+      "polite"
+     ]
+    }
+   ]
+  }
+ ]
+}
