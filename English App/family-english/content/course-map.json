@@ -1,0 +1,1754 @@
+{
+"schema": "family-english-course-map",
+"schemaVersion": 1,
+"areas": [
+{
+"id": "grammar",
+"icon": "🧩",
+"title": {
+"en": "Grammar",
+"ar": "القواعد"
+},
+"tips": [
+{
+"en": "Learn a structure, then use it about your own life — five true sentences beat fifty exercises.",
+"ar": "اتعلم القاعدة وبعدين استخدمها في حياتك — خمس جمل حقيقية عنك أحسن من خمسين تمرين."
+},
+{
+"en": "Notice grammar in everything you read or hear: copy good sentences into your notes.",
+"ar": "خد بالك من القواعد في أي حاجة بتقراها أو بتسمعها: انقل الجمل الحلوة في نوتة."
+},
+{
+"en": "Arabic speakers often drop “be” and articles, and mix up present simple and continuous — check these three in your own writing.",
+"ar": "المتكلم بالعربي غالباً بينسى be والـ articles وبيلخبط بين المضارع البسيط والمستمر — راجع التلاتة دول في كتابتك."
+}
+],
+"topics": [
+{
+"id": "grammar-001",
+"level": "A1",
+"title": {
+"en": "The verb “be” (am, is, are)",
+"ar": "فعل be (am, is, are)"
+},
+"status": "ready",
+"link": "#/lesson?u=a1-u01&s=be"
+},
+{
+"id": "grammar-002",
+"level": "A1",
+"title": {
+"en": "Subject and object pronouns",
+"ar": "ضماير الفاعل والمفعول"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-pronouns"
+},
+{
+"id": "grammar-003",
+"level": "A1",
+"title": {
+"en": "Possessives: my, your, ’s, mine",
+"ar": "الملكية: my و your و ’s و mine"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-possessives"
+},
+{
+"id": "grammar-004",
+"level": "A1",
+"title": {
+"en": "this, that, these, those",
+"ar": "this و that و these و those"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-this-that"
+},
+{
+"id": "grammar-005",
+"level": "A1",
+"title": {
+"en": "a, an, the (and no article)",
+"ar": "a و an و the"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-articles"
+},
+{
+"id": "grammar-006",
+"level": "A1",
+"title": {
+"en": "Plural nouns (regular, irregular, uncountable)",
+"ar": "جمع الأسماء"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-plurals"
+},
+{
+"id": "grammar-007",
+"level": "A1",
+"title": {
+"en": "there is / there are",
+"ar": "there is / there are"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-there-is"
+},
+{
+"id": "grammar-008",
+"level": "A1",
+"title": {
+"en": "have / have got",
+"ar": "have / have got"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-have-got"
+},
+{
+"id": "grammar-009",
+"level": "A1",
+"title": {
+"en": "Present simple",
+"ar": "المضارع البسيط"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-present-simple"
+},
+{
+"id": "grammar-010",
+"level": "A1",
+"title": {
+"en": "Adverbs of frequency",
+"ar": "ظروف التكرار"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-frequency"
+},
+{
+"id": "grammar-011",
+"level": "A1",
+"title": {
+"en": "Present continuous",
+"ar": "المضارع المستمر"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-present-continuous"
+},
+{
+"id": "grammar-012",
+"level": "A1",
+"title": {
+"en": "can / can’t",
+"ar": "can / can’t"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-can"
+},
+{
+"id": "grammar-013",
+"level": "A1",
+"title": {
+"en": "Imperatives",
+"ar": "الأمر"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-imperatives"
+},
+{
+"id": "grammar-014",
+"level": "A1",
+"title": {
+"en": "Question words",
+"ar": "أدوات الاستفهام"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-question-words"
+},
+{
+"id": "grammar-015",
+"level": "A1",
+"title": {
+"en": "Prepositions of place",
+"ar": "حروف الجر للمكان"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-prepositions-place"
+},
+{
+"id": "grammar-016",
+"level": "A1",
+"title": {
+"en": "in / on / at for time",
+"ar": "in / on / at للوقت"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-time-prepositions"
+},
+{
+"id": "grammar-017",
+"level": "A1",
+"title": {
+"en": "Countable and uncountable; some / any",
+"ar": "المعدود وغير المعدود؛ some / any"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-some-any"
+},
+{
+"id": "grammar-018",
+"level": "A1",
+"title": {
+"en": "like / love / hate + -ing",
+"ar": "like / love / hate + -ing"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-like-ing"
+},
+{
+"id": "grammar-019",
+"level": "A1",
+"title": {
+"en": "Past simple of “be”",
+"ar": "ماضي be"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-past-be"
+},
+{
+"id": "grammar-020",
+"level": "A1",
+"title": {
+"en": "Past simple: regular verbs",
+"ar": "الماضي البسيط: الأفعال المنتظمة"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-past-regular"
+},
+{
+"id": "grammar-021",
+"level": "A1",
+"title": {
+"en": "Past simple: irregular verbs",
+"ar": "الماضي البسيط: الأفعال الشاذة"
+},
+"status": "ready",
+"link": "#/topic?id=g-a1-past-irregular"
+},
+{
+"id": "grammar-022",
+"level": "A2",
+"title": {
+"en": "Past continuous",
+"ar": "الماضي المستمر"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-past-continuous"
+},
+{
+"id": "grammar-023",
+"level": "A2",
+"title": {
+"en": "Present perfect (ever, never, just, already, yet)",
+"ar": "المضارع التام"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-present-perfect"
+},
+{
+"id": "grammar-024",
+"level": "A2",
+"title": {
+"en": "Comparatives and superlatives",
+"ar": "المقارنة والتفضيل"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-comparatives"
+},
+{
+"id": "grammar-025",
+"level": "A2",
+"title": {
+"en": "Future: going to and will",
+"ar": "المستقبل: going to و will"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-future"
+},
+{
+"id": "grammar-026",
+"level": "A2",
+"title": {
+"en": "much, many, a lot of, a few, a little",
+"ar": "much و many و a lot of"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-quantifiers"
+},
+{
+"id": "grammar-027",
+"level": "A2",
+"title": {
+"en": "Adverbs of manner",
+"ar": "ظروف الطريقة"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-adverbs-manner"
+},
+{
+"id": "grammar-028",
+"level": "A2",
+"title": {
+"en": "should, must, have to",
+"ar": "should و must و have to"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-should-must"
+},
+{
+"id": "grammar-029",
+"level": "A2",
+"title": {
+"en": "Subject and object questions",
+"ar": "أسئلة الفاعل والمفعول"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-subject-questions"
+},
+{
+"id": "grammar-030",
+"level": "A2",
+"title": {
+"en": "Possessive pronouns (mine, yours…)",
+"ar": "ضماير الملكية"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-possessive-pronouns"
+},
+{
+"id": "grammar-031",
+"level": "A2",
+"title": {
+"en": "too and enough",
+"ar": "too و enough"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-too-enough"
+},
+{
+"id": "grammar-032",
+"level": "A2",
+"title": {
+"en": "First conditional",
+"ar": "الحالة الشرطية الأولى"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-first-conditional"
+},
+{
+"id": "grammar-033",
+"level": "A2",
+"title": {
+"en": "Infinitive of purpose",
+"ar": "to للغرض"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-purpose"
+},
+{
+"id": "grammar-034",
+"level": "A2",
+"title": {
+"en": "used to",
+"ar": "used to"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-used-to"
+},
+{
+"id": "grammar-035",
+"level": "A2",
+"title": {
+"en": "Relative clauses: who, which, that",
+"ar": "الجمل الموصولة: who و which و that"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-relative-clauses"
+},
+{
+"id": "grammar-036",
+"level": "A2",
+"title": {
+"en": "Prepositions of movement",
+"ar": "حروف الجر للحركة"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-prepositions-movement"
+},
+{
+"id": "grammar-037",
+"level": "A2",
+"title": {
+"en": "Phrasal verbs: the basics",
+"ar": "الأفعال المركبة: الأساسيات"
+},
+"status": "ready",
+"link": "#/topic?id=g-a2-phrasal-verbs"
+},
+{
+"id": "grammar-038",
+"level": "B1",
+"title": {
+"en": "Present perfect continuous",
+"ar": "المضارع التام المستمر"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-perfect-continuous"
+},
+{
+"id": "grammar-039",
+"level": "B1",
+"title": {
+"en": "Present perfect vs past simple",
+"ar": "المضارع التام مقابل الماضي البسيط"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-perfect-vs-past"
+},
+{
+"id": "grammar-040",
+"level": "B1",
+"title": {
+"en": "Past perfect",
+"ar": "الماضي التام"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-past-perfect"
+},
+{
+"id": "grammar-041",
+"level": "B1",
+"title": {
+"en": "Future arrangements: present continuous",
+"ar": "ترتيبات المستقبل بالمضارع المستمر"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-future-arrangements"
+},
+{
+"id": "grammar-042",
+"level": "B1",
+"title": {
+"en": "Zero and second conditionals",
+"ar": "الحالة الصفرية والثانية"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-conditionals"
+},
+{
+"id": "grammar-043",
+"level": "B1",
+"title": {
+"en": "Passive voice: present and past",
+"ar": "المبني للمجهول: مضارع وماضي"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-passive"
+},
+{
+"id": "grammar-044",
+"level": "B1",
+"title": {
+"en": "Reported speech: statements and questions",
+"ar": "الكلام المنقول"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-reported-speech"
+},
+{
+"id": "grammar-045",
+"level": "B1",
+"title": {
+"en": "Modals of deduction: must, might, can’t",
+"ar": "أفعال الاستنتاج"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-deduction"
+},
+{
+"id": "grammar-046",
+"level": "B1",
+"title": {
+"en": "Question tags",
+"ar": "الأسئلة الذيلية"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-question-tags"
+},
+{
+"id": "grammar-047",
+"level": "B1",
+"title": {
+"en": "so / such",
+"ar": "so و such"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-so-such"
+},
+{
+"id": "grammar-048",
+"level": "B1",
+"title": {
+"en": "Verb + -ing or to + verb",
+"ar": "فعل + ing أو to + فعل"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-verb-patterns"
+},
+{
+"id": "grammar-049",
+"level": "B1",
+"title": {
+"en": "all, both, either, neither, none",
+"ar": "all و both و either و neither و none"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-all-both-either"
+},
+{
+"id": "grammar-050",
+"level": "B1",
+"title": {
+"en": "Articles: the full rules",
+"ar": "أدوات التعريف والنكرة: القواعد الكاملة"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-articles"
+},
+{
+"id": "grammar-051",
+"level": "B1",
+"title": {
+"en": "Indirect questions",
+"ar": "الأسئلة غير المباشرة"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-indirect-questions"
+},
+{
+"id": "grammar-052",
+"level": "B1",
+"title": {
+"en": "wish (present)",
+"ar": "wish للحاضر"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-wish"
+},
+{
+"id": "grammar-053",
+"level": "B1",
+"title": {
+"en": "be used to / get used to",
+"ar": "be used to و get used to"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-used-to"
+},
+{
+"id": "grammar-054",
+"level": "B1",
+"title": {
+"en": "make, let, allow",
+"ar": "make و let و allow"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-make-let-allow"
+},
+{
+"id": "grammar-055",
+"level": "B1",
+"title": {
+"en": "Reflexive pronouns",
+"ar": "الضماير الانعكاسية"
+},
+"status": "ready",
+"link": "#/topic?id=g-b1-reflexive"
+},
+{
+"id": "grammar-056",
+"level": "B2",
+"title": {
+"en": "Third and mixed conditionals",
+"ar": "الحالة الثالثة والمختلطة"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-third-conditional"
+},
+{
+"id": "grammar-057",
+"level": "B2",
+"title": {
+"en": "Passive: all tenses; have something done",
+"ar": "المبني للمجهول بكل الأزمنة"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-passive-all"
+},
+{
+"id": "grammar-058",
+"level": "B2",
+"title": {
+"en": "Reporting verbs",
+"ar": "أفعال النقل"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-reporting-verbs"
+},
+{
+"id": "grammar-059",
+"level": "B2",
+"title": {
+"en": "Future continuous and future perfect",
+"ar": "المستقبل المستمر والتام"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-future-perfect"
+},
+{
+"id": "grammar-060",
+"level": "B2",
+"title": {
+"en": "Non-defining relative clauses",
+"ar": "الجمل الموصولة غير المحددة"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-non-defining"
+},
+{
+"id": "grammar-061",
+"level": "B2",
+"title": {
+"en": "Participle clauses",
+"ar": "جمل اسم الفاعل والمفعول"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-participle-clauses"
+},
+{
+"id": "grammar-062",
+"level": "B2",
+"title": {
+"en": "wish / if only (past)",
+"ar": "wish و if only للماضي"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-wish-past"
+},
+{
+"id": "grammar-063",
+"level": "B2",
+"title": {
+"en": "Modal perfects: should have, must have, could have",
+"ar": "الأفعال الناقصة مع have"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-modal-perfects"
+},
+{
+"id": "grammar-064",
+"level": "B2",
+"title": {
+"en": "Linking words: contrast, cause, result",
+"ar": "أدوات الربط"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-linking-words"
+},
+{
+"id": "grammar-065",
+"level": "B2",
+"title": {
+"en": "Gerund vs infinitive: change of meaning",
+"ar": "الفرق في المعنى بين ing و to"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-gerund-infinitive"
+},
+{
+"id": "grammar-066",
+"level": "B2",
+"title": {
+"en": "Narrative tenses",
+"ar": "أزمنة الحكي"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-narrative-tenses"
+},
+{
+"id": "grammar-067",
+"level": "B2",
+"title": {
+"en": "the more…, the more…",
+"ar": "كل ما… كل ما…"
+},
+"status": "ready",
+"link": "#/topic?id=g-b2-the-more"
+},
+{
+"id": "grammar-068",
+"level": "C1",
+"title": {
+"en": "Inversion for emphasis",
+"ar": "القلب للتوكيد"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-inversion"
+},
+{
+"id": "grammar-069",
+"level": "C1",
+"title": {
+"en": "Cleft sentences",
+"ar": "الجمل المشقوقة للتوكيد"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-cleft"
+},
+{
+"id": "grammar-070",
+"level": "C1",
+"title": {
+"en": "It is said that… / He is thought to…",
+"ar": "المبني للمجهول مع أفعال القول"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-it-is-said"
+},
+{
+"id": "grammar-071",
+"level": "C1",
+"title": {
+"en": "Subjunctive",
+"ar": "صيغة الطلب والافتراض"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-subjunctive"
+},
+{
+"id": "grammar-072",
+"level": "C1",
+"title": {
+"en": "Ellipsis and substitution",
+"ar": "الحذف والاستبدال"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-ellipsis"
+},
+{
+"id": "grammar-073",
+"level": "C1",
+"title": {
+"en": "Nominalisation",
+"ar": "تحويل الأفعال لأسماء"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-nominalisation"
+},
+{
+"id": "grammar-074",
+"level": "C1",
+"title": {
+"en": "Advanced conditionals (inverted, but for, otherwise)",
+"ar": "الشرط المتقدم"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-advanced-conditionals"
+},
+{
+"id": "grammar-075",
+"level": "C1",
+"title": {
+"en": "Discourse markers and hedging",
+"ar": "أدوات الخطاب والتحفّظ"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-discourse-hedging"
+},
+{
+"id": "grammar-076",
+"level": "C1",
+"title": {
+"en": "Future in the past",
+"ar": "المستقبل في الماضي"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-future-in-past"
+},
+{
+"id": "grammar-077",
+"level": "C1",
+"title": {
+"en": "needn’t have, would rather, had better",
+"ar": "needn’t have و would rather و had better"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-rather-better"
+},
+{
+"id": "grammar-078",
+"level": "C1",
+"title": {
+"en": "Fronting and complex noun phrases",
+"ar": "التقديم وأشباه الجمل الاسمية المعقدة"
+},
+"status": "ready",
+"link": "#/topic?id=g-c1-fronting"
+},
+{
+"id": "grammar-079",
+"level": "C2",
+"title": {
+"en": "Tense and aspect: fine distinctions",
+"ar": "الفروق الدقيقة في الأزمنة"
+},
+"status": "ready",
+"link": "#/topic?id=g-c2-tense-aspect"
+},
+{
+"id": "grammar-080",
+"level": "C2",
+"title": {
+"en": "Determiners and articles: advanced uses",
+"ar": "أدوات التعريف المتقدمة"
+},
+"status": "ready",
+"link": "#/topic?id=g-c2-determiners"
+},
+{
+"id": "grammar-081",
+"level": "C2",
+"title": {
+"en": "Stylistic inversion and emphasis",
+"ar": "القلب الأسلوبي"
+},
+"status": "ready",
+"link": "#/topic?id=g-c2-stylistic-emphasis"
+},
+{
+"id": "grammar-082",
+"level": "C2",
+"title": {
+"en": "Register: formal vs informal grammar",
+"ar": "قواعد الرسمي وغير الرسمي"
+},
+"status": "ready",
+"link": "#/topic?id=g-c2-register"
+},
+{
+"id": "grammar-083",
+"level": "C2",
+"title": {
+"en": "Academic grammar features",
+"ar": "قواعد الكتابة الأكاديمية"
+},
+"status": "ready",
+"link": "#/topic?id=g-c2-academic"
+}
+]
+},
+{
+"id": "vocab",
+"icon": "🔤",
+"title": {
+"en": "Vocabulary",
+"ar": "المفردات"
+},
+"tips": [
+{
+"en": "Learn words in phrases, not alone: “make a decision”, not just “decision”.",
+"ar": "اتعلم الكلمة في جملة مش لوحدها: «make a decision» مش «decision» بس."
+},
+{
+"en": "Review a little every day — spaced review beats long sessions.",
+"ar": "راجع شوية كل يوم — المراجعة المتباعدة أحسن من جلسة طويلة."
+},
+{
+"en": "Use a new word three times in the first day: say it, write it, use it.",
+"ar": "استخدم الكلمة الجديدة 3 مرات في أول يوم: قولها، اكتبها، استخدمها."
+}
+],
+"topics": [
+{
+"id": "vocab-001",
+"level": "A1",
+"title": {
+"en": "Dictionary: the 10,000 most useful words (8,000 so far, with word families)",
+"ar": "القاموس: أهم 10,000 كلمة (8,000 لحد دلوقتي، ومعاها عيلة كل كلمة)"
+},
+"status": "partial",
+"link": "#/dict"
+},
+{
+"id": "vocab-002",
+"level": "A1",
+"title": {
+"en": "Irregular verbs: the three forms",
+"ar": "الأفعال الشاذة: التلات تصريفات"
+},
+"status": "ready",
+"link": "#/verbs"
+},
+{
+"id": "vocab-003",
+"level": "A1",
+"title": {
+"en": "Starter words with review cards",
+"ar": "كلمات البداية مع كروت المراجعة"
+},
+"status": "ready",
+"link": "#/review"
+},
+{
+"id": "vocab-004",
+"level": "A2",
+"title": {
+"en": "Phrasal verbs (top 300) — 60 so far, in 6 sets",
+"ar": "الأفعال المركبة (أهم 300) — 60 لحد دلوقتي في 6 مجموعات"
+},
+"status": "partial",
+"link": "#/phrasal"
+},
+{
+"id": "vocab-005",
+"level": "B1",
+"title": {
+"en": "Collocations: make/do, take/have, and more",
+"ar": "المتلازمات اللفظية"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-006",
+"level": "B1",
+"title": {
+"en": "Confusing pairs: say/tell, borrow/lend, rob/steal…",
+"ar": "الكلمات اللي بتتلخبط"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-007",
+"level": "B1",
+"title": {
+"en": "False friends for Arabic speakers",
+"ar": "الأصدقاء المزيفين للعرب"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-008",
+"level": "B1",
+"title": {
+"en": "Word formation: prefixes and suffixes (see “Word family” on each dictionary word)",
+"ar": "تكوين الكلمات: البادئات واللواحق (شوف «عيلة الكلمة» في كل كلمة في القاموس)"
+},
+"status": "partial",
+"link": "#/dict"
+},
+{
+"id": "vocab-009",
+"level": "B1",
+"title": {
+"en": "Idioms and fixed expressions",
+"ar": "التعبيرات الاصطلاحية"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-010",
+"level": "B1",
+"title": {
+"en": "Topic vocabulary: home, work, travel, health, money",
+"ar": "مفردات الموضوعات"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-011",
+"level": "B2",
+"title": {
+"en": "Business and workplace English",
+"ar": "إنجليزي الشغل والبيزنس"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-012",
+"level": "B2",
+"title": {
+"en": "Academic Word List",
+"ar": "قائمة الكلمات الأكاديمية"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-013",
+"level": "B2",
+"title": {
+"en": "British vs American vocabulary",
+"ar": "الفرق بين البريطاني والأمريكي"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-014",
+"level": "C1",
+"title": {
+"en": "Register, tone and nuance",
+"ar": "المستوى اللغوي والنبرة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "vocab-015",
+"level": "C1",
+"title": {
+"en": "Advanced idioms, proverbs and metaphors",
+"ar": "التعبيرات والأمثال المتقدمة"
+},
+"status": "planned",
+"link": ""
+}
+]
+},
+{
+"id": "pron",
+"icon": "🗣️",
+"title": {
+"en": "Pronunciation",
+"ar": "النطق"
+},
+"tips": [
+{
+"en": "Record yourself and compare with the model — you can't fix what you don't hear.",
+"ar": "سجّل صوتك وقارن بالنموذج — مش هتصلح حاجة مش سامعها."
+},
+{
+"en": "Stress is more important than single sounds: PHOtograph, phoTOgraphy, photoGRAphic.",
+"ar": "مكان الضغط أهم من الحروف لوحدها: PHOtograph و phoTOgraphy."
+},
+{
+"en": "Shadowing: play a short sentence and speak at the same time as the voice, 5 times a day.",
+"ar": "الـ shadowing: شغّل جملة قصيرة واتكلم مع الصوت في نفس الوقت، 5 مرات في اليوم."
+}
+],
+"topics": [
+{
+"id": "pron-001",
+"level": "A1",
+"title": {
+"en": "The English sounds (IPA chart)",
+"ar": "أصوات الإنجليزي (جدول IPA)"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-002",
+"level": "A1",
+"title": {
+"en": "p vs b, f vs v (for Arabic speakers)",
+"ar": "p و b، و f و v (للمتكلم بالعربي)"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-003",
+"level": "A1",
+"title": {
+"en": "th: /θ/ and /ð/",
+"ar": "صوت th"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-004",
+"level": "A1",
+"title": {
+"en": "-ed endings: /t/, /d/, /ɪd/",
+"ar": "نطق ed"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-005",
+"level": "A1",
+"title": {
+"en": "-s endings: /s/, /z/, /ɪz/",
+"ar": "نطق s في الآخر"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-006",
+"level": "A2",
+"title": {
+"en": "Short vowels: ship/sheep, full/fool, bed/bad",
+"ar": "الأصوات القصيرة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-007",
+"level": "A2",
+"title": {
+"en": "Silent letters",
+"ar": "الحروف الصامتة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-008",
+"level": "A2",
+"title": {
+"en": "Word stress",
+"ar": "الضغط في الكلمة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-009",
+"level": "B1",
+"title": {
+"en": "Consonant clusters (str-, spl-, -sts)",
+"ar": "تجمع الحروف الساكنة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-010",
+"level": "B1",
+"title": {
+"en": "Sentence stress and weak forms",
+"ar": "الضغط في الجملة والأشكال الضعيفة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-011",
+"level": "B1",
+"title": {
+"en": "Connected speech: linking and elision",
+"ar": "الكلام المتصل"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-012",
+"level": "B2",
+"title": {
+"en": "Intonation for questions, lists and feelings",
+"ar": "التنغيم"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "pron-013",
+"level": "C1",
+"title": {
+"en": "Accents: British, American and international English",
+"ar": "اللهجات"
+},
+"status": "planned",
+"link": ""
+}
+]
+},
+{
+"id": "spell",
+"icon": "✏️",
+"title": {
+"en": "Spelling & punctuation",
+"ar": "الإملاء وعلامات الترقيم"
+},
+"tips": [
+{
+"en": "Most spelling follows rules — learn the five big rules before memorising lists.",
+"ar": "معظم الإملاء ماشي بقواعد — اتعلم القواعد الخمسة الكبار قبل ما تحفظ لستات."
+}
+],
+"topics": [
+{
+"id": "spell-001",
+"level": "A1",
+"title": {
+"en": "Capital letters",
+"ar": "الحروف الكابيتال"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "spell-002",
+"level": "A1",
+"title": {
+"en": "Plurals: -s, -es, -ies",
+"ar": "الجمع: s و es و ies"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "spell-003",
+"level": "A2",
+"title": {
+"en": "Doubling consonants (stop → stopped)",
+"ar": "مضاعفة الحرف"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "spell-004",
+"level": "A2",
+"title": {
+"en": "Dropping -e (make → making)",
+"ar": "حذف e"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "spell-005",
+"level": "A2",
+"title": {
+"en": "Apostrophes: it’s / its, John’s",
+"ar": "الأبوستروف"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "spell-006",
+"level": "B1",
+"title": {
+"en": "Commas and full stops",
+"ar": "الفاصلة والنقطة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "spell-007",
+"level": "B1",
+"title": {
+"en": "Homophones: there/their/they’re, to/too/two",
+"ar": "الكلمات اللي ليها نفس النطق"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "spell-008",
+"level": "B2",
+"title": {
+"en": "British vs American spelling",
+"ar": "الإملاء البريطاني والأمريكي"
+},
+"status": "planned",
+"link": ""
+}
+]
+},
+{
+"id": "listen",
+"icon": "🎧",
+"title": {
+"en": "Listening",
+"ar": "الاستماع"
+},
+"tips": [
+{
+"en": "Listen to the same short audio many times: first for the idea, then for details, then with the transcript.",
+"ar": "اسمع نفس المقطع القصير كذا مرة: أول مرة للفكرة، بعدين للتفاصيل، بعدين مع النص."
+}
+],
+"topics": [
+{
+"id": "listen-001",
+"level": "A1",
+"title": {
+"en": "Short conversations with transcripts",
+"ar": "حوارات قصيرة مع النص"
+},
+"status": "partial",
+"link": "#/lesson?u=a1-u01&s=listen"
+},
+{
+"id": "listen-002",
+"level": "A2",
+"title": {
+"en": "Listening for gist and for details",
+"ar": "الاستماع للفكرة العامة والتفاصيل"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "listen-003",
+"level": "B1",
+"title": {
+"en": "Note-taking",
+"ar": "تدوين الملاحظات"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "listen-004",
+"level": "B2",
+"title": {
+"en": "Different accents",
+"ar": "لهجات مختلفة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "listen-005",
+"level": "C1",
+"title": {
+"en": "Lectures, podcasts and fast speech",
+"ar": "المحاضرات والكلام السريع"
+},
+"status": "planned",
+"link": ""
+}
+]
+},
+{
+"id": "speak",
+"icon": "💬",
+"title": {
+"en": "Speaking & functions",
+"ar": "الكلام والمواقف"
+},
+"tips": [
+{
+"en": "Prepare “chunks” for common situations and say them until they are automatic.",
+"ar": "جهّز جمل جاهزة للمواقف المتكررة وقولها لحد ما تطلع لوحدها."
+},
+{
+"en": "Think in English during the day: describe what you are doing in your head.",
+"ar": "فكّر بالإنجليزي طول اليوم: اوصف اللي بتعمله في دماغك."
+}
+],
+"topics": [
+{
+"id": "speak-001",
+"level": "A1",
+"title": {
+"en": "Greetings and introductions",
+"ar": "التحية والتعارف"
+},
+"status": "ready",
+"link": "#/lesson?u=a1-u01&s=roleplay"
+},
+{
+"id": "speak-002",
+"level": "A1",
+"title": {
+"en": "Listen and repeat",
+"ar": "اسمع وكرّر"
+},
+"status": "ready",
+"link": "#/lesson?u=a1-u01&s=repeat"
+},
+{
+"id": "speak-003",
+"level": "A2",
+"title": {
+"en": "Asking for and giving directions",
+"ar": "السؤال عن الطريق"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-004",
+"level": "A2",
+"title": {
+"en": "Shopping and restaurants",
+"ar": "الشراء والمطاعم"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-005",
+"level": "A2",
+"title": {
+"en": "Phone calls",
+"ar": "المكالمات"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-006",
+"level": "B1",
+"title": {
+"en": "Giving opinions, agreeing and disagreeing",
+"ar": "إبداء الرأي والموافقة والاعتراض"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-007",
+"level": "B1",
+"title": {
+"en": "Small talk",
+"ar": "الكلام الخفيف"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-008",
+"level": "B1",
+"title": {
+"en": "Complaints and apologies",
+"ar": "الشكوى والاعتذار"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-009",
+"level": "B2",
+"title": {
+"en": "Meetings and discussions",
+"ar": "الاجتماعات والنقاشات"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-010",
+"level": "B2",
+"title": {
+"en": "Presentations",
+"ar": "العروض التقديمية"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-011",
+"level": "C1",
+"title": {
+"en": "Negotiating and persuading",
+"ar": "التفاوض والإقناع"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "speak-012",
+"level": "C1",
+"title": {
+"en": "Speaking naturally: fillers, reactions, idioms",
+"ar": "الكلام بشكل طبيعي"
+},
+"status": "planned",
+"link": ""
+}
+]
+},
+{
+"id": "read",
+"icon": "📖",
+"title": {
+"en": "Reading",
+"ar": "القراءة"
+},
+"tips": [
+{
+"en": "Read something easy every day — fluent reading grows from lots of easy text.",
+"ar": "اقرا حاجة سهلة كل يوم — القراءة بطلاقة بتيجي من نصوص سهلة كتير."
+}
+],
+"topics": [
+{
+"id": "read-001",
+"level": "A1",
+"title": {
+"en": "Short texts with questions",
+"ar": "نصوص قصيرة بأسئلة"
+},
+"status": "partial",
+"link": "#/lesson?u=a1-u01&s=read"
+},
+{
+"id": "read-002",
+"level": "A2",
+"title": {
+"en": "Skimming and scanning",
+"ar": "القراءة السريعة والبحث عن معلومة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "read-003",
+"level": "B1",
+"title": {
+"en": "Guessing meaning from context",
+"ar": "تخمين المعنى من السياق"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "read-004",
+"level": "B2",
+"title": {
+"en": "Articles and opinions",
+"ar": "المقالات والآراء"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "read-005",
+"level": "C1",
+"title": {
+"en": "Academic and literary texts",
+"ar": "النصوص الأكاديمية والأدبية"
+},
+"status": "planned",
+"link": ""
+}
+]
+},
+{
+"id": "write",
+"icon": "✍️",
+"title": {
+"en": "Writing",
+"ar": "الكتابة"
+},
+"tips": [
+{
+"en": "Write a little every day and compare with a model answer — then rewrite once.",
+"ar": "اكتب شوية كل يوم وقارن بإجابة نموذجية — وبعدين اكتبها تاني مرة."
+}
+],
+"topics": [
+{
+"id": "write-001",
+"level": "A1",
+"title": {
+"en": "Sentences about yourself",
+"ar": "جمل عن نفسك"
+},
+"status": "ready",
+"link": "#/lesson?u=a1-u01&s=write"
+},
+{
+"id": "write-002",
+"level": "A2",
+"title": {
+"en": "Messages and short emails",
+"ar": "الرسايل والإيميلات القصيرة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "write-003",
+"level": "B1",
+"title": {
+"en": "Paragraphs and linking",
+"ar": "الفقرات وأدوات الربط"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "write-004",
+"level": "B1",
+"title": {
+"en": "Formal and informal emails",
+"ar": "الإيميلات الرسمية وغير الرسمية"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "write-005",
+"level": "B2",
+"title": {
+"en": "Reports and proposals",
+"ar": "التقارير والمقترحات"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "write-006",
+"level": "B2",
+"title": {
+"en": "Essays: opinion, discussion, problem-solution",
+"ar": "المقالات"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "write-007",
+"level": "B2",
+"title": {
+"en": "CV and cover letter",
+"ar": "السيرة الذاتية وخطاب التقديم"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "write-008",
+"level": "C1",
+"title": {
+"en": "Academic writing",
+"ar": "الكتابة الأكاديمية"
+},
+"status": "planned",
+"link": ""
+}
+]
+},
+{
+"id": "exam",
+"icon": "🎓",
+"title": {
+"en": "Exams",
+"ar": "الامتحانات"
+},
+"tips": [
+{
+"en": "Know the exam format perfectly before you practise — many points are lost to timing.",
+"ar": "اعرف شكل الامتحان كويس قبل ما تتدرب — نقط كتير بتضيع بسبب الوقت."
+}
+],
+"topics": [
+{
+"id": "exam-001",
+"level": "A1",
+"title": {
+"en": "Placement test (provisional)",
+"ar": "اختبار تحديد المستوى (مبدئي)"
+},
+"status": "ready",
+"link": "#/placement"
+},
+{
+"id": "exam-002",
+"level": "B1",
+"title": {
+"en": "IELTS Academic and General Training",
+"ar": "IELTS الأكاديمي والعام"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "exam-003",
+"level": "B1",
+"title": {
+"en": "TOEFL iBT",
+"ar": "TOEFL iBT"
+},
+"status": "planned",
+"link": ""
+}
+]
+},
+{
+"id": "kids",
+"icon": "🧸",
+"title": {
+"en": "Kids",
+"ar": "الأطفال"
+},
+"tips": [
+{
+"en": "Short and happy: 5–10 minutes, lots of praise, repeat the same game on different days.",
+"ar": "قصير ومبهج: 5–10 دقايق، تشجيع كتير، وكرروا نفس اللعبة في أيام مختلفة."
+}
+],
+"topics": [
+{
+"id": "kids-001",
+"level": "A1",
+"title": {
+"en": "Animals and colours games",
+"ar": "ألعاب الحيوانات والألوان"
+},
+"status": "ready",
+"link": "#/guide"
+},
+{
+"id": "kids-002",
+"level": "A1",
+"title": {
+"en": "Home and family",
+"ar": "البيت والعيلة"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "kids-003",
+"level": "A1",
+"title": {
+"en": "Food and numbers",
+"ar": "الأكل والأرقام"
+},
+"status": "planned",
+"link": ""
+},
+{
+"id": "kids-004",
+"level": "A1",
+"title": {
+"en": "More stories",
+"ar": "قصص أكتر"
+},
+"status": "planned",
+"link": ""
+}
+]
+}
+]
+}

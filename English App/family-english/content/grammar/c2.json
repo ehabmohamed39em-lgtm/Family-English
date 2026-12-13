@@ -1,0 +1,1436 @@
+{
+"schema": "family-english-grammar",
+"schemaVersion": 1,
+"level": "C2",
+"topics": [
+{
+"id": "g-c2-tense-aspect",
+"level": "C2",
+"title": {
+"en": "Tense and aspect: fine distinctions",
+"ar": "الفروق الدقيقة في الأزمنة"
+},
+"summary": {
+"en": "Choose tenses for nuance, not just time: I’m being careful (temporary behaviour), I was wondering if… (politeness), I’ve been meaning to call (long intention), It’s time we left (unreal past).",
+"ar": "اختار الزمن عشان المعنى الدقيق، مش الوقت بس: I’m being careful (تصرف مؤقت) و I was wondering if… (أدب) و I’ve been meaning to call (نية من زمان) و It’s time we left (ماضي بمعنى خيالي)."
+},
+"explain": [
+{
+"en": "Continuous for temporary behaviour or attitude: He is being difficult today (not usually). You’re being very kind. State verbs in the continuous change meaning: I’m thinking about it (considering) vs I think so (opinion); She’s having lunch (eating) vs She has a car (owns).",
+"ar": "المستمر للتصرف المؤقت: He is being difficult today (مش عادته). و You’re being very kind. وأفعال الحالة في المستمر معناها بيتغير: I’m thinking about it (بفكر فيها) و I think so (رأيي)؛ و She’s having lunch (بتاكل) و She has a car (عندها)."
+},
+{
+"en": "Tense for distance and politeness: I was wondering if you could help. I was hoping we could meet. Did you want a coffee? The past makes requests softer, not past in time. Similarly: I’ve been meaning to tell you (an intention over time). I’ve been told that… (information received).",
+"ar": "الزمن للأدب والمسافة: I was wondering if you could help و I was hoping we could meet. الماضي هنا بيخلي الطلب أنعم، مش معناه إنه في الماضي. وكمان: I’ve been meaning to tell you (نية من فترة) و I’ve been told that… (معلومة وصلتني)."
+},
+{
+"en": "Unreal past after certain phrases: It’s (high) time we left. I’d rather you waited. Suppose we cancelled? And present tenses for the future in timetables and subordinate clauses: Once the permit is issued, we’ll start (not “will be issued”).",
+"ar": "الماضي بمعنى خيالي بعد تعبيرات معينة: It’s (high) time we left و I’d rather you waited و Suppose we cancelled? والمضارع للمستقبل في الجداول وبعد أدوات الوقت: Once the permit is issued, we’ll start (مش will be issued)."
+}
+],
+"table": {
+"caption": {
+"en": "Same verb, different nuance",
+"ar": "نفس الفعل، معنى أدق"
+},
+"head": [
+"Form",
+"Nuance",
+"Example"
+],
+"rows": [
+[
+"be + being + adjective",
+"temporary behaviour",
+"You’re being unfair."
+],
+[
+"state verb in continuous",
+"action, not state",
+"I’m seeing the client at 3."
+],
+[
+"past for politeness",
+"softer request",
+"I was wondering if you’re free."
+],
+[
+"have been meaning to",
+"intention for a while",
+"I’ve been meaning to call you."
+],
+[
+"It’s time + past",
+"it should happen now",
+"It’s time we upgraded the system."
+],
+[
+"present after time words",
+"future in a subordinate clause",
+"When it arrives, I’ll check it."
+]
+]
+},
+"examples": [
+{
+"en": "You’re being very patient with him today.",
+"ar": "إنت صابر عليه جداً النهارده."
+},
+{
+"en": "I was wondering if you could review my draft.",
+"ar": "كنت عايز أسألك لو تقدر تراجع المسودة بتاعتي."
+},
+{
+"en": "I’ve been meaning to thank you for your help.",
+"ar": "بقالي فترة عايز أشكرك على مساعدتك."
+},
+{
+"en": "It’s high time we updated the cost report template.",
+"ar": "جه الوقت إننا نحدّث قالب تقرير التكاليف."
+},
+{
+"en": "I’m seeing the consultant tomorrow morning.",
+"ar": "عندي ميعاد مع الاستشاري بكرة الصبح."
+},
+{
+"en": "As soon as the payment is released, we’ll inform you.",
+"ar": "أول ما الدفعة تتصرف هنبلغك."
+}
+],
+"mistakes": [
+{
+"wrong": "It’s time we leave.",
+"right": "It’s time we left.",
+"why": {
+"en": "It’s time + past.",
+"ar": "It’s time + ماضي."
+}
+},
+{
+"wrong": "When the permit will be issued, we’ll start.",
+"right": "When the permit is issued, we’ll start.",
+"why": {
+"en": "Present after when / once / as soon as.",
+"ar": "مضارع بعد when و once و as soon as."
+}
+},
+{
+"wrong": "He is rude. (only today)",
+"right": "He is being rude.",
+"why": {
+"en": "Temporary behaviour → be being.",
+"ar": "تصرف مؤقت ← be being."
+}
+},
+{
+"wrong": "I’m knowing the answer.",
+"right": "I know the answer.",
+"why": {
+"en": "know is a state verb — not continuous.",
+"ar": "know فعل حالة — مش مستمر."
+}
+}
+],
+"tips": [
+{
+"en": "C2 is about nuance: the tense tells the listener how you feel about the action — temporary, polite, unreal, planned.",
+"ar": "مستوى C2 كله دقة: الزمن بيقول للي بيسمعك إنت حاسس بالفعل إزاي — مؤقت، مؤدب، خيالي، مخطط."
+},
+{
+"en": "“I was wondering if…” is one of the most useful polite openers in professional English.",
+"ar": "«I was wondering if…» من أنفع البدايات المؤدبة في الإنجليزي المهني."
+},
+{
+"en": "Egyptian «جه الوقت إن…» = It’s (high) time + past: It’s time we went.",
+"ar": "«جه الوقت إن…» = It’s (high) time + ماضي: It’s time we went."
+},
+{
+"en": "State verbs that can be continuous with a change of meaning: think, have, see, taste, feel, look, be.",
+"ar": "أفعال الحالة اللي ممكن تيجي مستمرة بمعنى مختلف: think و have و see و taste و feel و look و be."
+},
+{
+"en": "Level-up trick: rewrite three direct requests from your emails with “I was wondering if…” or “I was hoping…”.",
+"ar": "حيلة للمستوى الأعلى: اكتب تلات طلبات مباشرة من إيميلاتك تاني بـ «I was wondering if…» أو «I was hoping…»."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "He ___ difficult today — he’s usually easy-going.",
+"options": [
+"is",
+"is being",
+"was"
+],
+"answer": 1,
+"explain": {
+"en": "Temporary behaviour → is being.",
+"ar": "تصرف مؤقت ← is being."
+}
+},
+{
+"type": "mcq",
+"q": "It’s high time we ___ the system.",
+"options": [
+"upgrade",
+"upgraded",
+"will upgrade"
+],
+"answer": 1,
+"explain": {
+"en": "It’s time + past.",
+"ar": "It’s time + ماضي."
+}
+},
+{
+"type": "mcq",
+"q": "I ___ if you could help me.",
+"options": [
+"wonder",
+"was wondering",
+"am wonder"
+],
+"answer": 1,
+"explain": {
+"en": "Polite past continuous.",
+"ar": "الماضي المستمر للأدب."
+}
+},
+{
+"type": "gap",
+"q": "I’ve been ___ to call you all week. (intention)",
+"accepted": [
+"meaning"
+],
+"explain": {
+"en": "have been meaning to = intended for a while.",
+"ar": "have been meaning to = ناوي من فترة."
+}
+},
+{
+"type": "mcq",
+"q": "As soon as the payment ___, we’ll inform you.",
+"options": [
+"will be released",
+"is released",
+"released"
+],
+"answer": 1,
+"explain": {
+"en": "Present after as soon as.",
+"ar": "مضارع بعد as soon as."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I’m knowing him well.",
+"I know him well.",
+"I am know him well."
+],
+"answer": 1,
+"explain": {
+"en": "know is a state verb.",
+"ar": "know فعل حالة."
+}
+},
+{
+"type": "mcq",
+"q": "“I’m ___ the client at 3” means I have a meeting.",
+"options": [
+"seeing",
+"see",
+"seen"
+],
+"answer": 0,
+"explain": {
+"en": "see in continuous = meet.",
+"ar": "see في المستمر = يقابل."
+}
+},
+{
+"type": "gap",
+"q": "I’d rather you ___ (wait) here. (unreal past)",
+"accepted": [
+"waited"
+],
+"explain": {
+"en": "would rather + subject + past.",
+"ar": "would rather + فاعل + ماضي."
+}
+},
+{
+"type": "order",
+"tokens": [
+"was wondering",
+"I",
+"if you",
+"could help"
+],
+"answer": "I was wondering if you could help",
+"explain": {
+"en": "Polite request with past continuous.",
+"ar": "طلب مؤدب بالماضي المستمر."
+}
+},
+{
+"type": "order",
+"tokens": [
+"time",
+"It's",
+"we",
+"left"
+],
+"answer": "It's time we left",
+"explain": {
+"en": "It’s time + subject + past.",
+"ar": "It’s time + فاعل + ماضي."
+}
+}
+]
+},
+{
+"id": "g-c2-determiners",
+"level": "C2",
+"title": {
+"en": "Determiners and articles: advanced uses",
+"ar": "أدوات التعريف والمحددات: استخدامات متقدمة"
+},
+"summary": {
+"en": "Master the fine points: the + adjective for groups (the elderly), a / the for classes (The tiger is endangered), zero article for abstract ideas, and quantifiers like few vs a few, either, every vs each.",
+"ar": "اتقن التفاصيل الدقيقة: the + صفة للمجموعات (the elderly)، و a / the للنوع كله (The tiger is endangered)، ومن غير أداة للأفكار المجردة، والمحددات زي few و a few و every و each."
+},
+"explain": [
+{
+"en": "Generic reference — three ways to talk about a whole class: Tigers are endangered (most common). The tiger is endangered (formal, scientific). A tiger is a wild animal (any single example, for definitions). And the + adjective for groups of people: the rich, the poor, the elderly, the unemployed (plural verb).",
+"ar": "الكلام عن النوع كله — تلات طرق: Tigers are endangered (الأشهر). و The tiger is endangered (رسمي وعلمي). و A tiger is a wild animal (أي واحد، للتعريفات). و the + صفة لمجموعات الناس: the rich و the poor و the elderly (والفعل جمع)."
+},
+{
+"en": "Articles with abstract and uncountable nouns: zero article for the general idea (Inflation is rising. Patience is a virtue.), the when it’s specific (The inflation of the 1970s…), a with a qualified kind (a good knowledge of contracts, a deep understanding of cost).",
+"ar": "الأدوات مع الأسماء المجردة وغير المعدودة: من غير أداة للفكرة العامة (Inflation is rising)، و the لما تكون محددة (The inflation of the 1970s…)، و a لنوع موصوف (a good knowledge of contracts و a deep understanding of cost)."
+},
+{
+"en": "Quantifier nuances: few (not many — negative) vs a few (some — positive); little vs a little; each (individually, 2+) vs every (all together, 3+); either / neither (one of two); quite a few = many; only a few = not many.",
+"ar": "الفروق في المحددات: few (قليل جداً — سلبي) و a few (شوية — إيجابي)؛ و little و a little؛ و each (كل واحد لوحده، من 2) و every (الكل، من 3)؛ و either و neither (واحد من اتنين)؛ و quite a few = كتير؛ و only a few = مش كتير."
+}
+],
+"table": {
+"caption": {
+"en": "Fine points",
+"ar": "التفاصيل الدقيقة"
+},
+"head": [
+"Use",
+"Example",
+"Note"
+],
+"rows": [
+[
+"plural (generic)",
+"Engineers solve problems.",
+"most natural"
+],
+[
+"the + singular (generic)",
+"The computer changed our lives.",
+"formal / inventions, species"
+],
+[
+"the + adjective",
+"The elderly need support.",
+"group of people, plural verb"
+],
+[
+"a + qualified abstract noun",
+"She has a good knowledge of FIDIC.",
+"uncountable becomes ‘a kind of’"
+],
+[
+"few vs a few",
+"Few came. / A few came.",
+"negative vs positive"
+],
+[
+"each vs every",
+"Each worker gets a card. / Every worker attended.",
+"individual vs whole group"
+]
+]
+},
+"examples": [
+{
+"en": "The elderly should be given priority at the clinic.",
+"ar": "كبار السن لازم ياخدوا أولوية في العيادة."
+},
+{
+"en": "The smartphone has changed how we learn languages.",
+"ar": "الموبايل الذكي غيّر طريقة تعلمنا للغات."
+},
+{
+"en": "He has a deep understanding of cost control.",
+"ar": "عنده فهم عميق لمراقبة التكاليف."
+},
+{
+"en": "Few contractors finished on time, so the penalty was applied.",
+"ar": "قليل جداً من المقاولين خلصوا في الميعاد، فالغرامة اتطبقت."
+},
+{
+"en": "A few colleagues stayed late to help.",
+"ar": "شوية زمايل فضلوا متأخر عشان يساعدوا."
+},
+{
+"en": "Each page must be signed and stamped.",
+"ar": "كل صفحة لازم تتمضي وتتختم."
+}
+],
+"mistakes": [
+{
+"wrong": "The elderlies need support.",
+"right": "The elderly need support.",
+"why": {
+"en": "the + adjective has no -s.",
+"ar": "the + صفة من غير s."
+}
+},
+{
+"wrong": "He has good knowledge of contracts. (qualified)",
+"right": "He has a good knowledge of contracts.",
+"why": {
+"en": "Qualified abstract noun → a.",
+"ar": "اسم مجرد موصوف ← a."
+}
+},
+{
+"wrong": "The inflation is rising.",
+"right": "Inflation is rising.",
+"why": {
+"en": "General abstract idea → no article.",
+"ar": "فكرة مجردة عامة ← من غير أداة."
+}
+},
+{
+"wrong": "Every of the workers attended.",
+"right": "Every worker attended. / Each of the workers attended.",
+"why": {
+"en": "every + singular noun (no “of”); each of + plural.",
+"ar": "every + اسم مفرد (من غير of)؛ each of + جمع."
+}
+}
+],
+"tips": [
+{
+"en": "Arabic «كبار السن / الفقرا / الأغنيا» = the elderly / the poor / the rich — with “the”, no -s, plural verb.",
+"ar": "«كبار السن» و«الفقرا» و«الأغنيا» = the elderly و the poor و the rich — بـ the، ومن غير s، والفعل جمع."
+},
+{
+"en": "“Few” sounds negative and formal: Few people understand this. “Not many” is the everyday version.",
+"ar": "«Few» سلبية ورسمية: Few people understand this. والنسخة اليومية «Not many»."
+},
+{
+"en": "CV gold: “a thorough knowledge of…”, “a strong background in…”, “a proven track record of…”.",
+"ar": "عبارات ذهبية للسي في: «a thorough knowledge of…» و «a strong background in…» و «a proven track record of…»."
+},
+{
+"en": "each can stand alone or after the subject: The rooms cost 500 riyals each. They each received a bonus.",
+"ar": "each ممكن تقف لوحدها أو بعد الفاعل: The rooms cost 500 riyals each و They each received a bonus."
+},
+{
+"en": "Level-up trick: check your CV for every abstract noun and decide: zero article, a, or the? Then read it aloud.",
+"ar": "حيلة للمستوى الأعلى: راجع السي في بتاعك وكل اسم مجرد قرر: من غير أداة، ولا a، ولا the؟ وبعدين اقراه بصوت عالي."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "___ need more support from society.",
+"options": [
+"The elderlies",
+"The elderly",
+"Elderly"
+],
+"answer": 1,
+"explain": {
+"en": "the + adjective, no -s.",
+"ar": "the + صفة من غير s."
+}
+},
+{
+"type": "mcq",
+"q": "He has ___ good knowledge of contract law.",
+"options": [
+"—",
+"a",
+"the"
+],
+"answer": 1,
+"explain": {
+"en": "Qualified abstract noun → a.",
+"ar": "اسم مجرد موصوف ← a."
+}
+},
+{
+"type": "mcq",
+"q": "___ is rising all over the world.",
+"options": [
+"The inflation",
+"Inflation",
+"An inflation"
+],
+"answer": 1,
+"explain": {
+"en": "General abstract → no article.",
+"ar": "مجرد عام ← من غير أداة."
+}
+},
+{
+"type": "mcq",
+"q": "___ people understood the clause, so we explained it again. (negative)",
+"options": [
+"Few",
+"A few",
+"A little"
+],
+"answer": 0,
+"explain": {
+"en": "Negative → few.",
+"ar": "سلبي ← few."
+}
+},
+{
+"type": "mcq",
+"q": "___ colleagues stayed to help, which was kind. (positive)",
+"options": [
+"Few",
+"A few",
+"Little"
+],
+"answer": 1,
+"explain": {
+"en": "Positive → a few.",
+"ar": "إيجابي ← a few."
+}
+},
+{
+"type": "gap",
+"q": "___ page must be signed. (individually)",
+"accepted": [
+"Each",
+"Every"
+],
+"explain": {
+"en": "each / every + singular noun.",
+"ar": "each أو every + اسم مفرد."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"Every of the workers came.",
+"Each of the workers came.",
+"Every the workers came."
+],
+"answer": 1,
+"explain": {
+"en": "each of + plural.",
+"ar": "each of + جمع."
+}
+},
+{
+"type": "mcq",
+"q": "___ tiger is an endangered species. (formal, species)",
+"options": [
+"A",
+"The",
+"—"
+],
+"answer": 1,
+"explain": {
+"en": "Formal generic → the + singular.",
+"ar": "تعميم رسمي ← the + مفرد."
+}
+},
+{
+"type": "order",
+"tokens": [
+"need",
+"The elderly",
+"more",
+"support"
+],
+"answer": "The elderly need more support",
+"explain": {
+"en": "the + adjective + plural verb.",
+"ar": "the + صفة + فعل جمع."
+}
+},
+{
+"type": "order",
+"tokens": [
+"a deep understanding",
+"He has",
+"of",
+"cost control"
+],
+"answer": "He has a deep understanding of cost control",
+"explain": {
+"en": "a + adjective + abstract noun + of.",
+"ar": "a + صفة + اسم مجرد + of."
+}
+}
+]
+},
+{
+"id": "g-c2-stylistic-emphasis",
+"level": "C2",
+"title": {
+"en": "Stylistic inversion and emphasis",
+"ar": "القلب الأسلوبي والتأكيد"
+},
+"summary": {
+"en": "Add emphasis like a native writer: so / such inversion (So great was the demand that…), emphatic do (I do understand), auxiliaries for contrast, and intensifiers (the very best, by far, whatsoever).",
+"ar": "أكّد كلامك زي الكتّاب: القلب مع so و such (So great was the demand that…)، و do للتأكيد (I do understand)، والأفعال المساعدة للمقارنة، وأدوات التقوية (the very best و by far و whatsoever)."
+},
+"explain": [
+{
+"en": "so / such inversion (formal): So + adjective + be + subject + that: So great was the demand that we ran out of stock. Such + be + noun + that: Such was the pressure that he resigned. Also: Only by working together can we finish on time.",
+"ar": "القلب مع so و such (رسمي): So + صفة + be + فاعل + that: So great was the demand that we ran out of stock. و Such + be + اسم + that: Such was the pressure that he resigned. وكمان: Only by working together can we finish on time."
+},
+{
+"en": "Emphatic do / does / did + base verb for contrast or strong feeling: I do understand your concern. She did call — twice! Do sit down. And stressed auxiliaries in speech: I HAVE checked it.",
+"ar": "do و does و did للتأكيد + الفعل الأصلي للمقارنة أو الإحساس القوي: I do understand your concern و She did call — twice! و Do sit down. وفي الكلام بنضغط على الفعل المساعد: I HAVE checked it."
+},
+{
+"en": "Intensifiers and emphatic words: the very best / the very first; by far the biggest; not at all / whatsoever (no doubt whatsoever); on earth / ever in questions (What on earth happened? Why ever did you do that?); himself / itself for emphasis (The CEO himself attended).",
+"ar": "أدوات التقوية: the very best و the very first؛ و by far the biggest؛ و not at all و whatsoever (no doubt whatsoever)؛ و on earth و ever في الأسئلة (What on earth happened?)؛ و himself و itself للتأكيد (The CEO himself attended)."
+}
+],
+"table": {
+"caption": {
+"en": "Ways to add emphasis",
+"ar": "طرق التأكيد"
+},
+"head": [
+"Device",
+"Example"
+],
+"rows": [
+[
+"So + adj + be + subject + that",
+"So strong was the wind that the crane stopped."
+],
+[
+"Such + be + noun + that",
+"Such was the delay that the client complained."
+],
+[
+"emphatic do",
+"I do appreciate your help."
+],
+[
+"the very / by far",
+"This is by far the best offer."
+],
+[
+"whatsoever / at all",
+"There is no reason whatsoever."
+],
+[
+"on earth / ever",
+"What on earth is this?"
+]
+]
+},
+"examples": [
+{
+"en": "So high were the steel prices that we postponed the order.",
+"ar": "أسعار الحديد كانت عالية لدرجة إننا أجلنا الطلبية."
+},
+{
+"en": "Such was his dedication that he worked through the holiday.",
+"ar": "كان مخلص لدرجة إنه اشتغل في الإجازة."
+},
+{
+"en": "I do understand the urgency, but we need approval first.",
+"ar": "أنا فعلاً فاهم الاستعجال، بس محتاجين اعتماد الأول."
+},
+{
+"en": "This is by far the most complex project I’ve worked on.",
+"ar": "ده أصعب مشروع اشتغلت عليه بفارق كبير."
+},
+{
+"en": "There is no evidence whatsoever of a design error.",
+"ar": "مفيش أي دليل خالص على غلطة في التصميم."
+},
+{
+"en": "What on earth happened to the delivery?",
+"ar": "هو إيه اللي حصل للتوريدة بالظبط؟"
+}
+],
+"mistakes": [
+{
+"wrong": "So great the demand was that…",
+"right": "So great was the demand that…",
+"why": {
+"en": "Invert after So + adjective.",
+"ar": "اقلب بعد So + صفة."
+}
+},
+{
+"wrong": "I do understood.",
+"right": "I do understand. / I did understand.",
+"why": {
+"en": "Emphatic do + base verb.",
+"ar": "do للتأكيد + الفعل الأصلي."
+}
+},
+{
+"wrong": "There is no reason whatever at all.",
+"right": "There is no reason whatsoever.",
+"why": {
+"en": "One intensifier is enough.",
+"ar": "أداة تقوية واحدة كفاية."
+}
+},
+{
+"wrong": "This is by far best offer.",
+"right": "This is by far the best offer.",
+"why": {
+"en": "by far + the + superlative.",
+"ar": "by far + the + أفعل التفضيل."
+}
+}
+],
+"tips": [
+{
+"en": "Emphatic do is perfect for polite disagreement: “I do see your point, but…” — it shows you listened.",
+"ar": "do للتأكيد ممتازة للاختلاف بأدب: «I do see your point, but…» — بتوضح إنك سمعت."
+},
+{
+"en": "Save so / such inversion for formal writing and speeches; in conversation use “The demand was so great that…”.",
+"ar": "خلّي القلب مع so و such للكتابة الرسمية والخطب؛ وفي الكلام قول «The demand was so great that…»."
+},
+{
+"en": "Egyptian «لدرجة إن» = so… that / such… that; «فعلاً» before a verb often = emphatic do.",
+"ar": "«لدرجة إن» = so… that أو such… that؛ و«فعلاً» قبل الفعل غالباً = do للتأكيد."
+},
+{
+"en": "Too much emphasis sounds emotional — in claims and reports choose one strong sentence, not five.",
+"ar": "التأكيد الكتير بيبان عاطفي — في المطالبات والتقارير اختار جملة قوية واحدة، مش خمسة."
+},
+{
+"en": "Level-up trick: rewrite three sentences from a complaint letter using So… that, emphatic do, and whatsoever — then keep the best one.",
+"ar": "حيلة للمستوى الأعلى: اكتب تلات جمل من جواب شكوى بـ So… that و do للتأكيد و whatsoever — وبعدين خلّي أحسن واحدة بس."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "So great ___ the demand that we ran out of stock.",
+"options": [
+"the demand was",
+"was",
+"it was"
+],
+"answer": 1,
+"explain": {
+"en": "So + adj + be + subject.",
+"ar": "So + صفة + be + الفاعل."
+}
+},
+{
+"type": "mcq",
+"q": "___ was the pressure that he resigned.",
+"options": [
+"So",
+"Such",
+"Very"
+],
+"answer": 1,
+"explain": {
+"en": "Such + be + noun.",
+"ar": "Such + be + اسم."
+}
+},
+{
+"type": "mcq",
+"q": "I ___ understand your concern.",
+"options": [
+"do",
+"does",
+"am"
+],
+"answer": 0,
+"explain": {
+"en": "Emphatic do + base verb (I).",
+"ar": "do للتأكيد + الفعل (I)."
+}
+},
+{
+"type": "gap",
+"q": "She ___ call — twice! (emphatic past)",
+"accepted": [
+"did"
+],
+"explain": {
+"en": "Emphatic did + base verb.",
+"ar": "did للتأكيد + الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "This is by far ___ best offer.",
+"options": [
+"—",
+"the",
+"a"
+],
+"answer": 1,
+"explain": {
+"en": "by far + the + superlative.",
+"ar": "by far + the + أفعل التفضيل."
+}
+},
+{
+"type": "gap",
+"q": "There is no doubt ___. (strong: at all)",
+"accepted": [
+"whatsoever"
+],
+"explain": {
+"en": "no … whatsoever.",
+"ar": "no … whatsoever."
+}
+},
+{
+"type": "mcq",
+"q": "What on ___ happened?",
+"options": [
+"earth",
+"world",
+"ground"
+],
+"answer": 0,
+"explain": {
+"en": "What on earth…?",
+"ar": "What on earth…?"
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I do understood.",
+"I do understand.",
+"I do understanding."
+],
+"answer": 1,
+"explain": {
+"en": "do + base verb.",
+"ar": "do + الفعل الأصلي."
+}
+},
+{
+"type": "order",
+"tokens": [
+"was",
+"So strong",
+"the wind",
+"that the crane stopped"
+],
+"answer": "So strong was the wind that the crane stopped",
+"explain": {
+"en": "So + adj + be + subject + that…",
+"ar": "So + صفة + be + الفاعل + that…"
+}
+},
+{
+"type": "order",
+"tokens": [
+"appreciate",
+"I",
+"do",
+"your help"
+],
+"answer": "I do appreciate your help",
+"explain": {
+"en": "Emphatic do + verb.",
+"ar": "do للتأكيد + الفعل."
+}
+}
+]
+},
+{
+"id": "g-c2-register",
+"level": "C2",
+"title": {
+"en": "Register: formal vs informal grammar",
+"ar": "المستوى اللغوي: قواعد الرسمي وغير الرسمي"
+},
+"summary": {
+"en": "Switch style correctly: formal English uses passives, nouns, whom, full forms and Latin-based verbs (We regret to inform you…); informal English uses contractions, phrasal verbs, get, and ellipsis (Sorry, can’t make it).",
+"ar": "بدّل الأسلوب صح: الرسمي بيستخدم المبني للمجهول والأسماء و whom والصيغ الكاملة والأفعال اللاتينية، زي We regret to inform you… وغير الرسمي بيستخدم الاختصارات والأفعال المركبة و get والحذف، زي Sorry, can’t make it."
+},
+"explain": [
+{
+"en": "Formal grammar: full forms (do not, cannot), passive and impersonal structures (It has been decided that…), nominalisation, whom and preposition before the relative (the person to whom I spoke), single-word Latin verbs (obtain, require, commence, inform), and inversion (Should you require…).",
+"ar": "قواعد الرسمي: الصيغ الكاملة (do not و cannot)، والمبني للمجهول والتراكيب غير الشخصية (It has been decided that…)، وتحويل الأفعال لأسماء، و whom وحرف الجر قبل الضمير الموصول (the person to whom I spoke)، والأفعال اللاتينية (obtain و require و commence و inform)، والقلب (Should you require…)."
+},
+{
+"en": "Informal grammar: contractions (don’t, I’ll), phrasal verbs (get, find out, put off, sort out), get-passive (got delayed), preposition at the end (the guy I spoke to), ellipsis (Sounds good. See you then.), question tags and fillers (you know, kind of).",
+"ar": "قواعد غير الرسمي: الاختصارات (don’t و I’ll)، والأفعال المركبة (get و find out و put off و sort out)، والمجهول بـ get (got delayed)، وحرف الجر في الآخر (the guy I spoke to)، والحذف (Sounds good. See you then.)، والذيول والكلام المالي (you know و kind of)."
+},
+{
+"en": "Neutral professional English sits in the middle — most work emails: clear, polite, some contractions (I’ll, we’re), active voice, simple words. Match your reader: a contract, a client email, and a WhatsApp to a colleague need three different registers.",
+"ar": "الإنجليزي المهني المحايد في النص — معظم إيميلات الشغل: واضح ومؤدب، شوية اختصارات (I’ll و we’re)، مبني للمعلوم، وكلمات بسيطة. ناسب اللي بيقراك: العقد، وإيميل العميل، والواتساب لزميلك محتاجين تلات مستويات مختلفة."
+}
+],
+"table": {
+"caption": {
+"en": "Same message, three registers",
+"ar": "نفس الرسالة، تلات مستويات"
+},
+"head": [
+"Style",
+"Example"
+],
+"rows": [
+[
+"formal",
+"We regret to inform you that the meeting has been postponed."
+],
+[
+"neutral",
+"Unfortunately, we’ve postponed the meeting."
+],
+[
+"informal",
+"Sorry — the meeting’s been put off."
+],
+[
+"formal",
+"Should you require any assistance, please do not hesitate to contact me."
+],
+[
+"neutral",
+"If you need any help, feel free to contact me."
+],
+[
+"informal",
+"Need a hand? Just give me a shout."
+]
+]
+},
+"examples": [
+{
+"en": "We regret to inform you that the tender has been cancelled.",
+"ar": "نأسف لإبلاغكم بإلغاء المناقصة."
+},
+{
+"en": "Unfortunately, the tender has been cancelled.",
+"ar": "للأسف المناقصة اتلغت."
+},
+{
+"en": "Bad news — they’ve called off the tender.",
+"ar": "خبر وحش — لغوا المناقصة."
+},
+{
+"en": "The consultant to whom the letter was addressed has left.",
+"ar": "الاستشاري اللي الجواب كان موجه ليه ساب."
+},
+{
+"en": "Could you sort out the invoices before Thursday?",
+"ar": "ممكن تظبط الفواتير قبل الخميس؟"
+},
+{
+"en": "Should you require any further information, please contact the undersigned.",
+"ar": "لو احتجتوا أي معلومات إضافية، برجاء التواصل مع الموقع أدناه."
+}
+],
+"mistakes": [
+{
+"wrong": "Dear Sir, we’re gonna start on Sunday.",
+"right": "Dear Sir, we will commence works on Sunday.",
+"why": {
+"en": "Formal letter → no slang, full forms.",
+"ar": "جواب رسمي ← من غير عامية وبصيغ كاملة."
+}
+},
+{
+"wrong": "the person who I spoke to him",
+"right": "the person I spoke to / the person to whom I spoke",
+"why": {
+"en": "No extra pronoun after the relative.",
+"ar": "مفيش ضمير زيادة بعد الموصول."
+}
+},
+{
+"wrong": "Hey Mr. Ahmed, pls send the docs asap!!",
+"right": "Dear Mr Ahmed, could you please send the documents at your earliest convenience?",
+"why": {
+"en": "Client email → neutral / formal.",
+"ar": "إيميل لعميل ← محايد أو رسمي."
+}
+},
+{
+"wrong": "to who it may concern",
+"right": "To whom it may concern",
+"why": {
+"en": "After a preposition → whom.",
+"ar": "بعد حرف الجر ← whom."
+}
+}
+],
+"tips": [
+{
+"en": "Formal ≠ long. “Please find the invoice attached.” is formal and short. Avoid stacking clichés.",
+"ar": "رسمي مش معناه طويل. «Please find the invoice attached.» رسمية وقصيرة. متكوّمش عبارات محفوظة."
+},
+{
+"en": "Contracts and specifications: shall / will, the passive, and Latin verbs (commence, terminate, notify). Emails to colleagues: phrasal verbs are fine.",
+"ar": "العقود والمواصفات: shall و will والمبني للمجهول والأفعال اللاتينية (commence و terminate و notify). وإيميلات الزمايل: الأفعال المركبة عادي."
+},
+{
+"en": "Arabic «الفصحى / العامية» is a helpful parallel — English has the same switch, but mostly through grammar and word choice, not a different language.",
+"ar": "«الفصحى والعامية» تشبيه مفيد — الإنجليزي فيه نفس التبديل، بس غالباً بالقواعد واختيار الكلمات، مش بلغة تانية."
+},
+{
+"en": "When unsure, choose neutral: polite, clear, active, a few contractions — it’s safe for almost every work situation.",
+"ar": "لو مش متأكد، اختار المحايد: مؤدب وواضح ومبني للمعلوم وشوية اختصارات — آمن في أغلب مواقف الشغل."
+},
+{
+"en": "Level-up trick: write one update three ways — formal letter to the client, neutral email to your manager, WhatsApp to a colleague.",
+"ar": "حيلة للمستوى الأعلى: اكتب تحديث واحد بتلات طرق — جواب رسمي للعميل، وإيميل محايد لمديرك، وواتساب لزميلك."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "Formal: “We ___ to inform you that the tender has been cancelled.”",
+"options": [
+"are sorry",
+"regret",
+"feel bad"
+],
+"answer": 1,
+"explain": {
+"en": "Formal → We regret to inform you.",
+"ar": "رسمي ← We regret to inform you."
+}
+},
+{
+"type": "mcq",
+"q": "Formal: “the person ___ I spoke”",
+"options": [
+"who",
+"to whom",
+"which"
+],
+"answer": 1,
+"explain": {
+"en": "Preposition + whom.",
+"ar": "حرف جر + whom."
+}
+},
+{
+"type": "mcq",
+"q": "Informal: “The meeting’s been ___ off.”",
+"options": [
+"put",
+"made",
+"taken"
+],
+"answer": 0,
+"explain": {
+"en": "put off = postpone (informal).",
+"ar": "put off = يأجل (غير رسمي)."
+}
+},
+{
+"type": "gap",
+"q": "Formal: “We will ___ works on Sunday.” (begin, Latin verb)",
+"accepted": [
+"commence"
+],
+"explain": {
+"en": "commence = begin (formal).",
+"ar": "commence = يبدأ (رسمي)."
+}
+},
+{
+"type": "mcq",
+"q": "Which is most suitable for a client email?",
+"options": [
+"Pls send docs asap!!",
+"Could you please send the documents by Thursday?",
+"Send the stuff now."
+],
+"answer": 1,
+"explain": {
+"en": "Neutral-formal and polite.",
+"ar": "محايد ورسمي ومؤدب."
+}
+},
+{
+"type": "gap",
+"q": "___ whom it may concern. (start of a formal letter)",
+"accepted": [
+"To"
+],
+"explain": {
+"en": "To whom it may concern.",
+"ar": "To whom it may concern."
+}
+},
+{
+"type": "mcq",
+"q": "Neutral version of “Should you require assistance…”",
+"options": [
+"If you need help…",
+"Need a hand?",
+"Whatever."
+],
+"answer": 0,
+"explain": {
+"en": "Neutral → If you need help.",
+"ar": "محايد ← If you need help."
+}
+},
+{
+"type": "mcq",
+"q": "Which is informal?",
+"options": [
+"The documents have been received.",
+"Got the docs, thanks!",
+"Receipt of the documents is acknowledged."
+],
+"answer": 1,
+"explain": {
+"en": "Ellipsis + get → informal.",
+"ar": "حذف + get ← غير رسمي."
+}
+},
+{
+"type": "order",
+"tokens": [
+"regret",
+"We",
+"to inform you",
+"that the tender",
+"has been cancelled"
+],
+"answer": "We regret to inform you that the tender has been cancelled",
+"explain": {
+"en": "Formal: regret to inform + that clause.",
+"ar": "رسمي: regret to inform + جملة that."
+}
+},
+{
+"type": "order",
+"tokens": [
+"to whom",
+"the consultant",
+"the letter",
+"was addressed"
+],
+"answer": "the consultant to whom the letter was addressed",
+"explain": {
+"en": "Formal relative: noun + to whom + clause.",
+"ar": "موصول رسمي: اسم + to whom + جملة."
+}
+}
+]
+},
+{
+"id": "g-c2-academic",
+"level": "C2",
+"title": {
+"en": "Academic grammar features",
+"ar": "قواعد الكتابة الأكاديمية"
+},
+"summary": {
+"en": "The grammar that makes writing sound academic: noun phrases (nominalisation), hedging, impersonal it and there, the passive, and precise linking. Useful for IELTS Writing Task 2, reports and research.",
+"ar": "القواعد اللي بتخلي كتابتك أكاديمية: العبارات الاسمية، والتحفّظ اللي اسمه hedging، و it و there غير الشخصية، والمبني للمجهول، والربط الدقيق. مفيدة لـ IELTS Writing Task 2 والتقارير والأبحاث."
+},
+"explain": [
+{
+"en": "Nominalisation: turn verbs and adjectives into nouns to pack more information into fewer words. “Costs increased rapidly, which worried managers” → “The rapid increase in costs caused concern among managers.” The noun phrase becomes the subject.",
+"ar": "التحويل لاسم، واسمه nominalisation: حوّل الأفعال والصفات لأسماء عشان تحط معلومات أكتر في كلام أقل. «Costs increased rapidly, which worried managers» تبقى «The rapid increase in costs caused concern among managers». العبارة الاسمية بقت هي الفاعل."
+},
+{
+"en": "Hedging: academic writers avoid absolute claims. Use modals (may, might, could), verbs (suggest, appear, tend to, indicate), adverbs (possibly, largely, arguably) and phrases (to some extent, in most cases): “This suggests that delays may be largely due to design changes.”",
+"ar": "التحفّظ، واسمه hedging: الكاتب الأكاديمي بيتجنب الأحكام المطلقة. استخدم أفعال ناقصة زي may و might و could، وأفعال زي suggest و appear و tend to و indicate، وظروف زي possibly و largely و arguably، وعبارات زي to some extent و in most cases: «This suggests that delays may be largely due to design changes.»"
+},
+{
+"en": "Impersonal structures keep the focus on ideas, not people: It is widely believed that… / It can be argued that… / There is evidence that… / The data were analysed… (passive). Avoid “I think” and “you” in formal academic writing.",
+"ar": "التراكيب غير الشخصية بتخلي التركيز على الأفكار مش الأشخاص: It is widely believed that… و It can be argued that… و There is evidence that… و The data were analysed… (مبني للمجهول). ابعد عن «I think» و «you» في الكتابة الأكاديمية الرسمية."
+}
+],
+"table": {
+"caption": {
+"en": "Everyday → academic",
+"ar": "عادي ← أكاديمي"
+},
+"head": [
+"Everyday",
+"Academic"
+],
+"rows": [
+[
+"Prices went up a lot.",
+"There was a sharp rise in prices."
+],
+[
+"This proves that…",
+"This suggests that…"
+],
+[
+"People think that…",
+"It is widely believed that…"
+],
+[
+"We measured the slabs.",
+"The slabs were measured."
+],
+[
+"Because the design changed…",
+"Owing to design changes…"
+],
+[
+"a lot of / lots of",
+"a considerable number of"
+],
+[
+"But…",
+"However, … / Nevertheless, …"
+],
+[
+"I think this is wrong.",
+"This view is arguably flawed."
+]
+]
+},
+"examples": [
+{
+"en": "The rapid growth of Jeddah has led to an increase in demand for housing.",
+"ar": "النمو السريع لجدة أدى لزيادة الطلب على السكن."
+},
+{
+"en": "These findings suggest that cost overruns may be linked to late design changes.",
+"ar": "النتايج دي بتشير إن تجاوز التكاليف ممكن يكون مرتبط بتعديلات التصميم المتأخرة."
+},
+{
+"en": "It is widely accepted that early planning reduces risk.",
+"ar": "من المتفق عليه على نطاق واسع إن التخطيط المبكر بيقلل المخاطر."
+},
+{
+"en": "There is limited evidence that longer working hours improve productivity.",
+"ar": "فيه أدلة محدودة إن ساعات الشغل الأطول بتحسّن الإنتاجية."
+},
+{
+"en": "The samples were tested in accordance with the specification.",
+"ar": "العينات اتختبرت طبقاً للمواصفات."
+},
+{
+"en": "To a large extent, the success of the project depended on the subcontractors.",
+"ar": "لحد كبير، نجاح المشروع كان معتمد على مقاولين الباطن."
+}
+],
+"mistakes": [
+{
+"wrong": "This proves that all projects fail because of design.",
+"right": "This suggests that many projects may fail partly because of design.",
+"why": {
+"en": "Hedge — avoid absolute claims.",
+"ar": "اتحفّظ — ابعد عن الأحكام المطلقة."
+}
+},
+{
+"wrong": "You can see that costs went up a lot.",
+"right": "It can be seen that costs rose considerably.",
+"why": {
+"en": "Impersonal it + formal verb.",
+"ar": "it غير الشخصية + فعل رسمي."
+}
+},
+{
+"wrong": "The increase of the prices was happened in 2025.",
+"right": "The increase in prices occurred in 2025.",
+"why": {
+"en": "increase IN; occur has no passive.",
+"ar": "increase IN؛ و occur مالهاش مبني للمجهول."
+}
+},
+{
+"wrong": "Lots of researchers thinks that…",
+"right": "A considerable number of researchers believe that…",
+"why": {
+"en": "Formal quantity + agreement.",
+"ar": "كمية رسمية + توافق الفعل."
+}
+}
+],
+"tips": [
+{
+"en": "Don’t over-hedge: “It may possibly perhaps suggest…” is weak. One hedge per claim is usually enough.",
+"ar": "متبالغش في التحفّظ: «It may possibly perhaps suggest…» ضعيفة. تحفّظ واحد لكل فكرة غالباً كفاية."
+},
+{
+"en": "Nominalisation partners: increase IN, decline IN, demand FOR, impact ON, reason FOR, effect ON, cause OF.",
+"ar": "حروف الجر مع الأسماء: increase IN و decline IN و demand FOR و impact ON و reason FOR و effect ON و cause OF."
+},
+{
+"en": "Don’t nominalise everything — too many nouns make text heavy. Mix noun phrases with clear active verbs.",
+"ar": "متحوّلش كل حاجة لاسم — الأسماء الكتير بتتقّل الكلام. اخلط العبارات الاسمية مع أفعال مبنية للمعلوم واضحة."
+},
+{
+"en": "IELTS Task 2 trick: start the body paragraph with a topic sentence using a noun phrase: “The main advantage of remote work is…”",
+"ar": "حيلة لـ IELTS Task 2: ابدأ فقرة الموضوع بجملة رئيسية فيها عبارة اسمية: «The main advantage of remote work is…»"
+},
+{
+"en": "Level-up trick: take one paragraph of your monthly cost report and rewrite it using two hedges, one impersonal it-structure and one nominalisation.",
+"ar": "حيلة للمستوى الأعلى: خد فقرة من تقرير التكاليف الشهري واكتبها تاني بتحفّظين، وتركيب it غير شخصي، وتحويل لاسم واحد."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "Most academic version:",
+"options": [
+"Prices went up a lot.",
+"There was a sharp rise in prices.",
+"Prices went up loads."
+],
+"answer": 1,
+"explain": {
+"en": "Noun phrase + formal adjective.",
+"ar": "عبارة اسمية + صفة رسمية."
+}
+},
+{
+"type": "mcq",
+"q": "Choose the best hedge: “The results ___ that the method works.”",
+"options": [
+"prove",
+"suggest",
+"show 100%"
+],
+"answer": 1,
+"explain": {
+"en": "suggest = careful claim.",
+"ar": "suggest = ادعاء حذر."
+}
+},
+{
+"type": "gap",
+"q": "It is widely ___ that education reduces poverty. (believe)",
+"accepted": [
+"believed"
+],
+"explain": {
+"en": "It is + past participle + that.",
+"ar": "It is + التصريف التالت + that."
+}
+},
+{
+"type": "mcq",
+"q": "There was a significant increase ___ costs.",
+"options": [
+"in",
+"of",
+"on"
+],
+"answer": 0,
+"explain": {
+"en": "increase IN something.",
+"ar": "increase IN."
+}
+},
+{
+"type": "mcq",
+"q": "Impersonal version of “You can see that…”:",
+"options": [
+"It can be seen that…",
+"You see that…",
+"We can see you…"
+],
+"answer": 0,
+"explain": {
+"en": "It can be seen that…",
+"ar": "It can be seen that…"
+}
+},
+{
+"type": "mcq",
+"q": "Nominalise: “The economy declined, so…”",
+"options": [
+"The decline in the economy…",
+"The economy decline in…",
+"The declined economy…"
+],
+"answer": 0,
+"explain": {
+"en": "decline IN + noun.",
+"ar": "decline IN + اسم."
+}
+},
+{
+"type": "gap",
+"q": "There is ___ evidence that this approach works. (limited / limitation)",
+"accepted": [
+"limited"
+],
+"explain": {
+"en": "Adjective before evidence.",
+"ar": "صفة قبل evidence."
+}
+},
+{
+"type": "mcq",
+"q": "Which is over-hedged?",
+"options": [
+"This may indicate a link.",
+"This could possibly perhaps maybe show a link.",
+"This suggests a link."
+],
+"answer": 1,
+"explain": {
+"en": "Too many hedges.",
+"ar": "تحفّظ كتير زيادة."
+}
+},
+{
+"type": "order",
+"tokens": [
+"suggest",
+"These",
+"findings",
+"that",
+"costs may rise"
+],
+"answer": "These findings suggest that costs may rise",
+"explain": {
+"en": "Hedged claim.",
+"ar": "ادعاء متحفّظ."
+}
+},
+{
+"type": "order",
+"tokens": [
+"believed",
+"It",
+"is",
+"widely",
+"that"
+],
+"answer": "It is widely believed that",
+"explain": {
+"en": "Impersonal it-structure.",
+"ar": "تركيب it غير شخصي."
+}
+}
+]
+}
+]
+}

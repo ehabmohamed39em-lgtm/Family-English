@@ -1,0 +1,3473 @@
+{
+"schema": "family-english-grammar",
+"schemaVersion": 1,
+"level": "B2",
+"topics": [
+{
+"id": "g-b2-third-conditional",
+"level": "B2",
+"title": {
+"en": "Third and mixed conditionals (If I had known…)",
+"ar": "الشرطية التالتة والمختلطة (لو كنت عرفت…)"
+},
+"summary": {
+"en": "Talk about the past that didn’t happen, and its results: If I had left earlier, I wouldn’t have missed the flight.",
+"ar": "تتكلم عن ماضي محصلش ونتايجه: If I had left earlier, I wouldn’t have missed the flight."
+},
+"explain": [
+{
+"en": "Third conditional = an imaginary past (it’s too late to change): If + had + 3rd form, would have + 3rd form. If I had studied, I would have passed. (I didn’t study, I didn’t pass.)",
+"ar": "الشرطية التالتة = ماضي خيالي (فات الأوان): If + had + التصريف التالت، would have + التصريف التالت. If I had studied, I would have passed (مذاكرتش ومنجحتش)."
+},
+{
+"en": "You can use could have / might have for possibility: If we had booked earlier, we could have got a cheaper ticket. Negative: If he hadn’t helped me, I wouldn’t have finished.",
+"ar": "ممكن تستخدم could have أو might have للاحتمال: If we had booked earlier, we could have got a cheaper ticket. والنفي: If he hadn’t helped me, I wouldn’t have finished."
+},
+{
+"en": "Mixed conditional = past cause → present result: If I had taken that job, I would be rich now. Or present situation → past result: If I spoke French, I would have got the job.",
+"ar": "الشرطية المختلطة = سبب في الماضي ← نتيجة في الحاضر: If I had taken that job, I would be rich now. أو حالة في الحاضر ← نتيجة في الماضي: If I spoke French, I would have got the job."
+}
+],
+"table": {
+"caption": {
+"en": "All the conditionals",
+"ar": "كل أنواع الشرط"
+},
+"head": [
+"Type",
+"If-part",
+"Result",
+"Example"
+],
+"rows": [
+[
+"zero (always true)",
+"present",
+"present",
+"If you heat ice, it melts."
+],
+[
+"first (real future)",
+"present",
+"will + verb",
+"If it rains, I’ll stay home."
+],
+[
+"second (unreal now)",
+"past",
+"would + verb",
+"If I had time, I’d help."
+],
+[
+"third (unreal past)",
+"had + 3rd form",
+"would have + 3rd form",
+"If I’d known, I’d have called."
+],
+[
+"mixed (past → now)",
+"had + 3rd form",
+"would + verb",
+"If I’d saved, I’d be rich now."
+],
+[
+"mixed (now → past)",
+"past",
+"would have + 3rd form",
+"If I were braver, I’d have said no."
+]
+]
+},
+"examples": [
+{
+"en": "If I had left earlier, I wouldn’t have missed the flight.",
+"ar": "لو كنت مشيت بدري، مكنتش الطيارة فاتتني."
+},
+{
+"en": "If you had told me, I would have helped you.",
+"ar": "لو كنت قولتلي، كنت ساعدتك."
+},
+{
+"en": "If we had checked the drawings, we could have avoided the mistake.",
+"ar": "لو كنا راجعنا الرسومات، كنا قدرنا نتفادى الغلطة."
+},
+{
+"en": "If I hadn’t moved to Jeddah, I wouldn’t have met so many great colleagues.",
+"ar": "لو مكنتش نقلت جدة، مكنتش قابلت زمايل حلوين كده."
+},
+{
+"en": "If I had learned English as a child, I would be fluent now.",
+"ar": "لو كنت اتعلمت إنجليزي وأنا صغير، كنت بقيت بطلاقة دلوقتي."
+},
+{
+"en": "If he were more careful, he wouldn’t have crashed the car.",
+"ar": "لو كان أحرص من كده، مكنش عمل حادثة بالعربية."
+}
+],
+"mistakes": [
+{
+"wrong": "If I would have known, I would have called.",
+"right": "If I had known, I would have called.",
+"why": {
+"en": "No would in the if-part.",
+"ar": "مفيش would في جزء if."
+}
+},
+{
+"wrong": "If I had known, I would called.",
+"right": "If I had known, I would have called.",
+"why": {
+"en": "would have + 3rd form.",
+"ar": "would have + التصريف التالت."
+}
+},
+{
+"wrong": "If I had knew…",
+"right": "If I had known…",
+"why": {
+"en": "had + 3rd form (known).",
+"ar": "had + التصريف التالت (known)."
+}
+},
+{
+"wrong": "If I had studied, I would have passed now. (present result)",
+"right": "If I had studied, I would be a doctor now.",
+"why": {
+"en": "Present result → would + verb (mixed).",
+"ar": "نتيجة في الحاضر ← would + فعل (مختلطة)."
+}
+}
+],
+"tips": [
+{
+"en": "Egyptian «لو كنت… كنت…» about the past = third conditional: لو كنت عرفت كنت جيت = If I’d known, I’d have come.",
+"ar": "«لو كنت… كنت…» عن الماضي = الشرطية التالتة: لو كنت عرفت كنت جيت = If I’d known, I’d have come."
+},
+{
+"en": "In speech, ’d appears twice with two meanings: If I’d (= had) known, I’d (= would) have come. The one after if is always had.",
+"ar": "في الكلام ’d بتيجي مرتين بمعنيين: If I’d (= had) known, I’d (= would) have come. اللي بعد if دايماً had."
+},
+{
+"en": "Pronunciation: would have = /ˈwʊdəv/ (“woulda”), could have = “coulda”. But never write “would of”.",
+"ar": "النطق: would have = /ˈwʊdəv/ («وُدَف»)، و could have = «كُدَف». بس متكتبش أبداً would of."
+},
+{
+"en": "Great for lessons learned at work: “If we had issued the variation earlier, we wouldn’t have lost the claim.”",
+"ar": "ممتازة للدروس المستفادة في الشغل: «If we had issued the variation earlier, we wouldn’t have lost the claim.»"
+},
+{
+"en": "Level-up trick: think of 3 decisions that changed your life and say them as third and mixed conditionals: “If I hadn’t studied cost control, I wouldn’t be in Jeddah now.”",
+"ar": "حيلة للمستوى الأعلى: افتكر 3 قرارات غيرت حياتك وقولهم بالشرطية التالتة والمختلطة: «If I hadn’t studied cost control, I wouldn’t be in Jeddah now.»"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "If I had known, I ___ you.",
+"options": [
+"would call",
+"would have called",
+"had called"
+],
+"answer": 1,
+"explain": {
+"en": "Third conditional → would have + 3rd form.",
+"ar": "التالتة ← would have + التصريف التالت."
+}
+},
+{
+"type": "gap",
+"q": "If she ___ (study) harder, she would have passed.",
+"accepted": [
+"had studied",
+"'d studied"
+],
+"explain": {
+"en": "if + had + 3rd form.",
+"ar": "if + had + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "If we ___ earlier, we wouldn’t have missed the train.",
+"options": [
+"left",
+"had left",
+"would have left"
+],
+"answer": 1,
+"explain": {
+"en": "Unreal past → had + 3rd form.",
+"ar": "ماضي خيالي ← had + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "If I had taken that job, I ___ rich now.",
+"options": [
+"would be",
+"would have been",
+"will be"
+],
+"answer": 0,
+"explain": {
+"en": "Past cause → present result → would + verb.",
+"ar": "سبب ماضي ← نتيجة دلوقتي ← would + فعل."
+}
+},
+{
+"type": "gap",
+"q": "If he hadn’t helped me, I wouldn’t ___ finished. (one word)",
+"accepted": [
+"have"
+],
+"explain": {
+"en": "would (not) have + 3rd form.",
+"ar": "would (not) have + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"If I would have seen him, I’d have told him.",
+"If I had seen him, I’d have told him.",
+"If I saw him, I’d have told him."
+],
+"answer": 1,
+"explain": {
+"en": "No would after if.",
+"ar": "مفيش would بعد if."
+}
+},
+{
+"type": "mcq",
+"q": "If I spoke French, I ___ the job last year.",
+"options": [
+"would get",
+"would have got",
+"had got"
+],
+"answer": 1,
+"explain": {
+"en": "Present situation → past result.",
+"ar": "حالة دلوقتي ← نتيجة في الماضي."
+}
+},
+{
+"type": "mcq",
+"q": "“If I’d known…” — what does ’d mean here?",
+"options": [
+"would",
+"had",
+"did"
+],
+"answer": 1,
+"explain": {
+"en": "’d after if = had.",
+"ar": "’d بعد if = had."
+}
+},
+{
+"type": "order",
+"tokens": [
+"had",
+"If I",
+"known",
+"I would have",
+"called you"
+],
+"answer": "If I had known I would have called you",
+"explain": {
+"en": "If + had + 3rd form, would have + 3rd form.",
+"ar": "If + had + التصريف التالت، would have + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"would",
+"If I had saved money",
+"I",
+"be rich now"
+],
+"answer": "If I had saved money I would be rich now",
+"explain": {
+"en": "Mixed: past → present.",
+"ar": "مختلطة: ماضي ← حاضر."
+}
+}
+]
+},
+{
+"id": "g-b2-future-perfect",
+"level": "B2",
+"title": {
+"en": "Future continuous and future perfect (This time tomorrow I’ll be flying)",
+"ar": "المستقبل المستمر والمستقبل التام"
+},
+"summary": {
+"en": "Say what will be in progress at a future time, and what will be finished by a future time: This time tomorrow I’ll be flying. By June we’ll have finished the project.",
+"ar": "تقول إيه اللي هيكون شغال في وقت معين في المستقبل، وإيه اللي هيكون خلص قبل وقت معين: This time tomorrow I’ll be flying و By June we’ll have finished the project."
+},
+"explain": [
+{
+"en": "Future continuous: will be + -ing = in progress at a time in the future: At 10 tomorrow I’ll be meeting the client. Don’t call at 8 — we’ll be having dinner.",
+"ar": "المستقبل المستمر: will be + ing = شغال في وقت معين في المستقبل: At 10 tomorrow I’ll be meeting the client و Don’t call at 8 — we’ll be having dinner."
+},
+{
+"en": "Future perfect: will have + 3rd form = finished before a time in the future (often with by): By Friday I’ll have sent the report. By 2030 they will have built the new stadium.",
+"ar": "المستقبل التام: will have + التصريف التالت = هيكون خلص قبل وقت في المستقبل (غالباً مع by): By Friday I’ll have sent the report و By 2030 they will have built the new stadium."
+},
+{
+"en": "Future continuous also makes polite questions about plans: Will you be using the car tonight? (= I’m not asking you to do anything; I just want to know.)",
+"ar": "المستقبل المستمر كمان بيعمل أسئلة مؤدبة عن الخطط: Will you be using the car tonight? (يعني مش بطلب منك حاجة، عايز أعرف بس)."
+}
+],
+"table": {
+"caption": {
+"en": "Forms",
+"ar": "الأشكال"
+},
+"head": [
+"Tense",
+"Form",
+"Example"
+],
+"rows": [
+[
+"future continuous +",
+"will be + -ing",
+"I’ll be working at 9."
+],
+[
+"future continuous −",
+"won’t be + -ing",
+"She won’t be coming tonight."
+],
+[
+"future continuous ?",
+"Will you be + -ing?",
+"Will you be using the printer?"
+],
+[
+"future perfect +",
+"will have + 3rd form",
+"We’ll have finished by June."
+],
+[
+"future perfect −",
+"won’t have + 3rd form",
+"They won’t have arrived by 5."
+],
+[
+"future perfect ?",
+"Will you have + 3rd form?",
+"Will you have finished by Sunday?"
+]
+]
+},
+"examples": [
+{
+"en": "This time tomorrow I’ll be flying to Cairo.",
+"ar": "بكرة في نفس الوقت ده هكون طاير على القاهرة."
+},
+{
+"en": "Don’t call at 3 — I’ll be sitting in a meeting.",
+"ar": "متتصلش الساعة 3 — هكون في اجتماع."
+},
+{
+"en": "By the end of the month, we’ll have closed the accounts.",
+"ar": "مع آخر الشهر هنكون قفلنا الحسابات."
+},
+{
+"en": "By the time you arrive, I’ll have cooked dinner.",
+"ar": "على ما توصل هكون طبخت العشا."
+},
+{
+"en": "Will you be passing the pharmacy on your way home?",
+"ar": "هتعدي على الصيدلية وإنت مروح؟"
+},
+{
+"en": "By next year, I’ll have worked here for three years.",
+"ar": "السنة الجاية هكون كملت تلات سنين هنا."
+}
+],
+"mistakes": [
+{
+"wrong": "At 10 tomorrow I’ll meet the client. (in progress)",
+"right": "At 10 tomorrow I’ll be meeting the client.",
+"why": {
+"en": "In progress at a future time → will be + -ing.",
+"ar": "شغال في وقت مستقبلي ← will be + ing."
+}
+},
+{
+"wrong": "By Friday I’ll finish the report. (completed before)",
+"right": "By Friday I’ll have finished the report.",
+"why": {
+"en": "Completed before a future time → will have + 3rd form.",
+"ar": "يخلص قبل وقت مستقبلي ← will have + التصريف التالت."
+}
+},
+{
+"wrong": "By the time you will arrive, I’ll have left.",
+"right": "By the time you arrive, I’ll have left.",
+"why": {
+"en": "After by the time / when / before → present simple.",
+"ar": "بعد by the time و when و before ← مضارع بسيط."
+}
+},
+{
+"wrong": "I will have finish it.",
+"right": "I will have finished it.",
+"why": {
+"en": "will have + 3rd form.",
+"ar": "will have + التصريف التالت."
+}
+}
+],
+"tips": [
+{
+"en": "by = not later than (قبل أو في): by Friday. until = continuing up to (لحد): I’ll be here until Friday. Future perfect usually goes with by.",
+"ar": "by = مش بعد (قبل أو في): by Friday. و until = مستمر لحد: I’ll be here until Friday. والمستقبل التام غالباً مع by."
+},
+{
+"en": "Project language: “By the end of Q2, we will have completed 60% of the structure.” — perfect for progress reports.",
+"ar": "لغة المشاريع: «By the end of Q2, we will have completed 60% of the structure.» — ممتازة لتقارير التقدم."
+},
+{
+"en": "Polite trick: “Will you be needing anything else?” sounds softer than “Do you need anything else?”.",
+"ar": "حيلة للأدب: «Will you be needing anything else?» أنعم من «Do you need anything else?»."
+},
+{
+"en": "Contractions in speech: I’ll be /aɪl bi/, I’ll have /aɪl əv/ — very light “have”.",
+"ar": "الاختصار في الكلام: I’ll be و I’ll have — الـ have خفيفة جداً."
+},
+{
+"en": "Level-up trick: describe tomorrow at 8 am, 1 pm and 9 pm (future continuous), then 3 things you’ll have done by the end of the year (future perfect).",
+"ar": "حيلة للمستوى الأعلى: اوصف بكرة الساعة 8 الصبح و1 الضهر و9 بالليل (مستقبل مستمر)، وبعدين 3 حاجات هتكون عملتها قبل آخر السنة (مستقبل تام)."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "This time tomorrow I ___ to Cairo.",
+"options": [
+"will fly",
+"will be flying",
+"will have flown"
+],
+"answer": 1,
+"explain": {
+"en": "In progress at a future time → will be + -ing.",
+"ar": "شغال في وقت مستقبلي ← will be + ing."
+}
+},
+{
+"type": "mcq",
+"q": "By Friday we ___ the report.",
+"options": [
+"will finish",
+"will be finishing",
+"will have finished"
+],
+"answer": 2,
+"explain": {
+"en": "Completed before → will have + 3rd form.",
+"ar": "يخلص قبل ← will have + التصريف التالت."
+}
+},
+{
+"type": "gap",
+"q": "Don’t call at 8 — we’ll be ___ (have) dinner.",
+"accepted": [
+"having"
+],
+"explain": {
+"en": "will be + -ing.",
+"ar": "will be + ing."
+}
+},
+{
+"type": "gap",
+"q": "By 2030 they will have ___ (build) the stadium.",
+"accepted": [
+"built"
+],
+"explain": {
+"en": "will have + 3rd form (built).",
+"ar": "will have + التصريف التالت (built)."
+}
+},
+{
+"type": "mcq",
+"q": "By the time you ___, I’ll have left.",
+"options": [
+"arrive",
+"will arrive",
+"will have arrived"
+],
+"answer": 0,
+"explain": {
+"en": "After by the time → present simple.",
+"ar": "بعد by the time ← مضارع بسيط."
+}
+},
+{
+"type": "mcq",
+"q": "___ you be using the car tonight?",
+"options": [
+"Will",
+"Are",
+"Do"
+],
+"answer": 0,
+"explain": {
+"en": "Polite plan question → Will you be + -ing?",
+"ar": "سؤال مؤدب عن الخطة ← Will you be + ing؟"
+}
+},
+{
+"type": "mcq",
+"q": "I’ll stay here ___ Friday. (continuing up to)",
+"options": [
+"by",
+"until",
+"since"
+],
+"answer": 1,
+"explain": {
+"en": "Continuing up to → until.",
+"ar": "مستمر لحد ← until."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"By June I’ll have finish it.",
+"By June I’ll have finished it.",
+"By June I’ll finished it."
+],
+"answer": 1,
+"explain": {
+"en": "will have + 3rd form.",
+"ar": "will have + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"be",
+"I'll",
+"meeting",
+"the client",
+"at 10"
+],
+"answer": "I'll be meeting the client at 10",
+"explain": {
+"en": "will be + -ing + time.",
+"ar": "will be + ing + الوقت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"have",
+"We'll",
+"finished",
+"by June"
+],
+"answer": "We'll have finished by June",
+"explain": {
+"en": "will have + 3rd form + by.",
+"ar": "will have + التصريف التالت + by."
+}
+}
+]
+},
+{
+"id": "g-b2-wish-past",
+"level": "B2",
+"title": {
+"en": "wish / if only (past regrets): I wish I had studied",
+"ar": "wish و if only للندم على الماضي"
+},
+"summary": {
+"en": "Express regret about the past: I wish I had studied harder. If only I hadn’t said that!",
+"ar": "تعبّر عن الندم على حاجة في الماضي: I wish I had studied harder و If only I hadn’t said that!"
+},
+"explain": [
+{
+"en": "wish / if only + had + 3rd form = regret about the past (it happened differently): I wish I had bought that flat. (I didn’t buy it.) If only I hadn’t lost my temper. (I did lose it.)",
+"ar": "wish / if only + had + التصريف التالت = ندم على الماضي (اللي حصل كان غير كده): I wish I had bought that flat (مشتريتهاش). و If only I hadn’t lost my temper (اتعصبت فعلاً)."
+},
+{
+"en": "Remember the full picture: present wish → past simple (I wish I knew); past regret → past perfect (I wish I had known); complaint about someone → would (I wish you would listen).",
+"ar": "افتكر الصورة كاملة: أمنية للحاضر ← ماضي بسيط (I wish I knew)؛ ندم على الماضي ← ماضي تام (I wish I had known)؛ شكوى من حد ← would (I wish you would listen)."
+},
+{
+"en": "Similar regret structures: should have + 3rd form (I should have called you), it’s a pity / it’s a shame that… (It’s a shame we didn’t go), I regret + -ing (I regret not learning English earlier).",
+"ar": "تراكيب شبهها للندم: should have + التصريف التالت (I should have called you)، و it’s a pity / it’s a shame that… (It’s a shame we didn’t go)، و I regret + ing (I regret not learning English earlier)."
+}
+],
+"table": {
+"caption": {
+"en": "wish: present, past, complaint",
+"ar": "wish: حاضر وماضي وشكوى"
+},
+"head": [
+"Time",
+"Form",
+"Example"
+],
+"rows": [
+[
+"present (unreal now)",
+"wish + past simple",
+"I wish I lived near the sea."
+],
+[
+"ability now",
+"wish + could",
+"I wish I could drive."
+],
+[
+"past (regret)",
+"wish + had + 3rd form",
+"I wish I had studied harder."
+],
+[
+"past (negative)",
+"wish + hadn’t + 3rd form",
+"I wish I hadn’t eaten so much."
+],
+[
+"annoying behaviour",
+"wish + person + would",
+"I wish you would stop shouting."
+],
+[
+"strong regret",
+"If only + had + 3rd form",
+"If only we had left earlier!"
+]
+]
+},
+"examples": [
+{
+"en": "I wish I had started learning English earlier.",
+"ar": "يا ريتني كنت بدأت أتعلم إنجليزي بدري."
+},
+{
+"en": "If only I hadn’t sold my car!",
+"ar": "يا ريتني ما كنت بعت عربيتي!"
+},
+{
+"en": "I wish we had taken more photos at the wedding.",
+"ar": "يا ريتنا كنا صورنا أكتر في الفرح."
+},
+{
+"en": "She wishes she hadn’t accepted the offer.",
+"ar": "ندمانة إنها قبلت العرض."
+},
+{
+"en": "I should have checked the quantities before signing.",
+"ar": "كان المفروض أراجع الكميات قبل ما أمضي."
+},
+{
+"en": "I regret not visiting my grandparents more often.",
+"ar": "ندمان إني مكنتش بزور جدي وجدتي أكتر."
+}
+],
+"mistakes": [
+{
+"wrong": "I wish I studied harder at school. (past regret)",
+"right": "I wish I had studied harder at school.",
+"why": {
+"en": "Past regret → had + 3rd form.",
+"ar": "ندم على الماضي ← had + التصريف التالت."
+}
+},
+{
+"wrong": "I wish I would have known.",
+"right": "I wish I had known.",
+"why": {
+"en": "Don’t use would have after wish.",
+"ar": "متستخدمش would have بعد wish."
+}
+},
+{
+"wrong": "If only I didn’t say that yesterday.",
+"right": "If only I hadn’t said that yesterday.",
+"why": {
+"en": "Past → hadn’t + 3rd form.",
+"ar": "الماضي ← hadn’t + التصريف التالت."
+}
+},
+{
+"wrong": "I regret to not learn English.",
+"right": "I regret not learning English.",
+"why": {
+"en": "regret + not + -ing for past regrets.",
+"ar": "regret + not + ing للندم على الماضي."
+}
+}
+],
+"tips": [
+{
+"en": "Egyptian «يا ريتني كنت…» = I wish I had…; «يا ريتني ما كنتش…» = I wish I hadn’t…",
+"ar": "«يا ريتني كنت…» = I wish I had…؛ و«يا ريتني ما كنتش…» = I wish I hadn’t…"
+},
+{
+"en": "The tense goes one step back: now → past simple, past → past perfect. Same logic as the 2nd and 3rd conditionals.",
+"ar": "الزمن بيرجع خطوة لورا: الحاضر ← ماضي بسيط، والماضي ← ماضي تام. نفس منطق الشرطية التانية والتالتة."
+},
+{
+"en": "At work, “I should have…” and “We should have…” sound professional and honest in lessons-learned meetings.",
+"ar": "في الشغل «I should have…» و «We should have…» بتبان محترفة وصريحة في اجتماعات الدروس المستفادة."
+},
+{
+"en": "regret + -ing = sorry about the past (I regret saying that). regret + to = formal bad news (We regret to inform you…).",
+"ar": "regret + ing = ندمان على الماضي (I regret saying that). و regret + to = خبر وحش رسمي (We regret to inform you…)."
+},
+{
+"en": "Level-up trick: write 3 regrets (I wish I had…), then turn each into advice for your son: “Start early, don’t wait like I did.”",
+"ar": "حيلة للمستوى الأعلى: اكتب 3 حاجات ندمان عليها (I wish I had…)، وحوّل كل واحدة لنصيحة لابنك: «Start early, don’t wait like I did.»"
+}
+],
+"exercises": [
+{
+"type": "gap",
+"q": "I wish I ___ (study) harder at school. (past)",
+"accepted": [
+"had studied",
+"'d studied"
+],
+"explain": {
+"en": "Past regret → had + 3rd form.",
+"ar": "ندم على الماضي ← had + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "If only I ___ that yesterday!",
+"options": [
+"didn’t say",
+"hadn’t said",
+"wouldn’t say"
+],
+"answer": 1,
+"explain": {
+"en": "Past → hadn’t + 3rd form.",
+"ar": "الماضي ← hadn’t + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "I wish I ___ the answer now.",
+"options": [
+"know",
+"knew",
+"had known"
+],
+"answer": 1,
+"explain": {
+"en": "Present wish → past simple.",
+"ar": "أمنية للحاضر ← ماضي بسيط."
+}
+},
+{
+"type": "mcq",
+"q": "I wish you ___ stop interrupting me.",
+"options": [
+"would",
+"had",
+"will"
+],
+"answer": 0,
+"explain": {
+"en": "Annoying behaviour → would.",
+"ar": "تصرف مزعج ← would."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I wish I would have gone.",
+"I wish I had gone.",
+"I wish I went yesterday."
+],
+"answer": 1,
+"explain": {
+"en": "Past regret → had + 3rd form.",
+"ar": "ندم على الماضي ← had + التصريف التالت."
+}
+},
+{
+"type": "gap",
+"q": "I should ___ called you. (one word)",
+"accepted": [
+"have"
+],
+"explain": {
+"en": "should have + 3rd form.",
+"ar": "should have + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "I regret ___ English earlier.",
+"options": [
+"not learning",
+"to not learn",
+"not learn"
+],
+"answer": 0,
+"explain": {
+"en": "regret + not + -ing.",
+"ar": "regret + not + ing."
+}
+},
+{
+"type": "gap",
+"q": "She wishes she ___ (not / accept) the offer. (short form)",
+"accepted": [
+"hadn't accepted",
+"had not accepted"
+],
+"explain": {
+"en": "wish + hadn’t + 3rd form.",
+"ar": "wish + hadn’t + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"had",
+"I wish",
+"I",
+"started",
+"earlier"
+],
+"answer": "I wish I had started earlier",
+"explain": {
+"en": "wish + subject + had + 3rd form.",
+"ar": "wish + الفاعل + had + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"hadn't",
+"If only",
+"we",
+"left",
+"so late"
+],
+"answer": "If only we hadn't left so late",
+"explain": {
+"en": "If only + subject + hadn’t + 3rd form.",
+"ar": "If only + الفاعل + hadn’t + التصريف التالت."
+}
+}
+]
+},
+{
+"id": "g-b2-passive-all",
+"level": "B2",
+"title": {
+"en": "Passive in all tenses + have something done",
+"ar": "المبني للمجهول بكل الأزمنة + have something done"
+},
+"summary": {
+"en": "Use the passive in every tense (is being built, has been approved, will have been finished) and say when someone else does a job for you: I had my car serviced.",
+"ar": "استخدم المبني للمجهول في كل الأزمنة (is being built و has been approved و will have been finished)، وقول إن حد تاني عملك حاجة: I had my car serviced."
+},
+"explain": [
+{
+"en": "The passive is always be (in the right tense) + 3rd form. Only be changes: is built, is being built, was built, was being built, has been built, had been built, will be built, will have been built, can be built, must have been built.",
+"ar": "المبني للمجهول دايماً be (في الزمن المناسب) + التصريف التالت. اللي بيتغير be بس: is built و is being built و was built و has been built و will be built و can be built، وهكذا."
+},
+{
+"en": "Use it when the action matters more than who did it, or the doer is unknown or obvious: The tower is being built. The payment has been approved. The site will have been handed over by June.",
+"ar": "بنستخدمه لما الفعل أهم من اللي عمله، أو لما الفاعل مش معروف أو واضح: The tower is being built و The payment has been approved."
+},
+{
+"en": "have / get + object + 3rd form = someone else does it for you (a service): I had my car serviced. We’re having the flat painted. I need to get my hair cut. Also for bad experiences: He had his phone stolen.",
+"ar": "have / get + المفعول + التصريف التالت = حد تاني بيعملهالك (خدمة): I had my car serviced و We’re having the flat painted و I need to get my hair cut. وكمان للحاجات الوحشة: He had his phone stolen."
+}
+],
+"table": {
+"caption": {
+"en": "be + 3rd form in every tense",
+"ar": "be + التصريف التالت في كل زمن"
+},
+"head": [
+"Tense",
+"Passive",
+"Example"
+],
+"rows": [
+[
+"present simple",
+"am / is / are + 3rd",
+"Reports are sent weekly."
+],
+[
+"present continuous",
+"is being + 3rd",
+"The bridge is being repaired."
+],
+[
+"past simple",
+"was / were + 3rd",
+"The contract was signed."
+],
+[
+"present perfect",
+"has / have been + 3rd",
+"The invoice has been paid."
+],
+[
+"future / modal",
+"will / can / must be + 3rd",
+"It will be delivered tomorrow."
+],
+[
+"future perfect",
+"will have been + 3rd",
+"It will have been finished by June."
+],
+[
+"have something done",
+"have + object + 3rd",
+"I had my car washed."
+]
+]
+},
+"examples": [
+{
+"en": "The new stadium is being built near the airport.",
+"ar": "الاستاد الجديد بيتبني جنب المطار."
+},
+{
+"en": "The variation has been approved by the client.",
+"ar": "التعديل اتعتمد من العميل."
+},
+{
+"en": "All the drawings must be checked before issue.",
+"ar": "كل الرسومات لازم تتراجع قبل الإصدار."
+},
+{
+"en": "The project will have been completed by 2028.",
+"ar": "المشروع هيكون خلص قبل 2028."
+},
+{
+"en": "We’re having our kitchen redone next month.",
+"ar": "هنجدد المطبخ الشهر الجاي (حد هيعمله لنا)."
+},
+{
+"en": "I had my phone screen replaced yesterday.",
+"ar": "غيرت شاشة الموبايل امبارح (عند محل)."
+}
+],
+"mistakes": [
+{
+"wrong": "The bridge is repairing now.",
+"right": "The bridge is being repaired now.",
+"why": {
+"en": "Passive continuous → is being + 3rd form.",
+"ar": "المبني للمجهول المستمر ← is being + التصريف التالت."
+}
+},
+{
+"wrong": "The invoice has paid.",
+"right": "The invoice has been paid.",
+"why": {
+"en": "Present perfect passive → has been + 3rd form.",
+"ar": "المضارع التام للمجهول ← has been + التصريف التالت."
+}
+},
+{
+"wrong": "I cut my hair at the barber’s.",
+"right": "I had my hair cut at the barber’s.",
+"why": {
+"en": "Someone else did it → have something done.",
+"ar": "حد تاني عملها ← have something done."
+}
+},
+{
+"wrong": "I had repaired my car. (by a mechanic)",
+"right": "I had my car repaired.",
+"why": {
+"en": "Object comes BEFORE the 3rd form.",
+"ar": "المفعول قبل التصريف التالت."
+}
+}
+],
+"tips": [
+{
+"en": "Formula to remember: take the active tense, put be in that tense, then add the 3rd form. They are painting it → It is being painted.",
+"ar": "قاعدة تفتكرها: خد زمن الجملة العادية، وحط be في نفس الزمن، وبعدين التصريف التالت. They are painting it بتبقى It is being painted."
+},
+{
+"en": "Reports and minutes love the passive: “The issue was raised by the consultant and has been resolved.” It sounds objective.",
+"ar": "التقارير والمحاضر بتحب المبني للمجهول: «The issue was raised by the consultant and has been resolved.» بيبان موضوعي."
+},
+{
+"en": "Egyptian «عملت شعري / غيرت زيت العربية» when someone else did it = had my hair cut / had the oil changed.",
+"ar": "«قصيت شعري» أو «غيرت زيت العربية» لما حد تاني عملها = had my hair cut و had the oil changed."
+},
+{
+"en": "get something done is more informal: I must get my passport renewed.",
+"ar": "get something done أقل رسمية: I must get my passport renewed."
+},
+{
+"en": "Level-up trick: describe 5 jobs you paid someone to do this year with have something done, and 5 project updates in the passive.",
+"ar": "حيلة للمستوى الأعلى: اوصف 5 حاجات دفعت لحد يعملها السنة دي بـ have something done، و5 تحديثات للمشروع بالمبني للمجهول."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "The bridge ___ at the moment.",
+"options": [
+"is repairing",
+"is being repaired",
+"has repaired"
+],
+"answer": 1,
+"explain": {
+"en": "Now, passive → is being + 3rd form.",
+"ar": "دلوقتي، مجهول ← is being + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "The invoice ___ last week.",
+"options": [
+"was paid",
+"has paid",
+"is paying"
+],
+"answer": 0,
+"explain": {
+"en": "Past simple passive → was + 3rd form.",
+"ar": "ماضي مجهول ← was + التصريف التالت."
+}
+},
+{
+"type": "gap",
+"q": "The payment has ___ approved.",
+"accepted": [
+"been"
+],
+"explain": {
+"en": "has been + 3rd form.",
+"ar": "has been + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "By June the work ___.",
+"options": [
+"will finish",
+"will have been finished",
+"is finished"
+],
+"answer": 1,
+"explain": {
+"en": "Future perfect passive → will have been + 3rd.",
+"ar": "مستقبل تام مجهول ← will have been + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "I ___ at the barber’s yesterday.",
+"options": [
+"cut my hair",
+"had my hair cut",
+"had cut my hair"
+],
+"answer": 1,
+"explain": {
+"en": "Service → have + object + 3rd form.",
+"ar": "خدمة ← have + المفعول + التصريف التالت."
+}
+},
+{
+"type": "gap",
+"q": "We’re having the flat ___ (paint) next week.",
+"accepted": [
+"painted"
+],
+"explain": {
+"en": "have + object + 3rd form.",
+"ar": "have + المفعول + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "All drawings must ___ before issue.",
+"options": [
+"check",
+"be checked",
+"been checked"
+],
+"answer": 1,
+"explain": {
+"en": "Modal passive → must be + 3rd form.",
+"ar": "مع الأفعال الناقصة ← must be + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "He ___ on the metro.",
+"options": [
+"had his wallet stolen",
+"stole his wallet",
+"had stolen his wallet"
+],
+"answer": 0,
+"explain": {
+"en": "Bad experience → had + object + 3rd form.",
+"ar": "تجربة وحشة ← had + المفعول + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"being",
+"The tower",
+"is",
+"built"
+],
+"answer": "The tower is being built",
+"explain": {
+"en": "is being + 3rd form.",
+"ar": "is being + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"had",
+"I",
+"my car",
+"serviced"
+],
+"answer": "I had my car serviced",
+"explain": {
+"en": "have + object + 3rd form.",
+"ar": "have + المفعول + التصريف التالت."
+}
+}
+]
+},
+{
+"id": "g-b2-reporting-verbs",
+"level": "B2",
+"title": {
+"en": "Reporting verbs (He promised to call, she denied taking it)",
+"ar": "أفعال النقل (وعد، أنكر، نصح…)"
+},
+"summary": {
+"en": "Report what people said with precise verbs instead of always “said”: He promised to call. She advised me to rest. They denied breaking it.",
+"ar": "انقل كلام الناس بأفعال دقيقة بدل said على طول: He promised to call و She advised me to rest و They denied breaking it."
+},
+"explain": [
+{
+"en": "Each reporting verb has its own pattern. verb + to: agree, offer, promise, refuse, threaten (He refused to sign). verb + person + to: advise, ask, encourage, invite, remind, tell, warn (She reminded me to send it).",
+"ar": "كل فعل نقل ليه نمط. فعل + to: agree و offer و promise و refuse و threaten (He refused to sign). فعل + شخص + to: advise و ask و encourage و invite و remind و tell و warn (She reminded me to send it)."
+},
+{
+"en": "verb + -ing: admit, deny, recommend, suggest (He admitted making a mistake). verb + preposition + -ing: apologise for, insist on, accuse someone of, blame someone for, congratulate someone on (She apologised for being late).",
+"ar": "فعل + ing: admit و deny و recommend و suggest (He admitted making a mistake). فعل + حرف جر + ing: apologise for و insist on و accuse someone of و blame someone for و congratulate someone on (She apologised for being late)."
+},
+{
+"en": "verb + that: explain, admit, claim, complain, confirm, insist, suggest, recommend (He confirmed that the payment had been made). suggest never takes person + to: She suggested that we leave / She suggested leaving.",
+"ar": "فعل + that: explain و admit و claim و complain و confirm و insist و suggest و recommend (He confirmed that the payment had been made). و suggest عمرها ما تاخد شخص + to: She suggested leaving."
+}
+],
+"table": {
+"caption": {
+"en": "Patterns",
+"ar": "الأنماط"
+},
+"head": [
+"Pattern",
+"Verbs",
+"Example"
+],
+"rows": [
+[
+"+ to + verb",
+"agree, offer, promise, refuse, threaten",
+"He promised to call."
+],
+[
+"+ person + to + verb",
+"advise, ask, remind, warn, encourage",
+"She advised me to rest."
+],
+[
+"+ -ing",
+"admit, deny, suggest, recommend",
+"They denied breaking it."
+],
+[
+"+ preposition + -ing",
+"apologise for, insist on, accuse of, blame for",
+"He apologised for the delay."
+],
+[
+"+ that + clause",
+"confirm, explain, claim, complain",
+"She confirmed that it was ready."
+],
+[
+"+ person + that",
+"tell, inform, remind, warn",
+"They informed us that the site was closed."
+]
+]
+},
+"examples": [
+{
+"en": "The contractor promised to finish by Ramadan.",
+"ar": "المقاول وعد يخلص قبل رمضان."
+},
+{
+"en": "The doctor advised me to drink more water.",
+"ar": "الدكتور نصحني أشرب مية أكتر."
+},
+{
+"en": "He denied receiving the letter.",
+"ar": "أنكر إنه استلم الجواب."
+},
+{
+"en": "She apologised for missing the meeting.",
+"ar": "اعتذرت إنها مجتش الاجتماع."
+},
+{
+"en": "The consultant suggested changing the supplier.",
+"ar": "الاستشاري اقترح نغير المورد."
+},
+{
+"en": "They warned us not to park there.",
+"ar": "حذرونا منركنش هناك."
+}
+],
+"mistakes": [
+{
+"wrong": "He suggested me to leave.",
+"right": "He suggested that I leave. / He suggested leaving.",
+"why": {
+"en": "suggest + -ing or that — never person + to.",
+"ar": "suggest + ing أو that — مش شخص + to."
+}
+},
+{
+"wrong": "She denied to take it.",
+"right": "She denied taking it.",
+"why": {
+"en": "deny + -ing.",
+"ar": "deny + ing."
+}
+},
+{
+"wrong": "He apologised to be late.",
+"right": "He apologised for being late.",
+"why": {
+"en": "apologise for + -ing.",
+"ar": "apologise for + ing."
+}
+},
+{
+"wrong": "They promised me finishing it.",
+"right": "They promised to finish it.",
+"why": {
+"en": "promise + to + verb.",
+"ar": "promise + to + فعل."
+}
+}
+],
+"tips": [
+{
+"en": "These verbs make your English sound precise and professional in minutes and reports: “The client refused to accept the claim” is stronger than “The client said no”.",
+"ar": "الأفعال دي بتخلي إنجليزيك دقيق ومحترف في المحاضر والتقارير: «The client refused to accept the claim» أقوى من «The client said no»."
+},
+{
+"en": "Negative with to: warn someone NOT to, advise someone NOT to. Negative with -ing: deny, admit + NOT -ing: He admitted not checking it.",
+"ar": "النفي مع to: warn someone NOT to و advise someone NOT to. والنفي مع ing: He admitted not checking it."
+},
+{
+"en": "Learn them in groups by pattern, not alphabetically — the pattern is what you need when speaking.",
+"ar": "احفظهم مجموعات حسب النمط مش بالترتيب الأبجدي — النمط هو اللي هتحتاجه وإنت بتتكلم."
+},
+{
+"en": "UK spelling: apologise; US: apologize. Both are correct.",
+"ar": "الإملا البريطاني apologise والأمريكي apologize، والاتنين صح."
+},
+{
+"en": "Level-up trick: take the last meeting you attended and write 6 lines using 6 different reporting verbs.",
+"ar": "حيلة للمستوى الأعلى: خد آخر اجتماع حضرته واكتب 6 سطور بـ 6 أفعال نقل مختلفة."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "He promised ___ me back.",
+"options": [
+"calling",
+"to call",
+"call"
+],
+"answer": 1,
+"explain": {
+"en": "promise + to + verb.",
+"ar": "promise + to + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "She advised ___ more water.",
+"options": [
+"me to drink",
+"me drinking",
+"to me drink"
+],
+"answer": 0,
+"explain": {
+"en": "advise + person + to + verb.",
+"ar": "advise + شخص + to + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "They denied ___ the window.",
+"options": [
+"to break",
+"breaking",
+"break"
+],
+"answer": 1,
+"explain": {
+"en": "deny + -ing.",
+"ar": "deny + ing."
+}
+},
+{
+"type": "gap",
+"q": "He apologised ___ being late.",
+"accepted": [
+"for"
+],
+"explain": {
+"en": "apologise for + -ing.",
+"ar": "apologise for + ing."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"He suggested me to go.",
+"He suggested going.",
+"He suggested to go."
+],
+"answer": 1,
+"explain": {
+"en": "suggest + -ing.",
+"ar": "suggest + ing."
+}
+},
+{
+"type": "gap",
+"q": "She reminded me ___ send the invoice.",
+"accepted": [
+"to"
+],
+"explain": {
+"en": "remind + person + to + verb.",
+"ar": "remind + شخص + to + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "The client refused ___ the claim.",
+"options": [
+"accepting",
+"to accept",
+"accept"
+],
+"answer": 1,
+"explain": {
+"en": "refuse + to + verb.",
+"ar": "refuse + to + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "They accused him ___ the money.",
+"options": [
+"of stealing",
+"for stealing",
+"to steal"
+],
+"answer": 0,
+"explain": {
+"en": "accuse someone of + -ing.",
+"ar": "accuse someone of + ing."
+}
+},
+{
+"type": "order",
+"tokens": [
+"warned",
+"They",
+"us",
+"not to park",
+"there"
+],
+"answer": "They warned us not to park there",
+"explain": {
+"en": "warn + person + not to + verb.",
+"ar": "warn + شخص + not to + فعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"admitted",
+"He",
+"making",
+"a mistake"
+],
+"answer": "He admitted making a mistake",
+"explain": {
+"en": "admit + -ing.",
+"ar": "admit + ing."
+}
+}
+]
+},
+{
+"id": "g-b2-non-defining",
+"level": "B2",
+"title": {
+"en": "Non-defining relative clauses (My boss, who is Saudi, …)",
+"ar": "الجمل الموصولة غير المحددة (معلومة زيادة بين فاصلتين)"
+},
+"summary": {
+"en": "Add extra information with commas: My manager, who has worked here for 20 years, approved it. Jeddah, which is on the Red Sea, is very humid.",
+"ar": "ضيف معلومة زيادة بين فاصلتين: My manager, who has worked here for 20 years, approved it و Jeddah, which is on the Red Sea, is very humid."
+},
+"explain": [
+{
+"en": "A defining clause tells us WHICH one (no commas): The engineer who designed it is here. A non-defining clause adds EXTRA information about something already clear (with commas): Ahmed, who designed it, is here.",
+"ar": "الجملة المحددة بتقولنا أنهي واحد (من غير فواصل): The engineer who designed it is here. وغير المحددة بتضيف معلومة زيادة عن حاجة معروفة (بفواصل): Ahmed, who designed it, is here."
+},
+{
+"en": "In non-defining clauses: use who / which / whose / where / when — NEVER that, and you can’t leave the pronoun out. My car, which I bought last year, is already broken. (not “, that I bought”)",
+"ar": "في غير المحددة: استخدم who و which و whose و where و when — ومتستخدمش that أبداً، ومتقدرش تشيل الضمير. My car, which I bought last year, is already broken."
+},
+{
+"en": "which can refer to a whole sentence: The client paid early, which was a nice surprise. And use of whom / of which with numbers: 50 workers, most of whom are Egyptian.",
+"ar": "which ممكن ترجع على الجملة كلها: The client paid early, which was a nice surprise. ومع الأعداد: 50 workers, most of whom are Egyptian."
+}
+],
+"table": {
+"caption": {
+"en": "Defining vs non-defining",
+"ar": "المحددة وغير المحددة"
+},
+"head": [
+"",
+"Defining",
+"Non-defining"
+],
+"rows": [
+[
+"job",
+"tells which one",
+"adds extra information"
+],
+[
+"commas",
+"no",
+"yes"
+],
+[
+"that",
+"OK (people / things)",
+"never"
+],
+[
+"leave out pronoun",
+"OK if object",
+"never"
+],
+[
+"example (person)",
+"The man who called is my boss.",
+"Mr Ali, who called, is my boss."
+],
+[
+"example (thing)",
+"The car (that) I bought is red.",
+"My car, which I bought in 2024, is red."
+]
+]
+},
+"examples": [
+{
+"en": "Jeddah, which is on the Red Sea, is very humid in summer.",
+"ar": "جدة، اللي على البحر الأحمر، رطبة جداً في الصيف."
+},
+{
+"en": "My manager, who has worked at SBG for 20 years, signed the report.",
+"ar": "مديري، اللي بقاله 20 سنة في الشركة، مضى التقرير."
+},
+{
+"en": "Our son, whose favourite colour is blue, chose the paint.",
+"ar": "ابننا، اللي لونه المفضل الأزرق، اختار الدهان."
+},
+{
+"en": "We visited Alexandria, where my wife grew up.",
+"ar": "زرنا إسكندرية، اللي مراتي اتربت فيها."
+},
+{
+"en": "The client approved the claim, which surprised everyone.",
+"ar": "العميل وافق على المطالبة، وده فاجئ الكل."
+},
+{
+"en": "There are 40 engineers on site, most of whom are civil engineers.",
+"ar": "فيه 40 مهندس في الموقع، أغلبهم مدني."
+}
+],
+"mistakes": [
+{
+"wrong": "My car, that I bought last year, is red.",
+"right": "My car, which I bought last year, is red.",
+"why": {
+"en": "No that in non-defining clauses.",
+"ar": "مفيش that في غير المحددة."
+}
+},
+{
+"wrong": "My father who lives in Cairo is 70. (I have one father)",
+"right": "My father, who lives in Cairo, is 70.",
+"why": {
+"en": "Only one → extra info → commas.",
+"ar": "واحد بس ← معلومة زيادة ← فواصل."
+}
+},
+{
+"wrong": "Jeddah, is on the Red Sea, is humid.",
+"right": "Jeddah, which is on the Red Sea, is humid.",
+"why": {
+"en": "You can’t leave out which.",
+"ar": "متقدرش تشيل which."
+}
+},
+{
+"wrong": "He passed the exam, what surprised us.",
+"right": "He passed the exam, which surprised us.",
+"why": {
+"en": "Whole sentence → which (not what).",
+"ar": "الجملة كلها ← which مش what."
+}
+}
+],
+"tips": [
+{
+"en": "Test: can you take the clause out and the sentence still makes sense and identifies the person or thing? Then it’s non-defining → commas.",
+"ar": "اختبار: لو شلت الجملة، الكلام لسه مفهوم وواضح بنتكلم عن مين؟ يبقى غير محددة ← فواصل."
+},
+{
+"en": "Names, my father / my wife / my country, and unique things are almost always non-defining.",
+"ar": "الأسماء، و my father و my wife و my country، والحاجات اللي مفيش غيرها، تقريباً دايماً غير محددة."
+},
+{
+"en": "In speech we show the commas with short pauses — it sounds more fluent and educated.",
+"ar": "في الكلام بنبيّن الفواصل بوقفات قصيرة — ده بيخلي كلامك أطلق وأرقى."
+},
+{
+"en": "“, which is why…” is a great linking trick: The steel price went up, which is why we raised a claim.",
+"ar": "«, which is why…» حيلة ربط ممتازة: The steel price went up, which is why we raised a claim."
+},
+{
+"en": "Level-up trick: describe 5 people in your family or office in one sentence each with a non-defining clause.",
+"ar": "حيلة للمستوى الأعلى: اوصف 5 أشخاص من عيلتك أو شغلك، كل واحد في جملة فيها معلومة زيادة بين فاصلتين."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "My car, ___ I bought last year, is red.",
+"options": [
+"that",
+"which",
+"what"
+],
+"answer": 1,
+"explain": {
+"en": "Non-defining, thing → which (not that).",
+"ar": "غير محددة لحاجة ← which مش that."
+}
+},
+{
+"type": "mcq",
+"q": "Mr Ali, ___ called this morning, is our client.",
+"options": [
+"who",
+"which",
+"that"
+],
+"answer": 0,
+"explain": {
+"en": "Person → who.",
+"ar": "شخص ← who."
+}
+},
+{
+"type": "gap",
+"q": "We visited Alexandria, ___ my wife grew up.",
+"accepted": [
+"where"
+],
+"explain": {
+"en": "Place → where.",
+"ar": "مكان ← where."
+}
+},
+{
+"type": "gap",
+"q": "Our son, ___ favourite colour is blue, chose the paint.",
+"accepted": [
+"whose"
+],
+"explain": {
+"en": "Possession → whose.",
+"ar": "ملكية ← whose."
+}
+},
+{
+"type": "mcq",
+"q": "He passed the exam, ___ surprised everyone.",
+"options": [
+"what",
+"which",
+"that"
+],
+"answer": 1,
+"explain": {
+"en": "Whole sentence → which.",
+"ar": "الجملة كلها ← which."
+}
+},
+{
+"type": "mcq",
+"q": "Which sentence needs commas?",
+"options": [
+"The man who called is here.",
+"My father who lives in Cairo is 70.",
+"The book that I bought is good."
+],
+"answer": 1,
+"explain": {
+"en": "Only one father → extra info → commas.",
+"ar": "أب واحد ← معلومة زيادة ← فواصل."
+}
+},
+{
+"type": "gap",
+"q": "There are 40 engineers, most of ___ are civil engineers.",
+"accepted": [
+"whom"
+],
+"explain": {
+"en": "most of whom (people).",
+"ar": "most of whom للناس."
+}
+},
+{
+"type": "mcq",
+"q": "The price went up, ___ is why we raised a claim.",
+"options": [
+"that",
+"which",
+"what"
+],
+"answer": 1,
+"explain": {
+"en": "which is why = and that’s why.",
+"ar": "which is why = وعشان كده."
+}
+},
+{
+"type": "order",
+"tokens": [
+"which",
+"Jeddah,",
+"is on the Red Sea,",
+"is humid"
+],
+"answer": "Jeddah, which is on the Red Sea, is humid",
+"explain": {
+"en": "Noun, which…, verb.",
+"ar": "الاسم، which…، الفعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"who",
+"My manager,",
+"signed it,",
+"is on leave"
+],
+"answer": "My manager, who signed it, is on leave",
+"explain": {
+"en": "Person, who…, verb.",
+"ar": "الشخص، who…، الفعل."
+}
+}
+]
+},
+{
+"id": "g-b2-modal-perfects",
+"level": "B2",
+"title": {
+"en": "Modal perfects: should have, must have, could have",
+"ar": "الأفعال الناقصة مع have (كان المفروض / أكيد / كان ممكن)"
+},
+"summary": {
+"en": "Talk about the past with modals: I should have checked. He must have forgotten. We could have won. She can’t have known.",
+"ar": "تتكلم عن الماضي بالأفعال الناقصة: I should have checked و He must have forgotten و We could have won و She can’t have known."
+},
+"explain": [
+{
+"en": "Criticism / regret: should have + 3rd form = it was the right thing but you didn’t do it: I should have called you. You shouldn’t have shouted. (ought to have = the same, more formal.)",
+"ar": "النقد أو الندم: should have + التصريف التالت = كان الصح بس معملتهوش: I should have called you و You shouldn’t have shouted."
+},
+{
+"en": "Deduction about the past: must have = I’m sure it happened (He must have left — his car is gone). can’t / couldn’t have = I’m sure it didn’t (She can’t have seen me). might / may / could have = maybe (They might have got lost).",
+"ar": "الاستنتاج عن الماضي: must have = متأكد إنها حصلت (He must have left — his car is gone). و can’t have = متأكد إنها محصلتش (She can’t have seen me). و might / may / could have = يمكن (They might have got lost)."
+},
+{
+"en": "Missed possibility: could have = it was possible but didn’t happen: We could have won if we’d played better. You could have told me! (= complaint). needn’t have = you did it but it wasn’t necessary: You needn’t have brought a gift.",
+"ar": "فرصة ضاعت: could have = كان ممكن بس محصلش: We could have won و You could have told me! (عتاب). و needn’t have = عملتها بس مكانش لها لازمة: You needn’t have brought a gift."
+}
+],
+"table": {
+"caption": {
+"en": "Modal + have + 3rd form",
+"ar": "الفعل الناقص + have + التصريف التالت"
+},
+"head": [
+"Form",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"should have",
+"right thing, not done (regret / criticism)",
+"I should have saved more."
+],
+[
+"shouldn’t have",
+"wrong thing, done",
+"You shouldn’t have paid."
+],
+[
+"must have",
+"sure it happened",
+"He must have forgotten."
+],
+[
+"can’t / couldn’t have",
+"sure it didn’t happen",
+"She can’t have known."
+],
+[
+"might / may / could have",
+"maybe it happened",
+"They might have missed the bus."
+],
+[
+"could have",
+"possible, but didn’t happen",
+"We could have won."
+],
+[
+"needn’t have",
+"done, but unnecessary",
+"You needn’t have waited."
+]
+]
+},
+"examples": [
+{
+"en": "I should have checked the quantities before signing.",
+"ar": "كان المفروض أراجع الكميات قبل ما أمضي."
+},
+{
+"en": "The lights are off. They must have gone to bed.",
+"ar": "النور مطفي. أكيد ناموا."
+},
+{
+"en": "He can’t have finished already — he only started an hour ago.",
+"ar": "مستحيل يكون خلص — لسه بادئ من ساعة."
+},
+{
+"en": "She might have left her phone in the car.",
+"ar": "يمكن تكون نسيت موبايلها في العربية."
+},
+{
+"en": "We could have avoided the delay with better planning.",
+"ar": "كان ممكن نتفادى التأخير بتخطيط أحسن."
+},
+{
+"en": "You needn’t have cooked — we already ate.",
+"ar": "مكانش له لازمة تطبخ — إحنا أكلنا خلاص."
+}
+],
+"mistakes": [
+{
+"wrong": "I should called you.",
+"right": "I should have called you.",
+"why": {
+"en": "should + have + 3rd form.",
+"ar": "should + have + التصريف التالت."
+}
+},
+{
+"wrong": "He must have forget.",
+"right": "He must have forgotten.",
+"why": {
+"en": "have + 3rd form (forgotten).",
+"ar": "have + التصريف التالت (forgotten)."
+}
+},
+{
+"wrong": "She mustn’t have known. (sure it’s not true)",
+"right": "She can’t have known.",
+"why": {
+"en": "Negative deduction → can’t / couldn’t have.",
+"ar": "الاستنتاج المنفي ← can’t أو couldn’t have."
+}
+},
+{
+"wrong": "You should of told me.",
+"right": "You should have told me.",
+"why": {
+"en": "Never write “of” — it’s “have”.",
+"ar": "متكتبش of أبداً — هي have."
+}
+}
+],
+"tips": [
+{
+"en": "Egyptian: «كان المفروض» = should have; «أكيد…» (عن الماضي) = must have; «مستحيل يكون…» = can’t have; «يمكن يكون…» = might have; «كان ممكن» = could have.",
+"ar": "«كان المفروض» = should have؛ «أكيد…» عن الماضي = must have؛ «مستحيل يكون…» = can’t have؛ «يمكن يكون…» = might have؛ «كان ممكن» = could have."
+},
+{
+"en": "Pronunciation: should have = “shoulda” /ˈʃʊdəv/, must have = “musta”, could have = “coulda” — the have is very weak.",
+"ar": "النطق: should have بتتنطق «شُدَف»، و must have «مَستَف»، و could have «كُدَف» — الـ have ضعيفة جداً."
+},
+{
+"en": "Lessons-learned meetings: “We should have issued the notice earlier” is honest; “You should have…” can sound like blame — choose carefully.",
+"ar": "في اجتماعات الدروس المستفادة: «We should have issued the notice earlier» صريحة؛ لكن «You should have…» ممكن تبان لوم — اختار كويس."
+},
+{
+"en": "Present vs past deduction: He must be tired (now) / He must have been tired (then).",
+"ar": "استنتاج للحاضر وللماضي: He must be tired (دلوقتي) و He must have been tired (ساعتها)."
+},
+{
+"en": "Level-up trick: look at a photo from an old event and make 5 guesses with must have / might have / can’t have.",
+"ar": "حيلة للمستوى الأعلى: بص على صورة من مناسبة قديمة واعمل 5 تخمينات بـ must have و might have و can’t have."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "I failed. I ___ harder.",
+"options": [
+"should study",
+"should have studied",
+"must have studied"
+],
+"answer": 1,
+"explain": {
+"en": "Regret → should have + 3rd form.",
+"ar": "ندم ← should have + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "His car is gone. He ___ left.",
+"options": [
+"must have",
+"should have",
+"can’t have"
+],
+"answer": 0,
+"explain": {
+"en": "Sure it happened → must have.",
+"ar": "متأكد إنها حصلت ← must have."
+}
+},
+{
+"type": "mcq",
+"q": "She ___ known — nobody told her.",
+"options": [
+"must have",
+"can’t have",
+"should have"
+],
+"answer": 1,
+"explain": {
+"en": "Sure it didn’t happen → can’t have.",
+"ar": "متأكد إنها محصلتش ← can’t have."
+}
+},
+{
+"type": "gap",
+"q": "They’re late. They might ___ missed the bus.",
+"accepted": [
+"have"
+],
+"explain": {
+"en": "might have + 3rd form.",
+"ar": "might have + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "We ___ won if we’d played better.",
+"options": [
+"could have",
+"must have",
+"can’t have"
+],
+"answer": 0,
+"explain": {
+"en": "Possible but didn’t happen → could have.",
+"ar": "كان ممكن ومحصلش ← could have."
+}
+},
+{
+"type": "gap",
+"q": "You ___ have brought a gift — but thank you! (unnecessary)",
+"accepted": [
+"needn't",
+"need not"
+],
+"explain": {
+"en": "Unnecessary → needn’t have.",
+"ar": "ملوش لازمة ← needn’t have."
+}
+},
+{
+"type": "mcq",
+"q": "He must have ___ the meeting.",
+"options": [
+"forget",
+"forgot",
+"forgotten"
+],
+"answer": 2,
+"explain": {
+"en": "have + 3rd form.",
+"ar": "have + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"You should of told me.",
+"You should have told me.",
+"You should had told me."
+],
+"answer": 1,
+"explain": {
+"en": "should have + 3rd form.",
+"ar": "should have + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"should have",
+"I",
+"checked",
+"the quantities"
+],
+"answer": "I should have checked the quantities",
+"explain": {
+"en": "should have + 3rd form.",
+"ar": "should have + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"might have",
+"She",
+"left",
+"her phone",
+"in the car"
+],
+"answer": "She might have left her phone in the car",
+"explain": {
+"en": "might have + 3rd form.",
+"ar": "might have + التصريف التالت."
+}
+}
+]
+},
+{
+"id": "g-b2-linking-words",
+"level": "B2",
+"title": {
+"en": "Linking words: contrast, cause, result (although, despite, therefore)",
+"ar": "أدوات الربط: التضاد والسبب والنتيجة"
+},
+"summary": {
+"en": "Connect ideas like a professional: although / despite / however for contrast; because / due to for cause; so / therefore / as a result for result.",
+"ar": "اربط أفكارك زي المحترفين: although و despite و however للتضاد، و because و due to للسبب، و so و therefore و as a result للنتيجة."
+},
+"explain": [
+{
+"en": "Contrast: although / even though + clause (Although it rained, we went). despite / in spite of + noun or -ing (Despite the rain, we went. Despite feeling tired, I finished). however / nevertheless start a new sentence: It was expensive. However, it was worth it. while / whereas compare two things.",
+"ar": "التضاد: although أو even though + جملة (Although it rained, we went). و despite أو in spite of + اسم أو ing (Despite the rain, we went). و however أو nevertheless بيبدأوا جملة جديدة: It was expensive. However, it was worth it."
+},
+{
+"en": "Cause: because / as / since + clause (We stopped because it was dangerous). because of / due to / owing to + noun (The delay was due to bad weather).",
+"ar": "السبب: because و as و since + جملة (We stopped because it was dangerous). و because of و due to و owing to + اسم (The delay was due to bad weather)."
+},
+{
+"en": "Result: so + clause (It was late, so we left). therefore / as a result / consequently usually start a new sentence or follow a semicolon: The design changed; therefore, the cost increased.",
+"ar": "النتيجة: so + جملة (It was late, so we left). و therefore و as a result و consequently غالباً في أول جملة جديدة أو بعد فاصلة منقوطة: The design changed; therefore, the cost increased."
+}
+],
+"table": {
+"caption": {
+"en": "Inside the sentence or a new sentence?",
+"ar": "جوه الجملة ولا جملة جديدة؟"
+},
+"head": [
+"Meaning",
+"Inside the sentence",
+"Starts a new sentence"
+],
+"rows": [
+[
+"contrast",
+"although + clause; despite + noun / -ing",
+"However, … Nevertheless, …"
+],
+[
+"cause",
+"because + clause; because of / due to + noun",
+"—"
+],
+[
+"result",
+"so + clause",
+"Therefore, … As a result, …"
+],
+[
+"addition",
+"and; as well as + noun / -ing",
+"Moreover, … Furthermore, …"
+],
+[
+"purpose",
+"so that + clause; (in order) to + verb",
+"—"
+],
+[
+"condition",
+"as long as / provided that + clause",
+"Otherwise, …"
+]
+]
+},
+"examples": [
+{
+"en": "Although the site was flooded, work continued.",
+"ar": "رغم إن الموقع غرق، الشغل كمل."
+},
+{
+"en": "Despite the delay, we finished on budget.",
+"ar": "رغم التأخير، خلصنا في حدود الميزانية."
+},
+{
+"en": "The delay was due to late approvals.",
+"ar": "التأخير كان بسبب تأخر الاعتمادات."
+},
+{
+"en": "The steel price rose; therefore, we submitted a claim.",
+"ar": "سعر الحديد زاد، وعشان كده قدمنا مطالبة."
+},
+{
+"en": "It was expensive. However, the quality was excellent.",
+"ar": "كانت غالية. بس الجودة كانت ممتازة."
+},
+{
+"en": "I left early so that I could avoid the traffic.",
+"ar": "مشيت بدري عشان أهرب من الزحمة."
+}
+],
+"mistakes": [
+{
+"wrong": "Despite it rained, we went.",
+"right": "Although it rained, we went. / Despite the rain, we went.",
+"why": {
+"en": "despite + noun / -ing; although + clause.",
+"ar": "despite + اسم أو ing؛ although + جملة."
+}
+},
+{
+"wrong": "Although of the traffic, I arrived on time.",
+"right": "Despite the traffic, I arrived on time.",
+"why": {
+"en": "Noun → despite.",
+"ar": "اسم ← despite."
+}
+},
+{
+"wrong": "The delay was because the weather.",
+"right": "The delay was because of / due to the weather.",
+"why": {
+"en": "Noun after because → because of.",
+"ar": "اسم بعد because ← because of."
+}
+},
+{
+"wrong": "It was late, therefore we left.",
+"right": "It was late, so we left. / It was late; therefore, we left.",
+"why": {
+"en": "therefore needs a new sentence or semicolon.",
+"ar": "therefore محتاجة جملة جديدة أو فاصلة منقوطة."
+}
+}
+],
+"tips": [
+{
+"en": "Quick check: after the linker, is there a verb with a subject? Yes → although / because. Just a noun → despite / because of / due to.",
+"ar": "اختبار سريع: بعد أداة الربط فيه فاعل وفعل؟ أيوه ← although أو because. اسم بس ← despite أو because of أو due to."
+},
+{
+"en": "Egyptian «رغم إن» = although; «رغم» + اسم = despite; «بسبب» = because of / due to; «عشان كده» = so / therefore.",
+"ar": "«رغم إن» = although؛ «رغم» + اسم = despite؛ «بسبب» = because of أو due to؛ «عشان كده» = so أو therefore."
+},
+{
+"en": "despite the fact that + clause is a handy way to use despite with a full sentence: Despite the fact that it rained, …",
+"ar": "despite the fact that + جملة طريقة سهلة تستخدم بيها despite مع جملة كاملة: Despite the fact that it rained, …"
+},
+{
+"en": "Reports: don’t start every sentence with “And” or “But” — use However, Moreover, Therefore to sound professional.",
+"ar": "في التقارير: متبدأش كل جملة بـ And أو But — استخدم However و Moreover و Therefore عشان تبان محترف."
+},
+{
+"en": "Level-up trick: write a 6-sentence project update using one linker from each row of the table.",
+"ar": "حيلة للمستوى الأعلى: اكتب تحديث مشروع من 6 جمل، واستخدم أداة ربط من كل صف في الجدول."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "___ it rained, we went to the beach.",
+"options": [
+"Despite",
+"Although",
+"Because of"
+],
+"answer": 1,
+"explain": {
+"en": "+ clause → although.",
+"ar": "+ جملة ← although."
+}
+},
+{
+"type": "mcq",
+"q": "___ the rain, we went to the beach.",
+"options": [
+"Although",
+"Even though",
+"Despite"
+],
+"answer": 2,
+"explain": {
+"en": "+ noun → despite.",
+"ar": "+ اسم ← despite."
+}
+},
+{
+"type": "mcq",
+"q": "The delay was ___ late approvals.",
+"options": [
+"because",
+"due to",
+"although"
+],
+"answer": 1,
+"explain": {
+"en": "+ noun → due to.",
+"ar": "+ اسم ← due to."
+}
+},
+{
+"type": "gap",
+"q": "It was late, ___ we left. (result, two letters)",
+"accepted": [
+"so"
+],
+"explain": {
+"en": "Result + clause → so.",
+"ar": "نتيجة + جملة ← so."
+}
+},
+{
+"type": "mcq",
+"q": "It was expensive. ___, it was worth it.",
+"options": [
+"However",
+"Although",
+"Despite"
+],
+"answer": 0,
+"explain": {
+"en": "New sentence contrast → However.",
+"ar": "تضاد في جملة جديدة ← However."
+}
+},
+{
+"type": "mcq",
+"q": "The design changed; ___, the cost increased.",
+"options": [
+"because",
+"therefore",
+"despite"
+],
+"answer": 1,
+"explain": {
+"en": "Result after semicolon → therefore.",
+"ar": "نتيجة بعد فاصلة منقوطة ← therefore."
+}
+},
+{
+"type": "gap",
+"q": "I left early so ___ I could avoid the traffic.",
+"accepted": [
+"that"
+],
+"explain": {
+"en": "Purpose + clause → so that.",
+"ar": "الهدف + جملة ← so that."
+}
+},
+{
+"type": "mcq",
+"q": "___ feeling tired, I finished the report.",
+"options": [
+"Although",
+"Despite",
+"Because"
+],
+"answer": 1,
+"explain": {
+"en": "+ -ing → despite.",
+"ar": "+ ing ← despite."
+}
+},
+{
+"type": "order",
+"tokens": [
+"Although",
+"the site",
+"was flooded,",
+"work continued"
+],
+"answer": "Although the site was flooded, work continued",
+"explain": {
+"en": "Although + clause, main clause.",
+"ar": "Although + جملة، الجملة الأساسية."
+}
+},
+{
+"type": "order",
+"tokens": [
+"was",
+"The delay",
+"due to",
+"bad weather"
+],
+"answer": "The delay was due to bad weather",
+"explain": {
+"en": "due to + noun.",
+"ar": "due to + اسم."
+}
+}
+]
+},
+{
+"id": "g-b2-gerund-infinitive",
+"level": "B2",
+"title": {
+"en": "Gerund vs infinitive: change of meaning (stop smoking / stop to smoke)",
+"ar": "ing ولا to: المعنى بيتغير (stop smoking / stop to smoke)"
+},
+"summary": {
+"en": "Some verbs change meaning with -ing or to: remember, forget, stop, try, regret, go on, mean.",
+"ar": "فيه أفعال معناها بيتغير مع ing أو to: remember و forget و stop و try و regret و go on و mean."
+},
+"explain": [
+{
+"en": "remember / forget + -ing = a memory of the past: I remember meeting her in 2019. remember / forget + to = a task you must do: Remember to lock the door. I forgot to send the email.",
+"ar": "remember و forget + ing = ذكرى من الماضي: I remember meeting her in 2019. و remember و forget + to = مهمة لازم تتعمل: Remember to lock the door و I forgot to send the email."
+},
+{
+"en": "stop + -ing = stop the activity: I stopped smoking (I don’t smoke now). stop + to = stop in order to do something else: I stopped to buy water. try + -ing = test a method: Try restarting the phone. try + to = make an effort: I tried to open the door, but it was locked.",
+"ar": "stop + ing = يبطل النشاط: I stopped smoking. و stop + to = يقف عشان يعمل حاجة تانية: I stopped to buy water. و try + ing = يجرب طريقة: Try restarting the phone. و try + to = يحاول بمجهود: I tried to open the door, but it was locked."
+},
+{
+"en": "regret + -ing = sorry about the past: I regret leaving. regret + to = formal bad news: We regret to inform you… go on + -ing = continue the same thing; go on + to = move to the next thing. mean + -ing = involve; mean + to = intend.",
+"ar": "regret + ing = ندمان على الماضي: I regret leaving. و regret + to = خبر وحش رسمي: We regret to inform you… و go on + ing = يكمل نفس الحاجة؛ و go on + to = ينتقل للي بعدها. و mean + ing = يستلزم؛ و mean + to = يقصد."
+}
+],
+"table": {
+"caption": {
+"en": "Same verb, two meanings",
+"ar": "نفس الفعل، معنيين"
+},
+"head": [
+"Verb",
+"+ -ing",
+"+ to + verb"
+],
+"rows": [
+[
+"remember",
+"memory: I remember visiting Luxor.",
+"task: Remember to call Mum."
+],
+[
+"forget",
+"memory: I’ll never forget seeing the sea.",
+"task: I forgot to pay the bill."
+],
+[
+"stop",
+"quit: He stopped smoking.",
+"pause to do: He stopped to rest."
+],
+[
+"try",
+"experiment: Try adding salt.",
+"effort: I tried to lift it."
+],
+[
+"regret",
+"sorry for the past: I regret saying it.",
+"bad news: We regret to inform you…"
+],
+[
+"go on",
+"continue: She went on talking.",
+"next step: She went on to become CEO."
+],
+[
+"mean",
+"involve: The job means travelling.",
+"intend: I meant to call you."
+]
+]
+},
+"examples": [
+{
+"en": "I remember visiting the Pyramids as a child.",
+"ar": "فاكر إني زرت الأهرامات وأنا صغير."
+},
+{
+"en": "Please remember to back up your progress.",
+"ar": "افتكر تاخد نسخة احتياطية من تقدمك."
+},
+{
+"en": "He stopped smoking two years ago.",
+"ar": "بطّل سجاير من سنتين."
+},
+{
+"en": "On the way home, we stopped to buy bread.",
+"ar": "وإحنا مروحين وقفنا نشتري عيش."
+},
+{
+"en": "If the app is slow, try closing other tabs.",
+"ar": "لو التطبيق بطيء، جرّب تقفل التابات التانية."
+},
+{
+"en": "This job means travelling a lot.",
+"ar": "الشغلانة دي معناها سفر كتير."
+}
+],
+"mistakes": [
+{
+"wrong": "I stopped to smoke. (I quit)",
+"right": "I stopped smoking.",
+"why": {
+"en": "Quit the habit → stop + -ing.",
+"ar": "يبطّل العادة ← stop + ing."
+}
+},
+{
+"wrong": "Remember locking the door when you leave.",
+"right": "Remember to lock the door when you leave.",
+"why": {
+"en": "Future task → remember + to.",
+"ar": "مهمة جاية ← remember + to."
+}
+},
+{
+"wrong": "I forgot to meet him before. (memory)",
+"right": "I forgot meeting him before.",
+"why": {
+"en": "Memory of the past → forget + -ing.",
+"ar": "ذكرى من الماضي ← forget + ing."
+}
+},
+{
+"wrong": "Try to restart it and see if it works. (experiment)",
+"right": "Try restarting it and see if it works.",
+"why": {
+"en": "Experiment → try + -ing.",
+"ar": "تجربة ← try + ing."
+}
+}
+],
+"tips": [
+{
+"en": "Time trick: -ing looks BACK (the action happened first); to looks FORWARD (the action comes after). Remember doing = it happened. Remember to do = it’s coming.",
+"ar": "حيلة الوقت: ing بتبص لورا (الفعل حصل الأول)، و to بتبص لقدام (الفعل جاي بعدين). Remember doing = حصلت. Remember to do = لسه جاية."
+},
+{
+"en": "Egyptian «بطّل» = stop + -ing; «وقف عشان» = stop + to. «جرّب» = try + -ing; «حاول» = try + to.",
+"ar": "«بطّل» = stop + ing؛ «وقف عشان» = stop + to. «جرّب» = try + ing؛ «حاول» = try + to."
+},
+{
+"en": "Formal letters: “We regret to inform you that your application was unsuccessful.” — now you know it’s bad news!",
+"ar": "الجوابات الرسمية: «We regret to inform you that your application was unsuccessful.» — كده عرفت إنه خبر وحش!"
+},
+{
+"en": "like / love / hate / prefer / begin / start / continue take both with almost no change in meaning.",
+"ar": "like و love و hate و prefer و begin و start و continue بياخدوا الاتنين تقريباً من غير تغيير في المعنى."
+},
+{
+"en": "Level-up trick: make one pair of sentences for each verb in the table about your own life.",
+"ar": "حيلة للمستوى الأعلى: اعمل جملتين لكل فعل في الجدول من حياتك إنت."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "He stopped ___ two years ago. (he quit)",
+"options": [
+"smoking",
+"to smoke",
+"smoke"
+],
+"answer": 0,
+"explain": {
+"en": "Quit → stop + -ing.",
+"ar": "يبطّل ← stop + ing."
+}
+},
+{
+"type": "mcq",
+"q": "We stopped ___ bread on the way home.",
+"options": [
+"buying",
+"to buy",
+"buy"
+],
+"answer": 1,
+"explain": {
+"en": "Stop in order to → stop + to.",
+"ar": "وقف عشان ← stop + to."
+}
+},
+{
+"type": "mcq",
+"q": "Remember ___ the door when you leave.",
+"options": [
+"locking",
+"to lock",
+"lock"
+],
+"answer": 1,
+"explain": {
+"en": "Task → remember + to.",
+"ar": "مهمة ← remember + to."
+}
+},
+{
+"type": "mcq",
+"q": "I’ll never forget ___ the sea for the first time.",
+"options": [
+"seeing",
+"to see",
+"see"
+],
+"answer": 0,
+"explain": {
+"en": "Memory → forget + -ing.",
+"ar": "ذكرى ← forget + ing."
+}
+},
+{
+"type": "gap",
+"q": "If it doesn’t work, try ___ (restart) the phone.",
+"accepted": [
+"restarting"
+],
+"explain": {
+"en": "Experiment → try + -ing.",
+"ar": "تجربة ← try + ing."
+}
+},
+{
+"type": "mcq",
+"q": "I tried ___ the box, but it was too heavy.",
+"options": [
+"lifting",
+"to lift",
+"lift"
+],
+"answer": 1,
+"explain": {
+"en": "Effort → try + to.",
+"ar": "مجهود ← try + to."
+}
+},
+{
+"type": "mcq",
+"q": "We regret ___ you that the flight is cancelled.",
+"options": [
+"informing",
+"to inform",
+"inform"
+],
+"answer": 1,
+"explain": {
+"en": "Formal bad news → regret + to.",
+"ar": "خبر وحش رسمي ← regret + to."
+}
+},
+{
+"type": "gap",
+"q": "Sorry, I meant ___ call you yesterday.",
+"accepted": [
+"to"
+],
+"explain": {
+"en": "intend → mean + to.",
+"ar": "يقصد ← mean + to."
+}
+},
+{
+"type": "order",
+"tokens": [
+"remember",
+"I",
+"visiting",
+"the Pyramids"
+],
+"answer": "I remember visiting the Pyramids",
+"explain": {
+"en": "Memory → remember + -ing.",
+"ar": "ذكرى ← remember + ing."
+}
+},
+{
+"type": "order",
+"tokens": [
+"to buy",
+"We",
+"stopped",
+"water"
+],
+"answer": "We stopped to buy water",
+"explain": {
+"en": "Purpose → stop + to.",
+"ar": "هدف ← stop + to."
+}
+}
+]
+},
+{
+"id": "g-b2-participle-clauses",
+"level": "B2",
+"title": {
+"en": "Participle clauses (Feeling tired, I went home)",
+"ar": "جمل اسم الفاعل والمفعول (وأنا تعبان، روّحت)"
+},
+"summary": {
+"en": "Make sentences shorter and more elegant with -ing, 3rd form and having + 3rd form: Feeling tired, I went home. Built in 1990, the bridge needs repair. Having finished the report, she left.",
+"ar": "اختصر جملك وخليها أشيك بـ ing والتصريف التالت و having + التصريف التالت: Feeling tired, I went home و Built in 1990, the bridge needs repair و Having finished the report, she left."
+},
+"explain": [
+{
+"en": "Present participle (-ing) = active, often at the same time or giving a reason: Walking home, I saw an accident (= While I was walking). Not knowing the answer, I kept quiet (= Because I didn’t know).",
+"ar": "اسم الفاعل (ing) = مبني للمعلوم، غالباً في نفس الوقت أو بيدي سبب: Walking home, I saw an accident (يعني وأنا ماشي). و Not knowing the answer, I kept quiet (يعني عشان مكنتش عارف)."
+},
+{
+"en": "Past participle (3rd form) = passive meaning: Built in 1990, the bridge needs repair (= It was built…). Asked about the delay, the contractor blamed the weather (= When he was asked…).",
+"ar": "اسم المفعول (التصريف التالت) = معنى مبني للمجهول: Built in 1990, the bridge needs repair (يعني اتبنى). و Asked about the delay, the contractor blamed the weather (يعني لما اتسأل)."
+},
+{
+"en": "Perfect participle (having + 3rd form) = one action finished before the other: Having finished the report, she went home. IMPORTANT: the subject of the participle must be the same as the main subject.",
+"ar": "اسم الفاعل التام (having + التصريف التالت) = فعل خلص قبل التاني: Having finished the report, she went home. مهم: فاعل الجملتين لازم يكون واحد."
+}
+],
+"table": {
+"caption": {
+"en": "Three types",
+"ar": "تلات أنواع"
+},
+"head": [
+"Type",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"-ing",
+"active; same time / reason",
+"Living in Jeddah, I love the sea."
+],
+[
+"not + -ing",
+"negative reason",
+"Not wanting to be late, I took a taxi."
+],
+[
+"3rd form",
+"passive",
+"Made in Italy, the tiles are expensive."
+],
+[
+"having + 3rd form",
+"finished before",
+"Having signed the contract, we started work."
+],
+[
+"after / before / while + -ing",
+"with a time word",
+"After reading the email, I called him."
+],
+[
+"noun + -ing / 3rd",
+"short relative clause",
+"The man standing there is my boss. / The steel delivered yesterday is wrong."
+]
+]
+},
+"examples": [
+{
+"en": "Feeling tired, I went to bed early.",
+"ar": "عشان كنت تعبان، نمت بدري."
+},
+{
+"en": "Not knowing what to do, I called my manager.",
+"ar": "معرفتش أعمل إيه، فكلمت مديري."
+},
+{
+"en": "Built in 1990, the bridge now needs major repairs.",
+"ar": "الكوبري اتبنى سنة 1990، ودلوقتي محتاج صيانة كبيرة."
+},
+{
+"en": "Having checked the quantities, we submitted the claim.",
+"ar": "بعد ما راجعنا الكميات، قدمنا المطالبة."
+},
+{
+"en": "The engineer standing next to the crane is new.",
+"ar": "المهندس الواقف جنب الونش جديد."
+},
+{
+"en": "While driving to work, I listen to English podcasts.",
+"ar": "وأنا سايق رايح الشغل، بسمع بودكاست إنجليزي."
+}
+],
+"mistakes": [
+{
+"wrong": "Walking home, the rain started.",
+"right": "Walking home, I got caught in the rain.",
+"why": {
+"en": "Same subject: who was walking? I — not the rain.",
+"ar": "نفس الفاعل: مين اللي كان ماشي؟ أنا — مش المطر."
+}
+},
+{
+"wrong": "Building in 1990, the bridge needs repair.",
+"right": "Built in 1990, the bridge needs repair.",
+"why": {
+"en": "Passive meaning → 3rd form.",
+"ar": "معنى مبني للمجهول ← التصريف التالت."
+}
+},
+{
+"wrong": "Finished the report, she left.",
+"right": "Having finished the report, she left.",
+"why": {
+"en": "Finished before → having + 3rd form.",
+"ar": "خلص قبل ← having + التصريف التالت."
+}
+},
+{
+"wrong": "Don’t knowing the answer, I kept quiet.",
+"right": "Not knowing the answer, I kept quiet.",
+"why": {
+"en": "Negative → not + -ing.",
+"ar": "النفي ← not + ing."
+}
+}
+],
+"tips": [
+{
+"en": "These clauses are common in reports, news and good writing — they make your English sound advanced and concise.",
+"ar": "الجمل دي منتشرة في التقارير والأخبار والكتابة الكويسة — بتخلي إنجليزيك متقدم ومختصر."
+},
+{
+"en": "Always check the subject! “Having eaten lunch, the meeting started” means the meeting ate lunch 😄.",
+"ar": "دايماً اتأكد من الفاعل! «Having eaten lunch, the meeting started» معناها إن الاجتماع هو اللي اتغدى 😄."
+},
+{
+"en": "Egyptian «وأنا…» (وأنا ماشي / وأنا راجع) often = an -ing clause: Coming back from work, I bought bread.",
+"ar": "«وأنا…» زي «وأنا ماشي» و«وأنا راجع» غالباً = جملة ing: Coming back from work, I bought bread."
+},
+{
+"en": "Short relative clauses: The man who is standing there → The man standing there. The steel which was delivered → The steel delivered.",
+"ar": "اختصار الجمل الموصولة: The man who is standing there بتبقى The man standing there. و The steel which was delivered بتبقى The steel delivered."
+},
+{
+"en": "Level-up trick: take 5 sentences from your last report and shorten them with participle clauses.",
+"ar": "حيلة للمستوى الأعلى: خد 5 جمل من آخر تقرير كتبته واختصرهم بجمل اسم الفاعل والمفعول."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "___ tired, I went to bed early.",
+"options": [
+"Feeling",
+"Felt",
+"Having feel"
+],
+"answer": 0,
+"explain": {
+"en": "Active reason → -ing.",
+"ar": "سبب مبني للمعلوم ← ing."
+}
+},
+{
+"type": "mcq",
+"q": "___ in 1990, the bridge needs repair.",
+"options": [
+"Building",
+"Built",
+"Having built"
+],
+"answer": 1,
+"explain": {
+"en": "Passive → 3rd form.",
+"ar": "مبني للمجهول ← التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "___ the report, she went home.",
+"options": [
+"Having finished",
+"Finished",
+"Finish"
+],
+"answer": 0,
+"explain": {
+"en": "Finished before → having + 3rd form.",
+"ar": "خلص قبل ← having + التصريف التالت."
+}
+},
+{
+"type": "gap",
+"q": "___ knowing the answer, I kept quiet. (negative)",
+"accepted": [
+"Not"
+],
+"explain": {
+"en": "Negative → not + -ing.",
+"ar": "النفي ← not + ing."
+}
+},
+{
+"type": "mcq",
+"q": "The man ___ next to the crane is new.",
+"options": [
+"stands",
+"standing",
+"stood"
+],
+"answer": 1,
+"explain": {
+"en": "Short relative → noun + -ing.",
+"ar": "اختصار ← اسم + ing."
+}
+},
+{
+"type": "mcq",
+"q": "Which sentence is correct?",
+"options": [
+"Walking home, the rain started.",
+"Walking home, I got wet.",
+"Walked home, I got wet."
+],
+"answer": 1,
+"explain": {
+"en": "Same subject for both parts.",
+"ar": "نفس الفاعل للجزئين."
+}
+},
+{
+"type": "gap",
+"q": "The tiles ___ (deliver) yesterday are the wrong colour.",
+"accepted": [
+"delivered"
+],
+"explain": {
+"en": "Passive short relative → 3rd form.",
+"ar": "اختصار مبني للمجهول ← التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "While ___ to work, I listen to podcasts.",
+"options": [
+"drive",
+"driving",
+"driven"
+],
+"answer": 1,
+"explain": {
+"en": "while + -ing.",
+"ar": "while + ing."
+}
+},
+{
+"type": "order",
+"tokens": [
+"Feeling",
+"tired,",
+"I",
+"went home"
+],
+"answer": "Feeling tired, I went home",
+"explain": {
+"en": "-ing clause, main clause.",
+"ar": "جملة ing، الجملة الأساسية."
+}
+},
+{
+"type": "order",
+"tokens": [
+"Having",
+"signed the contract,",
+"we",
+"started work"
+],
+"answer": "Having signed the contract, we started work",
+"explain": {
+"en": "Having + 3rd form, main clause.",
+"ar": "Having + التصريف التالت، الجملة الأساسية."
+}
+}
+]
+},
+{
+"id": "g-b2-narrative-tenses",
+"level": "B2",
+"title": {
+"en": "Narrative tenses: telling a story well",
+"ar": "أزمنة الحكي: احكي قصة صح"
+},
+"summary": {
+"en": "Use past simple, past continuous, past perfect and past perfect continuous together to tell stories clearly: I was driving home when my phone rang. I had forgotten to charge it.",
+"ar": "استخدم الماضي البسيط والمستمر والتام والتام المستمر مع بعض عشان تحكي قصة واضحة: I was driving home when my phone rang و I had forgotten to charge it."
+},
+"explain": [
+{
+"en": "Past simple = the main events in order: I got up, had breakfast and left. Past continuous = the background, or an action interrupted: It was raining. I was driving when the phone rang.",
+"ar": "الماضي البسيط = الأحداث الأساسية بالترتيب: I got up, had breakfast and left. والماضي المستمر = الخلفية، أو فعل اتقطع: It was raining و I was driving when the phone rang."
+},
+{
+"en": "Past perfect = an earlier past, before the main story: When I arrived, the meeting had already started. Past perfect continuous = a longer action up to that past moment: I was exhausted because I had been working all night.",
+"ar": "الماضي التام = ماضي أقدم، قبل القصة الأساسية: When I arrived, the meeting had already started. والماضي التام المستمر = فعل طويل لحد اللحظة دي في الماضي: I was exhausted because I had been working all night."
+},
+{
+"en": "Story language: Time linkers make stories flow — first, then, after that, suddenly, as soon as, by the time, eventually, in the end. And “would / used to” for past habits in the background: Every summer we would go to Alexandria.",
+"ar": "لغة الحكي: أدوات الوقت بتخلي القصة تمشي — first و then و after that و suddenly و as soon as و by the time و eventually و in the end. و would أو used to للعادات في الخلفية: Every summer we would go to Alexandria."
+}
+],
+"table": {
+"caption": {
+"en": "Four tenses in one story",
+"ar": "أربع أزمنة في قصة واحدة"
+},
+"head": [
+"Tense",
+"Job in the story",
+"Example"
+],
+"rows": [
+[
+"past simple",
+"main events",
+"I opened the door and saw him."
+],
+[
+"past continuous",
+"background / interrupted action",
+"It was raining. I was cooking when he called."
+],
+[
+"past perfect",
+"earlier past",
+"I had never seen him before."
+],
+[
+"past perfect continuous",
+"long action before",
+"He had been waiting for an hour."
+],
+[
+"would / used to",
+"past habits",
+"We would play football every evening."
+],
+[
+"time linkers",
+"order the events",
+"Suddenly… By the time… In the end…"
+]
+]
+},
+"examples": [
+{
+"en": "I was driving home when my phone rang.",
+"ar": "كنت سايق مروح لما التليفون رن."
+},
+{
+"en": "When I got to the airport, the plane had already left.",
+"ar": "لما وصلت المطار، الطيارة كانت طارت خلاص."
+},
+{
+"en": "She was tired because she had been working all night.",
+"ar": "كانت تعبانة عشان كانت شغالة طول الليل."
+},
+{
+"en": "It was a hot day, and the workers were pouring concrete.",
+"ar": "كان يوم حر، والعمال كانوا بيصبوا خرسانة."
+},
+{
+"en": "Suddenly, the pump stopped working.",
+"ar": "فجأة، الطلمبة وقفت."
+},
+{
+"en": "Every summer, we would go to my grandparents’ village.",
+"ar": "كل صيف كنا بنروح بلد جدي وجدتي."
+}
+],
+"mistakes": [
+{
+"wrong": "When I arrived, the meeting already started. (before I arrived)",
+"right": "When I arrived, the meeting had already started.",
+"why": {
+"en": "Earlier past → past perfect.",
+"ar": "ماضي أقدم ← ماضي تام."
+}
+},
+{
+"wrong": "I drove home when my phone rang. (in the middle of driving)",
+"right": "I was driving home when my phone rang.",
+"why": {
+"en": "Interrupted action → past continuous.",
+"ar": "فعل اتقطع ← ماضي مستمر."
+}
+},
+{
+"wrong": "He had been wait for an hour.",
+"right": "He had been waiting for an hour.",
+"why": {
+"en": "had been + -ing.",
+"ar": "had been + ing."
+}
+},
+{
+"wrong": "While I cooked, the lights were going off.",
+"right": "While I was cooking, the lights went off.",
+"why": {
+"en": "Long background → continuous; short event → simple.",
+"ar": "خلفية طويلة ← مستمر؛ حدث قصير ← بسيط."
+}
+}
+],
+"tips": [
+{
+"en": "Picture a film: the past continuous is the background scene, the past simple is the action, the past perfect is a flashback.",
+"ar": "تخيل فيلم: الماضي المستمر هو خلفية المشهد، والماضي البسيط هو الأكشن، والماضي التام هو الفلاش باك."
+},
+{
+"en": "Egyptian «كنت بـ…» can be past continuous (كنت بسوق = I was driving) or a past habit (كنت بروح كل يوم = I used to go / would go).",
+"ar": "«كنت بـ…» ممكن تبقى ماضي مستمر (كنت بسوق = I was driving) أو عادة في الماضي (كنت بروح كل يوم = I used to go)."
+},
+{
+"en": "Don’t overuse the past perfect: if the order is clear (after, then), past simple is fine: After I finished, I left.",
+"ar": "متكترش من الماضي التام: لو الترتيب واضح (after و then) الماضي البسيط كفاية: After I finished, I left."
+},
+{
+"en": "Site incident reports are narrative: “At 10:15 the crane was lifting a load when the sling failed. The inspection had been done the day before.”",
+"ar": "تقارير حوادث الموقع حكي: «At 10:15 the crane was lifting a load when the sling failed. The inspection had been done the day before.»"
+},
+{
+"en": "Level-up trick: tell your son a 1-minute story about your childhood using all four tenses, then write it down.",
+"ar": "حيلة للمستوى الأعلى: احكي لابنك قصة دقيقة عن طفولتك بالأربع أزمنة، وبعدين اكتبها."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "I ___ home when my phone rang.",
+"options": [
+"drove",
+"was driving",
+"had driven"
+],
+"answer": 1,
+"explain": {
+"en": "Interrupted action → past continuous.",
+"ar": "فعل اتقطع ← ماضي مستمر."
+}
+},
+{
+"type": "mcq",
+"q": "When I arrived, the meeting ___.",
+"options": [
+"already started",
+"had already started",
+"was already starting"
+],
+"answer": 1,
+"explain": {
+"en": "Earlier past → past perfect.",
+"ar": "ماضي أقدم ← ماضي تام."
+}
+},
+{
+"type": "gap",
+"q": "She was tired because she had been ___ (work) all night.",
+"accepted": [
+"working"
+],
+"explain": {
+"en": "had been + -ing.",
+"ar": "had been + ing."
+}
+},
+{
+"type": "mcq",
+"q": "It ___ and the wind was blowing.",
+"options": [
+"rained",
+"was raining",
+"had rained"
+],
+"answer": 1,
+"explain": {
+"en": "Background → past continuous.",
+"ar": "الخلفية ← ماضي مستمر."
+}
+},
+{
+"type": "mcq",
+"q": "I opened the door and ___ him.",
+"options": [
+"saw",
+"was seeing",
+"had seen"
+],
+"answer": 0,
+"explain": {
+"en": "Sequence of events → past simple.",
+"ar": "أحداث ورا بعض ← ماضي بسيط."
+}
+},
+{
+"type": "gap",
+"q": "Every summer we ___ go to Alexandria. (past habit, starts with w)",
+"accepted": [
+"would"
+],
+"explain": {
+"en": "Past habit → would + verb.",
+"ar": "عادة في الماضي ← would + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "I ___ him before that day.",
+"options": [
+"never met",
+"had never met",
+"was never meeting"
+],
+"answer": 1,
+"explain": {
+"en": "Before the story → past perfect.",
+"ar": "قبل القصة ← ماضي تام."
+}
+},
+{
+"type": "mcq",
+"q": "While I ___, the lights went off.",
+"options": [
+"cooked",
+"was cooking",
+"had cooked"
+],
+"answer": 1,
+"explain": {
+"en": "Long action + short event → past continuous.",
+"ar": "فعل طويل + حدث قصير ← ماضي مستمر."
+}
+},
+{
+"type": "order",
+"tokens": [
+"was driving",
+"I",
+"when",
+"my phone",
+"rang"
+],
+"answer": "I was driving when my phone rang",
+"explain": {
+"en": "past continuous + when + past simple.",
+"ar": "ماضي مستمر + when + ماضي بسيط."
+}
+},
+{
+"type": "order",
+"tokens": [
+"had",
+"The plane",
+"already",
+"left"
+],
+"answer": "The plane had already left",
+"explain": {
+"en": "had + already + 3rd form.",
+"ar": "had + already + التصريف التالت."
+}
+}
+]
+},
+{
+"id": "g-b2-the-more",
+"level": "B2",
+"title": {
+"en": "the more…, the more… (The sooner, the better)",
+"ar": "كل ما… كل ما… (the more…, the more…)"
+},
+"summary": {
+"en": "Show that two things change together: The more you practise, the better you get. The sooner, the better.",
+"ar": "توضح إن حاجتين بيتغيروا مع بعض: The more you practise, the better you get و The sooner, the better."
+},
+"explain": [
+{
+"en": "Pattern: the + comparative + subject + verb, the + comparative + subject + verb. The more you read, the more you learn. The harder you work, the luckier you get.",
+"ar": "النمط: the + مقارنة + فاعل + فعل، the + مقارنة + فاعل + فعل. The more you read, the more you learn و The harder you work, the luckier you get."
+},
+{
+"en": "With nouns: the more / the less / the fewer + noun: The more money he earns, the more he spends. The fewer mistakes you make, the higher your score.",
+"ar": "مع الأسماء: the more أو the less أو the fewer + اسم: The more money he earns, the more he spends و The fewer mistakes you make, the higher your score."
+},
+{
+"en": "Short fixed forms without a verb: The sooner, the better. The bigger, the better. The more, the merrier. And for gradual change: comparative + and + comparative: It’s getting hotter and hotter. More and more people work from home.",
+"ar": "صيغ قصيرة ثابتة من غير فعل: The sooner, the better و The bigger, the better و The more, the merrier. وللتغيير التدريجي: مقارنة + and + مقارنة: It’s getting hotter and hotter و More and more people work from home."
+}
+],
+"table": {
+"caption": {
+"en": "Patterns",
+"ar": "الأنماط"
+},
+"head": [
+"Pattern",
+"Example"
+],
+"rows": [
+[
+"the + -er…, the + -er…",
+"The older he gets, the wiser he becomes."
+],
+[
+"the more + adjective…, the more…",
+"The more expensive it is, the better it looks."
+],
+[
+"the more / less + verb",
+"The more you practise, the less you worry."
+],
+[
+"the more / fewer + noun",
+"The fewer meetings we have, the more we get done."
+],
+[
+"short fixed forms",
+"The sooner, the better. The more, the merrier."
+],
+[
+"-er and -er / more and more",
+"It’s getting colder and colder."
+]
+]
+},
+"examples": [
+{
+"en": "The more you practise, the better your English gets.",
+"ar": "كل ما تتمرن أكتر، إنجليزيك هيبقى أحسن."
+},
+{
+"en": "The earlier we order the steel, the cheaper it will be.",
+"ar": "كل ما نطلب الحديد بدري، هيبقى أرخص."
+},
+{
+"en": "The longer we wait, the higher the cost.",
+"ar": "كل ما نستنى أكتر، التكلفة هتزيد."
+},
+{
+"en": "The more I learn, the more I realise how little I know.",
+"ar": "كل ما أتعلم أكتر، أعرف قد إيه أنا عارف قليل."
+},
+{
+"en": "“When do you need it?” “The sooner, the better.”",
+"ar": "«محتاجها إمتى؟» «كل ما يكون أسرع يبقى أحسن.»"
+},
+{
+"en": "Jeddah is getting more and more crowded.",
+"ar": "جدة بتزحم أكتر وأكتر."
+}
+],
+"mistakes": [
+{
+"wrong": "More you practise, better you get.",
+"right": "The more you practise, the better you get.",
+"why": {
+"en": "Both parts need “the”.",
+"ar": "الجزئين محتاجين the."
+}
+},
+{
+"wrong": "The more you practise, the more good you get.",
+"right": "The more you practise, the better you get.",
+"why": {
+"en": "good → better (comparative).",
+"ar": "good ← better (المقارنة)."
+}
+},
+{
+"wrong": "The more I have money, the more I spend.",
+"right": "The more money I have, the more I spend.",
+"why": {
+"en": "the more + noun together.",
+"ar": "the more + الاسم مع بعض."
+}
+},
+{
+"wrong": "It’s getting more hot and more hot.",
+"right": "It’s getting hotter and hotter.",
+"why": {
+"en": "Short adjectives → -er and -er.",
+"ar": "الصفات القصيرة ← er and er."
+}
+}
+],
+"tips": [
+{
+"en": "Egyptian «كل ما… كل ما…» is exactly the more…, the more…: كل ما تذاكر كل ما تنجح = The more you study, the more you succeed.",
+"ar": "«كل ما… كل ما…» هي بالظبط the more…, the more…: كل ما تذاكر كل ما تنجح = The more you study, the more you succeed."
+},
+{
+"en": "Use a comma between the two halves when you write.",
+"ar": "حط فاصلة بين النصين لما تكتب."
+},
+{
+"en": "Great for persuasion at work: “The earlier we approve the variation, the less we pay in standby costs.”",
+"ar": "ممتازة للإقناع في الشغل: «The earlier we approve the variation, the less we pay in standby costs.»"
+},
+{
+"en": "Memorise three fixed ones: The sooner, the better. The more, the merrier. The bigger they are, the harder they fall.",
+"ar": "احفظ تلاتة ثابتين: The sooner, the better و The more, the merrier و The bigger they are, the harder they fall."
+},
+{
+"en": "Level-up trick: write 5 “the more…, the more…” sentences about learning English and stick them on the fridge.",
+"ar": "حيلة للمستوى الأعلى: اكتب 5 جمل the more…, the more… عن تعلم الإنجليزي وعلّقهم على التلاجة."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "The more you practise, ___ you get.",
+"options": [
+"the better",
+"better",
+"the more good"
+],
+"answer": 0,
+"explain": {
+"en": "the + comparative in both halves.",
+"ar": "the + مقارنة في النصين."
+}
+},
+{
+"type": "gap",
+"q": "___ sooner, the better.",
+"accepted": [
+"The"
+],
+"explain": {
+"en": "Fixed form: The sooner, the better.",
+"ar": "صيغة ثابتة: The sooner, the better."
+}
+},
+{
+"type": "mcq",
+"q": "The longer we wait, ___ the cost.",
+"options": [
+"the high",
+"the higher",
+"higher"
+],
+"answer": 1,
+"explain": {
+"en": "the + comparative.",
+"ar": "the + مقارنة."
+}
+},
+{
+"type": "mcq",
+"q": "The ___ mistakes you make, the higher your score.",
+"options": [
+"less",
+"fewer",
+"little"
+],
+"answer": 1,
+"explain": {
+"en": "Countable noun → fewer.",
+"ar": "اسم معدود ← fewer."
+}
+},
+{
+"type": "mcq",
+"q": "It’s getting ___.",
+"options": [
+"hotter and hotter",
+"more hot and more hot",
+"the hotter"
+],
+"answer": 0,
+"explain": {
+"en": "Gradual change → -er and -er.",
+"ar": "تغيير تدريجي ← er and er."
+}
+},
+{
+"type": "gap",
+"q": "The ___ money he earns, the more he spends.",
+"accepted": [
+"more"
+],
+"explain": {
+"en": "the more + noun.",
+"ar": "the more + اسم."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"More you read, more you learn.",
+"The more you read, the more you learn.",
+"The more you read, more you learn."
+],
+"answer": 1,
+"explain": {
+"en": "the… the… in both halves.",
+"ar": "the في النصين."
+}
+},
+{
+"type": "mcq",
+"q": "The more, the ___!",
+"options": [
+"merrier",
+"merry",
+"more merry"
+],
+"answer": 0,
+"explain": {
+"en": "Fixed form: The more, the merrier.",
+"ar": "صيغة ثابتة: The more, the merrier."
+}
+},
+{
+"type": "order",
+"tokens": [
+"The more",
+"you",
+"practise,",
+"the better",
+"you get"
+],
+"answer": "The more you practise, the better you get",
+"explain": {
+"en": "the + comparative + subject + verb, the + comparative…",
+"ar": "the + مقارنة + فاعل + فعل، the + مقارنة…"
+}
+},
+{
+"type": "order",
+"tokens": [
+"The earlier",
+"we",
+"order,",
+"the cheaper",
+"it is"
+],
+"answer": "The earlier we order, the cheaper it is",
+"explain": {
+"en": "the + -er…, the + -er…",
+"ar": "the + er…، the + er…"
+}
+}
+]
+}
+]
+}

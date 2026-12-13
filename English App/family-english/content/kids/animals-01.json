@@ -1,0 +1,417 @@
+{
+ "schema": "family-english-kids",
+ "schemaVersion": 1,
+ "id": "kids-animals-01",
+ "title": {
+  "en": "Animal friends",
+  "ar": "أصحابنا الحيوانات"
+ },
+ "words": [
+  {
+   "id": "cat",
+   "en": "cat",
+   "ar": "قطة",
+   "emoji": "🐱"
+  },
+  {
+   "id": "dog",
+   "en": "dog",
+   "ar": "كلب",
+   "emoji": "🐶"
+  },
+  {
+   "id": "fish",
+   "en": "fish",
+   "ar": "سمكة",
+   "emoji": "🐟"
+  },
+  {
+   "id": "bird",
+   "en": "bird",
+   "ar": "عصفورة",
+   "emoji": "🐦"
+  },
+  {
+   "id": "lion",
+   "en": "lion",
+   "ar": "أسد",
+   "emoji": "🦁"
+  },
+  {
+   "id": "elephant",
+   "en": "elephant",
+   "ar": "فيل",
+   "emoji": "🐘"
+  },
+  {
+   "id": "duck",
+   "en": "duck",
+   "ar": "بطة",
+   "emoji": "🦆"
+  },
+  {
+   "id": "cow",
+   "en": "cow",
+   "ar": "بقرة",
+   "emoji": "🐮"
+  }
+ ],
+ "colours": [
+  {
+   "id": "red",
+   "en": "red",
+   "ar": "أحمر",
+   "items": [
+    {
+     "emoji": "🍎",
+     "en": "apple"
+    },
+    {
+     "emoji": "🍓",
+     "en": "strawberry"
+    }
+   ]
+  },
+  {
+   "id": "yellow",
+   "en": "yellow",
+   "ar": "أصفر",
+   "items": [
+    {
+     "emoji": "🍌",
+     "en": "banana"
+    },
+    {
+     "emoji": "⭐",
+     "en": "star"
+    }
+   ]
+  },
+  {
+   "id": "green",
+   "en": "green",
+   "ar": "أخضر",
+   "items": [
+    {
+     "emoji": "🌳",
+     "en": "tree"
+    },
+    {
+     "emoji": "🥦",
+     "en": "broccoli"
+    }
+   ]
+  },
+  {
+   "id": "blue",
+   "en": "blue",
+   "ar": "أزرق",
+   "items": [
+    {
+     "emoji": "🐳",
+     "en": "whale"
+    },
+    {
+     "emoji": "💧",
+     "en": "water drop"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": {
+   "en": "Little Lion's day",
+   "ar": "يوم الأسد الصغير"
+  },
+  "pages": [
+   {
+    "emoji": "🦁 ☀️",
+    "en": "Good morning, Little Lion!",
+    "ar": "صباح الخير يا أسد صغير!",
+    "words": [
+     "lion"
+    ]
+   },
+   {
+    "emoji": "🦁 🐱",
+    "en": "Lion sees a cat. Hello, cat!",
+    "ar": "الأسد شاف قطة. أهلاً يا قطة!",
+    "words": [
+     "cat"
+    ]
+   },
+   {
+    "emoji": "🦁 🦆 💧",
+    "en": "Lion sees a duck. The duck says quack, quack!",
+    "ar": "الأسد شاف بطة. البطة بتقول كواك كواك!",
+    "words": [
+     "duck"
+    ]
+   },
+   {
+    "emoji": "🦁 🐘",
+    "en": "Lion sees an elephant. Wow, it is big!",
+    "ar": "الأسد شاف فيل. واو، ده كبير!",
+    "words": [
+     "elephant"
+    ]
+   },
+   {
+    "emoji": "🦁 🌙 😴",
+    "en": "Good night, Little Lion!",
+    "ar": "تصبح على خير يا أسد صغير!",
+    "words": [
+     "lion"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who is big?",
+    "qAr": "مين الكبير؟",
+    "options": [
+     "cat",
+     "elephant",
+     "duck"
+    ],
+    "answer": "elephant"
+   },
+   {
+    "q": "Who says quack?",
+    "qAr": "مين بيقول كواك؟",
+    "options": [
+     "duck",
+     "lion",
+     "cat"
+    ],
+    "answer": "duck"
+   }
+  ]
+ },
+ "activities": [
+  {
+   "id": "match",
+   "type": "match",
+   "icon": "🃏",
+   "title": {
+    "en": "Matching cards",
+    "ar": "كروت التوصيل"
+   }
+  },
+  {
+   "id": "tap",
+   "type": "tap",
+   "icon": "👆",
+   "title": {
+    "en": "Listen and tap",
+    "ar": "اسمع ودوس"
+   }
+  },
+  {
+   "id": "hunt",
+   "type": "hunt",
+   "icon": "🔍",
+   "title": {
+    "en": "Colour hunt",
+    "ar": "دوّر على اللون"
+   }
+  },
+  {
+   "id": "story",
+   "type": "story",
+   "icon": "📖",
+   "title": {
+    "en": "Story: Little Lion",
+    "ar": "قصة: الأسد الصغير"
+   }
+  }
+ ],
+ "guide": {
+  "intro": {
+   "en": "Short, happy sessions work best: 5–10 minutes, sitting together, phone in your hands or his. Speak English words clearly and a little slowly, smile, and praise trying — not only right answers. Arabic is fine for instructions; keep the target words in English.",
+   "ar": "الجلسات القصيرة المبهجة هي الأحسن: من 5 لـ 10 دقايق، وإنتوا قاعدين جنب بعض، والموبايل في إيدك أو إيده. قولي الكلمات الإنجليزي بوضوح وبالراحة شوية، واضحكي، وشجّعي المحاولة — مش الإجابة الصح بس. ينفع تشرحي بالعربي، بس خلي الكلمات المطلوبة بالإنجليزي."
+  },
+  "activities": {
+   "match": {
+    "goal": {
+     "en": "Recognise 4–6 animal names.",
+     "ar": "يتعرّف على أسماء 4–6 حيوانات."
+    },
+    "steps": [
+     {
+      "en": "Say: “Let's find two the same!” Tap one card, then let him tap another.",
+      "ar": "قولي: «Let's find two the same!» ودوسي على كارت، وسيبيه يدوس على كارت تاني."
+     },
+     {
+      "en": "When a pair opens, say the word together: “Cat! Meow!” Add the animal sound — children love it.",
+      "ar": "لما زوج يتفتح، قولوا الكلمة سوا: «Cat! Meow!» وزوّدي صوت الحيوان — الأطفال بيحبوا ده."
+     },
+     {
+      "en": "If he forgets where a card was, give a hint: “Was it up here?”",
+      "ar": "لو نسي الكارت كان فين، ساعديه: «Was it up here?»"
+     }
+    ],
+    "say": [
+     {
+      "en": "Your turn!",
+      "ar": "دورك!"
+     },
+     {
+      "en": "Two the same!",
+      "ar": "اتنين زي بعض!"
+     },
+     {
+      "en": "Well done!",
+      "ar": "برافو!"
+     }
+    ],
+    "offscreen": {
+     "en": "Later, point to real animals or toys and ask: “What's this?”",
+     "ar": "بعدين، شاوري على حيوانات حقيقية أو لعب واسأليه: «What's this?»"
+    }
+   },
+   "tap": {
+    "goal": {
+     "en": "Hear an English word and connect it to a picture.",
+     "ar": "يسمع كلمة إنجليزي ويربطها بالصورة."
+    },
+    "steps": [
+     {
+      "en": "The phone says “Tap the dog!” If your phone has no English voice, read the big word aloud for him.",
+      "ar": "الموبايل بيقول «Tap the dog!». لو الموبايل مفيهوش صوت إنجليزي، اقري الكلمة الكبيرة بصوت عالي ليه."
+     },
+     {
+      "en": "Let him choose. A wrong tap just says “Try again” — no points are lost.",
+      "ar": "سيبيه يختار. لو داس غلط، بيقوله «Try again» بس — مفيش حاجة بتضيع."
+     },
+     {
+      "en": "After a right answer, say the word again and make the animal's sound together.",
+      "ar": "بعد الإجابة الصح، قولوا الكلمة تاني واعملوا صوت الحيوان سوا."
+     }
+    ],
+    "say": [
+     {
+      "en": "Listen!",
+      "ar": "اسمع!"
+     },
+     {
+      "en": "Where is the cat?",
+      "ar": "القطة فين؟"
+     },
+     {
+      "en": "Yes! That's the cat!",
+      "ar": "أيوه! دي القطة!"
+     }
+    ],
+    "offscreen": {
+     "en": "Play “Simon says” with animals: “Walk like an elephant! Swim like a fish!”",
+     "ar": "العبوا «Simon says» بالحيوانات: «Walk like an elephant! Swim like a fish!»"
+    }
+   },
+   "hunt": {
+    "goal": {
+     "en": "Learn four colours: red, yellow, green, blue.",
+     "ar": "يتعلم 4 ألوان: red و yellow و green و blue."
+    },
+    "steps": [
+     {
+      "en": "Read the colour together and point to the colour dot.",
+      "ar": "اقروا اللون سوا وشاوري على دايرة اللون."
+     },
+     {
+      "en": "He finds every picture of that colour. Name each thing he finds: “A red apple!”",
+      "ar": "هو يدوّر على كل الصور اللي بنفس اللون. سمّي كل حاجة يلاقيها: «A red apple!»"
+     }
+    ],
+    "say": [
+     {
+      "en": "Find something red!",
+      "ar": "دوّر على حاجة حمرا!"
+     },
+     {
+      "en": "What colour is it?",
+      "ar": "ده لونه إيه؟"
+     },
+     {
+      "en": "Red! Good job!",
+      "ar": "أحمر! شاطر!"
+     }
+    ],
+    "offscreen": {
+     "en": "Do a colour hunt at home: “Find something blue in the room!”",
+     "ar": "العبوا تدوير على الألوان في البيت: «Find something blue in the room!»"
+    }
+   },
+   "story": {
+    "goal": {
+     "en": "Enjoy a tiny story and answer simple questions.",
+     "ar": "يستمتع بقصة صغيرة ويجاوب أسئلة بسيطة."
+    },
+    "steps": [
+     {
+      "en": "Read one page at a time (or tap 🔊). Point to the pictures as you read.",
+      "ar": "اقري صفحة صفحة (أو دوسي 🔊). شاوري على الصور وإنتي بتقري."
+     },
+     {
+      "en": "Pause and ask: “Who is this?” Let him answer in English or Arabic — both are fine at first.",
+      "ar": "وقفي واسأليه: «Who is this?» سيبيه يجاوب إنجليزي أو عربي — الاتنين كويسين في الأول."
+     },
+     {
+      "en": "At the end he answers two picture questions and gets a sticker.",
+      "ar": "في الآخر بيجاوب سؤالين بالصور وبياخد استيكر."
+     }
+    ],
+    "say": [
+     {
+      "en": "Who is this?",
+      "ar": "مين ده؟"
+     },
+     {
+      "en": "Is it big or small?",
+      "ar": "كبير ولا صغير؟"
+     },
+     {
+      "en": "Good night, Lion!",
+      "ar": "تصبح على خير يا أسد!"
+     }
+    ],
+    "offscreen": {
+     "en": "Act the story with toys at bedtime, using the English lines.",
+     "ar": "مثّلوا القصة بالألعاب وقت النوم وقولوا الجمل بالإنجليزي."
+    }
+   }
+  },
+  "tips": [
+   {
+    "en": "Stop while he is still enjoying it — that makes him want to come back.",
+    "ar": "وقفوا وهو لسه مبسوط — ده بيخليه عايز يرجع تاني."
+   },
+   {
+    "en": "Repeat the same game on different days. Repetition is how small children learn.",
+    "ar": "كرروا نفس اللعبة في أيام مختلفة. التكرار هو طريقة تعلم الأطفال الصغيرين."
+   },
+   {
+    "en": "Never compare him with other children. Praise his effort: “You tried so hard!”",
+    "ar": "متقارنيهوش بأطفال تانيين. شجّعي مجهوده: «You tried so hard!»"
+   },
+   {
+    "en": "The kids' corner has no chat, ads, links, purchases or recording. Stickers stay inside the app.",
+    "ar": "ركن الأطفال مفيهوش شات ولا إعلانات ولا لينكات ولا مشتريات ولا تسجيل. الاستيكرات بتفضل جوه البرنامج."
+   }
+  ]
+ },
+ "stickers": [
+  "🦒",
+  "🐼",
+  "🦋",
+  "🌈",
+  "🚀",
+  "🍉",
+  "🐙",
+  "🐝",
+  "🍦",
+  "⚽",
+  "🎈",
+  "🦖"
+ ]
+}

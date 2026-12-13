@@ -1,0 +1,1856 @@
+{
+"schema": "family-english-grammar",
+"schemaVersion": 1,
+"level": "PV",
+"topics": [
+{
+"id": "g-pv-01-everyday",
+"level": "A2",
+"kind": "phrasal",
+"title": {
+"en": "Set 1 — Everyday life: get up, turn off, look for…",
+"ar": "المجموعة 1 — الحياة اليومية: get up و turn off و look for…"
+},
+"summary": {
+"en": "Ten phrasal verbs you use every day at home: get up, wake up, turn on, turn off, put on, take off, look for, find out, go back, give up.",
+"ar": "عشر أفعال مركبة بتستخدمها كل يوم في البيت: get up و wake up و turn on و turn off و put on و take off و look for و find out و go back و give up."
+},
+"explain": [
+{
+"en": "A phrasal verb = verb + a small word (up, on, off, out, back, for). Together they make a new meaning: give = يدّي, but give up = يبطّل / يستسلم. Learn each one as a single word.",
+"ar": "الفعل المركب هو فعل + كلمة صغيرة زي up و on و off و out و back و for. مع بعض بيعملوا معنى جديد: give معناها يدّي، بس give up معناها يبطّل أو يستسلم. احفظ كل واحد ككلمة واحدة."
+},
+{
+"en": "Separable verbs can take the object in the middle: turn on the light / turn the light on / turn it on (NOT turn on it). With a pronoun (it, them, him) the object MUST go in the middle.",
+"ar": "الأفعال اللي بتتفصل ممكن المفعول ييجي في النص: turn on the light و turn the light on و turn it on، ومتقولش turn on it. ومع الضماير زي it و them و him المفعول لازم ييجي في النص."
+},
+{
+"en": "Some never separate: look for (look for my keys, look for them), get up, wake up, go back, find out (usually together). When you learn a new one, learn an example sentence too.",
+"ar": "فيه أفعال مبتتفصلش: look for، زي look for my keys و look for them، وكمان get up و wake up و go back، و find out غالباً بتيجي مع بعض. لما تتعلم فعل جديد، احفظ معاه جملة مثال."
+}
+],
+"table": {
+"caption": {
+"en": "The 10 verbs",
+"ar": "العشر أفعال"
+},
+"head": [
+"Verb",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"get up",
+"يقوم من السرير",
+"I get up at 6."
+],
+[
+"wake up",
+"يصحى",
+"Wake up, it’s late!"
+],
+[
+"turn on",
+"يشغّل",
+"Turn on the AC."
+],
+[
+"turn off",
+"يطفي",
+"Turn it off, please."
+],
+[
+"put on",
+"يلبس",
+"Put on your shoes."
+],
+[
+"take off",
+"يقلع / تقلع الطيارة",
+"Take off your shoes."
+],
+[
+"look for",
+"يدوّر على",
+"I’m looking for my keys."
+],
+[
+"find out",
+"يعرف / يكتشف",
+"Find out the price."
+],
+[
+"go back",
+"يرجع",
+"Let’s go back home."
+],
+[
+"give up",
+"يبطّل / يستسلم",
+"Don’t give up!"
+]
+]
+},
+"examples": [
+{
+"en": "I usually wake up at 5:30 and get up at 6.",
+"ar": "عادةً بصحى 5:30 وبقوم من السرير 6."
+},
+{
+"en": "Can you turn off the TV? Your son is sleeping.",
+"ar": "ممكن تطفي التلفزيون؟ ابنك نايم."
+},
+{
+"en": "Put on your jacket — it’s cold outside.",
+"ar": "البس الجاكت — الجو ساقع بره."
+},
+{
+"en": "Take your shoes off before you come in.",
+"ar": "اقلع جزمتك قبل ما تدخل."
+},
+{
+"en": "I need to find out when the school opens.",
+"ar": "محتاج أعرف المدرسة بتفتح إمتى."
+},
+{
+"en": "My father gave up smoking ten years ago.",
+"ar": "أبويا بطّل سجاير من عشر سنين."
+}
+],
+"mistakes": [
+{
+"wrong": "Turn on it, please.",
+"right": "Turn it on, please.",
+"why": {
+"en": "Pronoun goes in the middle.",
+"ar": "الضمير بييجي في النص."
+}
+},
+{
+"wrong": "I’m looking my phone.",
+"right": "I’m looking for my phone.",
+"why": {
+"en": "look for = search (don’t drop for).",
+"ar": "look for = يدوّر — متشيلش for."
+}
+},
+{
+"wrong": "Wear your shoes quickly! (action of dressing)",
+"right": "Put on your shoes quickly!",
+"why": {
+"en": "put on = the action; wear = the state.",
+"ar": "put on = فعل اللبس؛ wear = لابس."
+}
+},
+{
+"wrong": "I know the price yesterday. (learned)",
+"right": "I found out the price yesterday.",
+"why": {
+"en": "find out = learn new information.",
+"ar": "find out = عرفت معلومة جديدة."
+}
+}
+],
+"tips": [
+{
+"en": "Opposites help memory: turn on ↔ turn off, put on ↔ take off, get up ↔ go to bed.",
+"ar": "الأضداد بتساعد الذاكرة: turn on ↔ turn off، و put on ↔ take off، و get up ↔ go to bed."
+},
+{
+"en": "put on = the moment you dress; wear = what you have on now: Put on your coat. She’s wearing a coat.",
+"ar": "put on = لحظة ما بتلبس؛ wear = اللي لابسه دلوقتي: Put on your coat و She’s wearing a coat."
+},
+{
+"en": "take off also means a plane leaving the ground, or success: The plane took off. His business took off.",
+"ar": "take off كمان معناها الطيارة تقلع، أو حاجة تنجح فجأة: The plane took off و His business took off."
+},
+{
+"en": "Family trick: say what you do every morning using all ten verbs — then ask your son to act them out.",
+"ar": "حيلة للعيلة: قول اللي بتعمله كل يوم الصبح بالعشر أفعال — وخلي ابنك يمثّلهم."
+},
+{
+"en": "Level-up trick: write 5 sentences with a pronoun (it, them) to practise separable verbs: Turn it off. Put them on.",
+"ar": "حيلة للمستوى الأعلى: اكتب 5 جمل بضمير زي it و them عشان تتمرن على الأفعال اللي بتتفصل: Turn it off و Put them on."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "I usually ___ at 6 and have breakfast.",
+"options": [
+"get up",
+"give up",
+"look for"
+],
+"answer": 0,
+"explain": {
+"en": "get up = leave bed.",
+"ar": "get up = يقوم من السرير."
+}
+},
+{
+"type": "mcq",
+"q": "It’s dark. Can you ___ the light?",
+"options": [
+"turn on",
+"take off",
+"put on"
+],
+"answer": 0,
+"explain": {
+"en": "turn on = start a machine or light.",
+"ar": "turn on = يشغّل."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"Turn off it.",
+"Turn it off.",
+"Turn off."
+],
+"answer": 1,
+"explain": {
+"en": "Pronoun in the middle.",
+"ar": "الضمير في النص."
+}
+},
+{
+"type": "gap",
+"q": "I’m looking ___ my keys. Have you seen them?",
+"accepted": [
+"for"
+],
+"explain": {
+"en": "look for = search.",
+"ar": "look for = يدوّر على."
+}
+},
+{
+"type": "mcq",
+"q": "___ your shoes before you come in.",
+"options": [
+"Take off",
+"Put on",
+"Give up"
+],
+"answer": 0,
+"explain": {
+"en": "Remove clothes → take off.",
+"ar": "يقلع الهدوم ← take off."
+}
+},
+{
+"type": "mcq",
+"q": "I need to ___ what time the shop closes.",
+"options": [
+"find out",
+"get up",
+"go back"
+],
+"answer": 0,
+"explain": {
+"en": "Learn information → find out.",
+"ar": "يعرف معلومة ← find out."
+}
+},
+{
+"type": "gap",
+"q": "Don’t give ___! You can do it.",
+"accepted": [
+"up"
+],
+"explain": {
+"en": "give up = stop trying.",
+"ar": "give up = يستسلم."
+}
+},
+{
+"type": "mcq",
+"q": "It’s cold. ___ your jacket.",
+"options": [
+"Put on",
+"Turn on",
+"Take off"
+],
+"answer": 0,
+"explain": {
+"en": "Dress → put on.",
+"ar": "يلبس ← put on."
+}
+},
+{
+"type": "order",
+"tokens": [
+"it",
+"Turn",
+"off,",
+"please"
+],
+"answer": "Turn it off, please",
+"explain": {
+"en": "Separable verb with a pronoun.",
+"ar": "فعل بيتفصل مع ضمير."
+}
+},
+{
+"type": "order",
+"tokens": [
+"for",
+"I'm",
+"looking",
+"my phone"
+],
+"answer": "I'm looking for my phone",
+"explain": {
+"en": "look for + object.",
+"ar": "look for + المفعول."
+}
+}
+]
+},
+{
+"id": "g-pv-02-work",
+"level": "B1",
+"kind": "phrasal",
+"title": {
+"en": "Set 2 — Work and the office: set up, carry out, put off…",
+"ar": "المجموعة 2 — الشغل والمكتب: set up و carry out و put off…"
+},
+"summary": {
+"en": "Ten phrasal verbs you’ll hear in every meeting and email: set up, carry out, deal with, fill in, follow up, hand in, put off, sort out, take over, run out of.",
+"ar": "عشر أفعال مركبة هتسمعها في كل اجتماع وإيميل: set up و carry out و deal with و fill in و follow up و hand in و put off و sort out و take over و run out of."
+},
+"explain": [
+{
+"en": "Work English uses phrasal verbs all the time, especially in speech and emails between colleagues. In very formal writing (contracts, letters to the client) a one-word verb is often better: carry out → perform, put off → postpone, set up → establish.",
+"ar": "إنجليزي الشغل مليان أفعال مركبة، خصوصاً في الكلام والإيميلات بين الزمايل. في الكتابة الرسمية جداً (العقود والجوابات للعميل) الفعل الواحد غالباً أحسن: carry out ← perform، و put off ← postpone، و set up ← establish."
+},
+{
+"en": "Three-part phrasal verbs never separate: run out of (We’ve run out of paper), deal with doesn’t either (deal with the problem / deal with it).",
+"ar": "الأفعال المركبة من تلات أجزاء مبتتفصلش أبداً، زي We’ve run out of paper. و deal with كمان مبتتفصلش: deal with the problem و deal with it."
+},
+{
+"en": "Separable ones: set up, carry out, fill in, hand in, put off, sort out, take over — set the meeting up / set it up. With long objects keep them together: set up a meeting with the consultant and the client.",
+"ar": "اللي بيتفصلوا: set up و carry out و fill in و hand in و put off و sort out و take over — set the meeting up و set it up. ومع المفعول الطويل خليهم مع بعض: set up a meeting with the consultant and the client."
+}
+],
+"table": {
+"caption": {
+"en": "The 10 verbs",
+"ar": "العشر أفعال"
+},
+"head": [
+"Verb",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"set up",
+"يرتب / يأسس",
+"Set up a meeting."
+],
+[
+"carry out",
+"ينفّذ",
+"Carry out the test."
+],
+[
+"deal with",
+"يتعامل مع",
+"I’ll deal with it."
+],
+[
+"fill in",
+"يملا (فورم)",
+"Fill in this form."
+],
+[
+"follow up",
+"يتابع",
+"I’ll follow up tomorrow."
+],
+[
+"hand in",
+"يسلّم",
+"Hand in the report."
+],
+[
+"put off",
+"يأجل",
+"They put it off."
+],
+[
+"sort out",
+"يحل / يظبط",
+"Sort out the invoices."
+],
+[
+"take over",
+"يستلم / يتولى",
+"Who will take over?"
+],
+[
+"run out of",
+"يخلص منه",
+"We ran out of cement."
+]
+]
+},
+"examples": [
+{
+"en": "Could you set up a meeting with the consultant on Sunday?",
+"ar": "ممكن ترتب اجتماع مع الاستشاري يوم الحد؟"
+},
+{
+"en": "The lab will carry out the cube tests tomorrow.",
+"ar": "المعمل هيعمل اختبارات المكعبات بكرة."
+},
+{
+"en": "I’ll follow up with the supplier and let you know.",
+"ar": "هتابع مع المورد وأقولك."
+},
+{
+"en": "We’ve put off the handover until next month.",
+"ar": "أجلنا التسليم للشهر الجاي."
+},
+{
+"en": "Ali will take over the project while I’m on leave.",
+"ar": "علي هيمسك المشروع وأنا في إجازة."
+},
+{
+"en": "The site ran out of rebar, so work stopped for a day.",
+"ar": "الموقع خلص منه الحديد، فالشغل وقف يوم."
+}
+],
+"mistakes": [
+{
+"wrong": "We ran out cement.",
+"right": "We ran out of cement.",
+"why": {
+"en": "run out OF + noun.",
+"ar": "run out OF + اسم."
+}
+},
+{
+"wrong": "I’ll deal it.",
+"right": "I’ll deal with it.",
+"why": {
+"en": "deal WITH (never separate).",
+"ar": "deal WITH (مبتتفصلش)."
+}
+},
+{
+"wrong": "Please fill this form.",
+"right": "Please fill in this form. (UK) / fill out (US)",
+"why": {
+"en": "fill in / fill out a form.",
+"ar": "fill in أو fill out للفورم."
+}
+},
+{
+"wrong": "Dear Sir, we put off the meeting.",
+"right": "Dear Sir, the meeting has been postponed.",
+"why": {
+"en": "Formal letter → one-word verb.",
+"ar": "جواب رسمي ← فعل واحد."
+}
+}
+],
+"tips": [
+{
+"en": "Email gold: “Just following up on my email below.” — polite and very common.",
+"ar": "جملة ذهبية في الإيميل: «Just following up on my email below.» — مؤدبة وشائعة جداً."
+},
+{
+"en": "Phrasal (friendly) vs formal: set up = arrange / establish; carry out = perform; put off = postpone; sort out = resolve; hand in = submit.",
+"ar": "الفعل المركب ودّي، وليه بديل رسمي: set up بديلها arrange أو establish، و carry out بديلها perform، و put off بديلها postpone، و sort out بديلها resolve، و hand in بديلها submit."
+},
+{
+"en": "take over can be friendly (take over the project) or about companies (Company A took over Company B = استحوذت).",
+"ar": "take over ممكن تبقى ودية زي take over the project، أو عن الشركات بمعنى استحوذت، زي Company A took over Company B."
+},
+{
+"en": "Don’t use “revert” to mean “reply” with international clients — say “I’ll get back to you.” (another phrasal verb!).",
+"ar": "متستخدمش «revert» بمعنى «أرد» مع عملا أجانب — قول «I’ll get back to you.» (وده فعل مركب كمان!)."
+},
+{
+"en": "Level-up trick: read your last 5 sent emails and replace one formal verb in each with a phrasal verb where it sounds more natural.",
+"ar": "حيلة للمستوى الأعلى: اقرا آخر 5 إيميلات بعتهم وبدّل فعل رسمي في كل واحد بفعل مركب لو هيبان أطبع."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "Could you ___ a meeting with the client?",
+"options": [
+"set up",
+"run out",
+"hand in"
+],
+"answer": 0,
+"explain": {
+"en": "Arrange → set up.",
+"ar": "يرتب ← set up."
+}
+},
+{
+"type": "mcq",
+"q": "We’ve ___ paper. Can you order more?",
+"options": [
+"run out of",
+"put off",
+"carried out"
+],
+"answer": 0,
+"explain": {
+"en": "No more left → run out of.",
+"ar": "خلص منه ← run out of."
+}
+},
+{
+"type": "gap",
+"q": "I’ll deal ___ the complaint today.",
+"accepted": [
+"with"
+],
+"explain": {
+"en": "deal with.",
+"ar": "deal with."
+}
+},
+{
+"type": "mcq",
+"q": "Please ___ this form and sign it.",
+"options": [
+"fill in",
+"follow up",
+"take over"
+],
+"answer": 0,
+"explain": {
+"en": "Complete a form → fill in.",
+"ar": "يملا فورم ← fill in."
+}
+},
+{
+"type": "mcq",
+"q": "The meeting was ___ until next week.",
+"options": [
+"put off",
+"set up",
+"sorted out"
+],
+"answer": 0,
+"explain": {
+"en": "Postpone → put off.",
+"ar": "يأجل ← put off."
+}
+},
+{
+"type": "mcq",
+"q": "Who will ___ the project when you leave?",
+"options": [
+"take over",
+"hand in",
+"carry out"
+],
+"answer": 0,
+"explain": {
+"en": "Become responsible → take over.",
+"ar": "يستلم ← take over."
+}
+},
+{
+"type": "gap",
+"q": "Just following ___ on my email below.",
+"accepted": [
+"up"
+],
+"explain": {
+"en": "follow up = check again.",
+"ar": "follow up = يتابع."
+}
+},
+{
+"type": "mcq",
+"q": "Formal version of “carry out the test”:",
+"options": [
+"perform the test",
+"do out the test",
+"make the test"
+],
+"answer": 0,
+"explain": {
+"en": "carry out → perform (formal).",
+"ar": "carry out ← perform (رسمي)."
+}
+},
+{
+"type": "order",
+"tokens": [
+"out of",
+"We",
+"ran",
+"cement"
+],
+"answer": "We ran out of cement",
+"explain": {
+"en": "run out of + noun.",
+"ar": "run out of + اسم."
+}
+},
+{
+"type": "order",
+"tokens": [
+"up",
+"I'll",
+"follow",
+"tomorrow"
+],
+"answer": "I'll follow up tomorrow",
+"explain": {
+"en": "follow up (no object).",
+"ar": "follow up من غير مفعول."
+}
+}
+]
+},
+{
+"id": "g-pv-03-people",
+"level": "B1",
+"kind": "phrasal",
+"title": {
+"en": "Set 3 — People and relationships: get on with, look after, bring up…",
+"ar": "المجموعة 3 — الناس والعلاقات: get on with و look after و bring up…"
+},
+"summary": {
+"en": "Ten phrasal verbs about family, friends and colleagues: get on with, look after, bring up, grow up, fall out, make up, catch up, let down, count on, look up to.",
+"ar": "عشر أفعال مركبة عن العيلة والأصحاب والزمايل: get on with و look after و bring up و grow up و fall out و make up و catch up و let down و count on و look up to."
+},
+"explain": [
+{
+"en": "Many of these have a preposition after them: get on WITH someone, look AFTER someone, fall out WITH someone, count ON someone, look up TO someone, catch up WITH someone. Learn the whole chunk.",
+"ar": "كتير منهم بييجي بعدهم حرف جر: get on WITH someone و look AFTER someone و fall out WITH someone و count ON someone و look up TO someone و catch up WITH someone. احفظ الحتة كلها."
+},
+{
+"en": "bring up = raise a child (My grandmother brought me up) — the child is the object. grow up = become an adult (I grew up in Mansoura) — no object.",
+"ar": "bring up معناها يربّي طفل، زي My grandmother brought me up — الطفل هو المفعول. و grow up معناها يكبر، زي I grew up in Mansoura — من غير مفعول."
+},
+{
+"en": "make up has several meanings: become friends again after a fight (They made up), invent (He made up an excuse), form (Women make up 40% of the team). Context tells you which.",
+"ar": "make up ليها كذا معنى: يتصالحوا بعد خناقة زي They made up، أو يألّف زي He made up an excuse، أو يشكّل زي Women make up 40% of the team. السياق هو اللي بيحدد."
+}
+],
+"table": {
+"caption": {
+"en": "The 10 verbs",
+"ar": "العشر أفعال"
+},
+"head": [
+"Verb",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"get on with",
+"متفاهم مع",
+"I get on with my boss."
+],
+[
+"look after",
+"ياخد باله من",
+"Look after your brother."
+],
+[
+"bring up",
+"يربّي",
+"She brought up 3 kids."
+],
+[
+"grow up",
+"يكبر",
+"I grew up in Cairo."
+],
+[
+"fall out",
+"يتخانق",
+"They fell out."
+],
+[
+"make up",
+"يتصالحوا",
+"They made up."
+],
+[
+"catch up",
+"يلحق / يتطمن",
+"Let’s catch up soon."
+],
+[
+"let down",
+"يخذل",
+"Don’t let me down."
+],
+[
+"count on",
+"يعتمد على",
+"You can count on me."
+],
+[
+"look up to",
+"يعتبره قدوة",
+"I look up to my dad."
+]
+]
+},
+"examples": [
+{
+"en": "I get on really well with my new colleagues.",
+"ar": "أنا متفاهم جداً مع زمايلي الجداد."
+},
+{
+"en": "My wife looks after our son while I’m at work.",
+"ar": "مراتي بتاخد بالها من ابننا وأنا في الشغل."
+},
+{
+"en": "My grandparents brought me up in Egypt.",
+"ar": "جدي وجدتي ربوني في مصر."
+},
+{
+"en": "The two brothers fell out, but they made up after Eid.",
+"ar": "الأخين اتخانقوا، بس اتصالحوا بعد العيد."
+},
+{
+"en": "Let’s catch up over coffee this weekend.",
+"ar": "يلا نتقابل على قهوة الويك إند ده ونتطمن على بعض."
+},
+{
+"en": "You can always count on your family.",
+"ar": "تقدر دايماً تعتمد على عيلتك."
+}
+],
+"mistakes": [
+{
+"wrong": "I grew up my son in Jeddah.",
+"right": "I brought up my son in Jeddah.",
+"why": {
+"en": "bring up + child; grow up has no object.",
+"ar": "bring up + الطفل؛ grow up من غير مفعول."
+}
+},
+{
+"wrong": "Can you look after of my bag?",
+"right": "Can you look after my bag?",
+"why": {
+"en": "look after + object (no of).",
+"ar": "look after + المفعول من غير of."
+}
+},
+{
+"wrong": "I get on my manager.",
+"right": "I get on with my manager.",
+"why": {
+"en": "get on WITH someone.",
+"ar": "get on WITH someone."
+}
+},
+{
+"wrong": "You can count with me.",
+"right": "You can count on me.",
+"why": {
+"en": "count ON someone.",
+"ar": "count ON someone."
+}
+}
+],
+"tips": [
+{
+"en": "Egyptian «متفاهم مع» = get on with; «بياخد باله من» = look after; «اتخانقوا» = fell out; «اتصالحوا» = made up.",
+"ar": "get on with معناها «متفاهم مع»، و look after معناها «بياخد باله من»، و fell out معناها «اتخانقوا»، و made up معناها «اتصالحوا»."
+},
+{
+"en": "look after (UK) = take care of (US): Take care of yourself!",
+"ar": "look after هي الكلمة البريطانية، و take care of هي الأمريكية، زي Take care of yourself!"
+},
+{
+"en": "catch up has two meanings: reach someone ahead (Walk faster, I can’t catch up!) or exchange news (Let’s catch up!).",
+"ar": "catch up ليها معنيين: تلحق حد قدامك، زي Walk faster, I can’t catch up! أو تتطمنوا على أخبار بعض، زي Let’s catch up!"
+},
+{
+"en": "“Don’t let me down” is strong and emotional — good for family, careful at work.",
+"ar": "«Don’t let me down» قوية وفيها عاطفة — حلوة مع العيلة، وخلي بالك منها في الشغل."
+},
+{
+"en": "Level-up trick: describe your family in 6 sentences using at least 6 of these verbs — then say it aloud to your wife or son.",
+"ar": "حيلة للمستوى الأعلى: اوصف عيلتك في 6 جمل باستخدام 6 أفعال على الأقل من دول — وقولها بصوت عالي لمراتك أو ابنك."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "I ___ my colleagues — we never argue.",
+"options": [
+"get on with",
+"fall out",
+"let down"
+],
+"answer": 0,
+"explain": {
+"en": "Have a good relationship → get on with.",
+"ar": "متفاهم ← get on with."
+}
+},
+{
+"type": "mcq",
+"q": "Can you ___ my son for an hour?",
+"options": [
+"look after",
+"look up to",
+"bring up"
+],
+"answer": 0,
+"explain": {
+"en": "Take care of → look after.",
+"ar": "ياخد باله ← look after."
+}
+},
+{
+"type": "mcq",
+"q": "My grandmother ___ me ___ in Alexandria.",
+"options": [
+"brought / up",
+"grew / up",
+"made / up"
+],
+"answer": 0,
+"explain": {
+"en": "Raise a child → bring up.",
+"ar": "يربّي ← bring up."
+}
+},
+{
+"type": "gap",
+"q": "I grew ___ in Mansoura.",
+"accepted": [
+"up"
+],
+"explain": {
+"en": "grow up = become an adult.",
+"ar": "grow up = يكبر."
+}
+},
+{
+"type": "mcq",
+"q": "They had a fight but they ___ the next day.",
+"options": [
+"made up",
+"fell out",
+"let down"
+],
+"answer": 0,
+"explain": {
+"en": "Become friends again → make up.",
+"ar": "يتصالحوا ← make up."
+}
+},
+{
+"type": "gap",
+"q": "You can always count ___ me.",
+"accepted": [
+"on"
+],
+"explain": {
+"en": "count on = rely on.",
+"ar": "count on = يعتمد على."
+}
+},
+{
+"type": "mcq",
+"q": "I really ___ my father. He’s my role model.",
+"options": [
+"look up to",
+"look after",
+"catch up"
+],
+"answer": 0,
+"explain": {
+"en": "Admire → look up to.",
+"ar": "قدوة ← look up to."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I grew up my son.",
+"I brought up my son.",
+"I brought my son up of."
+],
+"answer": 1,
+"explain": {
+"en": "bring up + child.",
+"ar": "bring up + الطفل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"on",
+"You",
+"can",
+"count",
+"me"
+],
+"answer": "You can count on me",
+"explain": {
+"en": "count on + person.",
+"ar": "count on + الشخص."
+}
+},
+{
+"type": "order",
+"tokens": [
+"up to",
+"I",
+"look",
+"my father"
+],
+"answer": "I look up to my father",
+"explain": {
+"en": "look up to + person.",
+"ar": "look up to + الشخص."
+}
+}
+]
+},
+{
+"id": "g-pv-04-travel",
+"level": "A2",
+"kind": "phrasal",
+"title": {
+"en": "Set 4 — Travel and getting around: check in, get off, pick up…",
+"ar": "المجموعة 4 — السفر والمواصلات: check in و get off و pick up…"
+},
+"summary": {
+"en": "Ten phrasal verbs for airports, hotels, taxis and the school run: check in, check out, get on, get off, set off, pick up, drop off, look around, get back, slow down.",
+"ar": "عشر أفعال مركبة للمطار والفندق والتاكسي ومشوار المدرسة: check in و check out و get on و get off و set off و pick up و drop off و look around و get back و slow down."
+},
+"explain": [
+{
+"en": "Transport has two pairs. Big vehicles you can stand in — bus, train, plane, metro: get on / get off. Small cars and taxis: get in / get out of. So: get on the bus, but get in the taxi.",
+"ar": "المواصلات ليها زوجين. العربيات الكبيرة اللي تقدر تقف فيها زي الأتوبيس والقطر والطيارة والمترو: get on و get off. والعربيات الصغيرة والتاكسي: get in و get out of. يعني get on the bus، بس get in the taxi."
+},
+{
+"en": "pick up and drop off are the school-run verbs: I drop him off at 7 and pick him up at 1. They are separable — with a pronoun the object goes in the middle: pick him up, NOT pick up him.",
+"ar": "pick up و drop off هما أفعال مشوار المدرسة: I drop him off at 7 and pick him up at 1. وبيتفصلوا — مع الضمير المفعول بييجي في النص: pick him up، ومتقولش pick up him."
+},
+{
+"en": "At a hotel or airport: check in = register when you arrive; check out = pay and leave. As nouns they are one word: the check-in desk, checkout is at 12.",
+"ar": "في الفندق أو المطار: check in = تسجل وانت واصل، و check out = تحاسب وتمشي. ولما يبقوا أسماء بيتكتبوا كلمة واحدة: the check-in desk و checkout is at 12."
+}
+],
+"table": {
+"caption": {
+"en": "The 10 verbs",
+"ar": "العشر أفعال"
+},
+"head": [
+"Verb",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"check in",
+"يسجّل وصول",
+"Check in online."
+],
+[
+"check out",
+"يسجّل خروج",
+"We check out at 12."
+],
+[
+"get on",
+"يركب (أتوبيس…)",
+"Get on the bus."
+],
+[
+"get off",
+"ينزل (من أتوبيس…)",
+"Get off at Tahrir."
+],
+[
+"set off",
+"يتحرك / يطلع",
+"We set off at dawn."
+],
+[
+"pick up",
+"يعدّي ياخد",
+"I’ll pick you up."
+],
+[
+"drop off",
+"يوصّل وينزّل",
+"Drop me off here."
+],
+[
+"look around",
+"يلف / يتفرج",
+"Let’s look around."
+],
+[
+"get back",
+"يرجع",
+"When did you get back?"
+],
+[
+"slow down",
+"يهدّي السرعة",
+"Slow down, please!"
+]
+]
+},
+"examples": [
+{
+"en": "We have to check in two hours before the flight to Cairo.",
+"ar": "لازم نعمل تشيك إن قبل طيارة القاهرة بساعتين."
+},
+{
+"en": "Get off the metro at Sadat and change lines.",
+"ar": "انزل من المترو في السادات وغيّر الخط."
+},
+{
+"en": "I drop my son off at school at 6:45 and my wife picks him up at 1.",
+"ar": "بوصّل ابني المدرسة 6:45 ومراتي بتعدّي تجيبه الساعة 1."
+},
+{
+"en": "We set off early to avoid the traffic on the Haramain road.",
+"ar": "اتحركنا بدري عشان نهرب من زحمة طريق الحرمين."
+},
+{
+"en": "We got back from Egypt late last night.",
+"ar": "رجعنا من مصر متأخر امبارح بالليل."
+},
+{
+"en": "Slow down — there’s a speed camera ahead.",
+"ar": "هدّي السرعة — فيه ساهر قدام."
+}
+],
+"mistakes": [
+{
+"wrong": "I’ll pick up you at 5.",
+"right": "I’ll pick you up at 5.",
+"why": {
+"en": "Pronoun goes in the middle.",
+"ar": "الضمير بييجي في النص."
+}
+},
+{
+"wrong": "Get on the taxi.",
+"right": "Get in the taxi.",
+"why": {
+"en": "Small cars → get in / get out of.",
+"ar": "العربيات الصغيرة ← get in و get out of."
+}
+},
+{
+"wrong": "We will go back home at 10 last night.",
+"right": "We got back home at 10 last night.",
+"why": {
+"en": "Past time → past tense: got back.",
+"ar": "وقت فات ← ماضي: got back."
+}
+},
+{
+"wrong": "We check out the hotel yesterday.",
+"right": "We checked out of the hotel yesterday.",
+"why": {
+"en": "check out OF a hotel; past tense.",
+"ar": "check out OF الفندق؛ وفي الماضي."
+}
+}
+],
+"tips": [
+{
+"en": "check out also means look at something interesting: Check out this video!",
+"ar": "check out معناها كمان بص على حاجة حلوة: Check out this video!"
+},
+{
+"en": "pick up has many meanings: collect someone, lift something, learn without studying — I picked up some Turkish on holiday.",
+"ar": "pick up ليها معاني كتير: تعدّي تاخد حد، أو ترفع حاجة، أو تتعلم من غير مذاكرة — زي I picked up some Turkish on holiday."
+},
+{
+"en": "look around a place = explore it: We looked around the old souq in Al-Balad.",
+"ar": "look around في مكان = تلف فيه وتتفرج: We looked around the old souq in Al-Balad."
+},
+{
+"en": "Family trick: every school morning, say the trip in English — We set off, I drop you off, Mum picks you up.",
+"ar": "حيلة للعيلة: كل يوم الصبح وانت رايح المدرسة، احكي المشوار بالإنجليزي — We set off و I drop you off و Mum picks you up."
+},
+{
+"en": "Level-up trick: on your next trip, write a short travel diary with at least six of these verbs.",
+"ar": "حيلة للمستوى الأعلى: في السفرية الجاية، اكتب يوميات قصيرة فيها ست أفعال على الأقل من دول."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "Please ___ online 24 hours before the flight.",
+"options": [
+"check in",
+"get off",
+"slow down"
+],
+"answer": 0,
+"explain": {
+"en": "Register for a flight → check in.",
+"ar": "تسجيل للطيارة ← check in."
+}
+},
+{
+"type": "mcq",
+"q": "I ___ the bus at the last stop.",
+"options": [
+"got off",
+"got out",
+"set off"
+],
+"answer": 0,
+"explain": {
+"en": "Leave a bus → get off.",
+"ar": "تنزل من الأتوبيس ← get off."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"Get on the taxi.",
+"Get in the taxi.",
+"Get off in the taxi."
+],
+"answer": 1,
+"explain": {
+"en": "Taxi = small car → get in.",
+"ar": "التاكسي عربية صغيرة ← get in."
+}
+},
+{
+"type": "gap",
+"q": "Can you drop me ___ at the mall?",
+"accepted": [
+"off"
+],
+"explain": {
+"en": "drop off = take and leave someone.",
+"ar": "drop off = توصّل وتنزّل."
+}
+},
+{
+"type": "mcq",
+"q": "We ___ at 4 a.m. to reach Madinah early.",
+"options": [
+"set off",
+"checked out",
+"looked around"
+],
+"answer": 0,
+"explain": {
+"en": "Start a journey → set off.",
+"ar": "تبدأ الرحلة ← set off."
+}
+},
+{
+"type": "mcq",
+"q": "I’ll ___ you ___ from the airport.",
+"options": [
+"pick / up",
+"get / on",
+"slow / down"
+],
+"answer": 0,
+"explain": {
+"en": "Collect someone → pick up.",
+"ar": "تعدّي تاخد حد ← pick up."
+}
+},
+{
+"type": "gap",
+"q": "We checked ___ of the hotel at noon.",
+"accepted": [
+"out"
+],
+"explain": {
+"en": "check out of a hotel.",
+"ar": "check out of the hotel."
+}
+},
+{
+"type": "mcq",
+"q": "You’re driving too fast. ___!",
+"options": [
+"Slow down",
+"Get back",
+"Set off"
+],
+"answer": 0,
+"explain": {
+"en": "Reduce speed → slow down.",
+"ar": "تهدّي ← slow down."
+}
+},
+{
+"type": "order",
+"tokens": [
+"him up",
+"I",
+"pick",
+"at one"
+],
+"answer": "I pick him up at one",
+"explain": {
+"en": "Pronoun in the middle.",
+"ar": "الضمير في النص."
+}
+},
+{
+"type": "order",
+"tokens": [
+"back",
+"We",
+"got",
+"last night"
+],
+"answer": "We got back last night",
+"explain": {
+"en": "get back = return.",
+"ar": "get back = يرجع."
+}
+}
+]
+},
+{
+"id": "g-pv-05-problems",
+"level": "B1",
+"kind": "phrasal",
+"title": {
+"en": "Set 5 — Problems and solutions: break down, work out, come up with…",
+"ar": "المجموعة 5 — المشاكل والحلول: break down و work out و come up with…"
+},
+"summary": {
+"en": "Ten phrasal verbs for when things go wrong — and how you fix them: break down, work out, figure out, come up with, look into, point out, rule out, end up, back up, turn out.",
+"ar": "عشر أفعال مركبة لما الحاجة تبوظ — وإزاي تصلحها: break down و work out و figure out و come up with و look into و point out و rule out و end up و back up و turn out."
+},
+"explain": [
+{
+"en": "Some of these have no object: The car broke down. Things will work out. It turned out well. Others need one: work out the cost, look into the problem, back up your files.",
+"ar": "شوية منهم من غير مفعول: The car broke down و Things will work out و It turned out well. والباقي محتاج مفعول: work out the cost و look into the problem و back up your files."
+},
+{
+"en": "work out has three common meanings: solve or calculate — work out the quantity; end well — It all worked out; exercise — I work out at the gym. figure out is the informal American way to say solve or understand.",
+"ar": "work out ليها تلات معاني مشهورة: تحل أو تحسب، زي work out the quantity؛ أو الحاجة تمشي كويس، زي It all worked out؛ أو تتمرن، زي I work out at the gym. و figure out طريقة أمريكية ودية لـ «يحل» أو «يفهم»."
+},
+{
+"en": "end up + -ing or a place = the final result, often unplanned: We ended up working until midnight. turn out + to be or that = the result was a surprise: The delay turned out to be the supplier’s fault.",
+"ar": "end up وبعدها فعل بـ ing أو مكان = النتيجة في الآخر، غالباً من غير تخطيط: We ended up working until midnight. و turn out + to be أو that = طلعت النتيجة مفاجأة: The delay turned out to be the supplier’s fault."
+}
+],
+"table": {
+"caption": {
+"en": "The 10 verbs",
+"ar": "العشر أفعال"
+},
+"head": [
+"Verb",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"break down",
+"يعطل / ينهار",
+"The pump broke down."
+],
+[
+"work out",
+"يحسب / يحل / يمشي",
+"Work out the total."
+],
+[
+"figure out",
+"يفهم / يحل",
+"I can’t figure it out."
+],
+[
+"come up with",
+"يطلع بفكرة",
+"Come up with a plan."
+],
+[
+"look into",
+"يبحث في",
+"We’ll look into it."
+],
+[
+"point out",
+"ينبّه / يوضح",
+"She pointed out a mistake."
+],
+[
+"rule out",
+"يستبعد",
+"Don’t rule it out."
+],
+[
+"end up",
+"ينتهي بيه الحال",
+"We ended up late."
+],
+[
+"back up",
+"ياخد نسخة / يدعم",
+"Back up your files."
+],
+[
+"turn out",
+"يطلع (في الآخر)",
+"It turned out fine."
+]
+]
+},
+"examples": [
+{
+"en": "The concrete pump broke down, so the pour was delayed.",
+"ar": "مضخة الخرسانة عطلت، فالصبّة اتأخرت."
+},
+{
+"en": "Can you work out the steel quantity for the second floor?",
+"ar": "ممكن تحسب كمية الحديد للدور التاني؟"
+},
+{
+"en": "We need to come up with a recovery plan by Thursday.",
+"ar": "لازم نطلع بخطة تعويض قبل الخميس."
+},
+{
+"en": "The consultant pointed out two errors in the BOQ.",
+"ar": "الاستشاري نبّه على غلطتين في جدول الكميات."
+},
+{
+"en": "We can’t rule out a claim from the subcontractor.",
+"ar": "مينفعش نستبعد مطالبة من مقاول الباطن."
+},
+{
+"en": "The problem turned out to be a broken sensor.",
+"ar": "المشكلة طلعت حساس بايظ."
+}
+],
+"mistakes": [
+{
+"wrong": "We came up a new idea.",
+"right": "We came up with a new idea.",
+"why": {
+"en": "come up WITH + idea.",
+"ar": "come up WITH + فكرة."
+}
+},
+{
+"wrong": "I can’t figure out it.",
+"right": "I can’t figure it out.",
+"why": {
+"en": "Pronoun in the middle.",
+"ar": "الضمير في النص."
+}
+},
+{
+"wrong": "We ended up to work late.",
+"right": "We ended up working late.",
+"why": {
+"en": "end up + -ing.",
+"ar": "end up وبعدها فعل بـ ing."
+}
+},
+{
+"wrong": "I will look in the problem.",
+"right": "I will look into the problem.",
+"why": {
+"en": "Investigate → look into.",
+"ar": "تبحث في ← look into."
+}
+}
+],
+"tips": [
+{
+"en": "Email gold: “We are looking into the issue and will revert by Sunday” — better: “…and will get back to you by Sunday.”",
+"ar": "جملة ذهبية للإيميل: «We are looking into the issue and will revert by Sunday» — والأحسن: «…and will get back to you by Sunday.»"
+},
+{
+"en": "Formal partners: look into = investigate; point out = highlight or note; rule out = exclude; come up with = propose or develop; work out = calculate.",
+"ar": "البدايل الرسمية: look into بديلها investigate، و point out بديلها highlight أو note، و rule out بديلها exclude، و come up with بديلها propose أو develop، و work out بديلها calculate."
+},
+{
+"en": "break down also means analyse into parts — and the noun is useful at work: a cost breakdown.",
+"ar": "break down معناها كمان تفصّص لأجزاء — والاسم منها مفيد في الشغل: a cost breakdown = تفصيل التكلفة."
+},
+{
+"en": "back up = make a copy of files, and also support someone: My manager backed me up in the meeting.",
+"ar": "back up = تاخد نسخة من الملفات، وكمان تدعم حد: My manager backed me up in the meeting."
+},
+{
+"en": "Level-up trick: describe a real problem from your project in five sentences: what broke down, what it turned out to be, who looked into it, what you came up with, how it worked out.",
+"ar": "حيلة للمستوى الأعلى: احكي مشكلة حقيقية من مشروعك في خمس جمل: إيه اللي عطل، وطلع إيه، ومين بحث فيه، وطلعتوا بإيه، وخلصت إزاي."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "Our car ___ on the desert road.",
+"options": [
+"broke down",
+"turned out",
+"pointed out"
+],
+"answer": 0,
+"explain": {
+"en": "Stop working → break down.",
+"ar": "يعطل ← break down."
+}
+},
+{
+"type": "mcq",
+"q": "Can you ___ how much we spent this month?",
+"options": [
+"work out",
+"rule out",
+"end up"
+],
+"answer": 0,
+"explain": {
+"en": "Calculate → work out.",
+"ar": "يحسب ← work out."
+}
+},
+{
+"type": "gap",
+"q": "We need to come up ___ a better solution.",
+"accepted": [
+"with"
+],
+"explain": {
+"en": "come up with.",
+"ar": "come up with."
+}
+},
+{
+"type": "mcq",
+"q": "The manager promised to ___ the complaint.",
+"options": [
+"look into",
+"break down",
+"back up"
+],
+"answer": 0,
+"explain": {
+"en": "Investigate → look into.",
+"ar": "يبحث ← look into."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I can’t figure out it.",
+"I can’t figure it out.",
+"I can’t figure it."
+],
+"answer": 1,
+"explain": {
+"en": "Pronoun in the middle.",
+"ar": "الضمير في النص."
+}
+},
+{
+"type": "mcq",
+"q": "We missed the bus and ___ taking a taxi.",
+"options": [
+"ended up",
+"turned out",
+"worked out"
+],
+"answer": 0,
+"explain": {
+"en": "Final unplanned result → end up + -ing.",
+"ar": "النتيجة في الآخر ← end up وبعدها فعل بـ ing."
+}
+},
+{
+"type": "gap",
+"q": "The noise turned ___ to be the air conditioner.",
+"accepted": [
+"out"
+],
+"explain": {
+"en": "turn out to be.",
+"ar": "turn out to be."
+}
+},
+{
+"type": "mcq",
+"q": "Always ___ your files before updating.",
+"options": [
+"back up",
+"point out",
+"look into"
+],
+"answer": 0,
+"explain": {
+"en": "Make a copy → back up.",
+"ar": "تاخد نسخة ← back up."
+}
+},
+{
+"type": "order",
+"tokens": [
+"out",
+"She",
+"pointed",
+"a mistake"
+],
+"answer": "She pointed out a mistake",
+"explain": {
+"en": "point out + object.",
+"ar": "point out + المفعول."
+}
+},
+{
+"type": "order",
+"tokens": [
+"with",
+"We",
+"came up",
+"a plan"
+],
+"answer": "We came up with a plan",
+"explain": {
+"en": "come up with + idea.",
+"ar": "come up with + فكرة."
+}
+}
+]
+},
+{
+"id": "g-pv-06-money",
+"level": "B1",
+"kind": "phrasal",
+"title": {
+"en": "Set 6 — Money and shopping: pay back, save up, try on…",
+"ar": "المجموعة 6 — الفلوس والشوبنج: pay back و save up و try on…"
+},
+"summary": {
+"en": "Ten phrasal verbs for spending, saving and shopping: pay back, pay off, save up, cut down on, run up, shop around, sell out, pick out, try on, splash out.",
+"ar": "عشر أفعال مركبة للصرف والتحويش والشوبنج: pay back و pay off و save up و cut down on و run up و shop around و sell out و pick out و try on و splash out."
+},
+"explain": [
+{
+"en": "pay back = return borrowed money to a person: I’ll pay you back on payday. pay off = finish paying a whole debt: We paid off the car loan. pay off can also mean succeed: All that studying paid off.",
+"ar": "pay back = ترجّع فلوس استلفتها من حد: I’ll pay you back on payday. و pay off = تخلّص دين كله: We paid off the car loan. و pay off ممكن كمان تبقى معناها «جابت نتيجة»: All that studying paid off."
+},
+{
+"en": "save up = keep money for something special: We’re saving up for a new car. cut down on = reduce: cut down on eating out. Notice the three-part verb never separates.",
+"ar": "save up = تحوّش لحاجة معينة: We’re saving up for a new car. و cut down on = تقلل: cut down on eating out. خلي بالك إن الفعل اللي من تلات أجزاء مبيتفصلش."
+},
+{
+"en": "In the shop: shop around = compare prices in several shops; pick out = choose; try on = put clothes on to check the size; sell out = none left. splash out = spend a lot on something nice — informal and British.",
+"ar": "في المحل: shop around = تقارن الأسعار في كذا محل، و pick out = تختار، و try on = تقيس الهدوم، و sell out = خلصت ومفيش. و splash out = تصرف كتير على حاجة حلوة — عامية وبريطاني."
+}
+],
+"table": {
+"caption": {
+"en": "The 10 verbs",
+"ar": "العشر أفعال"
+},
+"head": [
+"Verb",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"pay back",
+"يرجّع السلف",
+"I’ll pay you back."
+],
+[
+"pay off",
+"يسدد الدين كله",
+"We paid off the loan."
+],
+[
+"save up",
+"يحوّش",
+"Save up for a car."
+],
+[
+"cut down on",
+"يقلل من",
+"Cut down on sugar."
+],
+[
+"run up",
+"يجمّع (فاتورة / دين)",
+"He ran up a big bill."
+],
+[
+"shop around",
+"يقارن الأسعار",
+"Shop around first."
+],
+[
+"sell out",
+"يخلص (من السوق)",
+"The tickets sold out."
+],
+[
+"pick out",
+"يختار",
+"Pick out a gift."
+],
+[
+"try on",
+"يقيس (هدوم)",
+"Can I try it on?"
+],
+[
+"splash out",
+"يصرف ببذخ",
+"We splashed out on Eid."
+]
+]
+},
+"examples": [
+{
+"en": "Can I borrow 200 riyals? I’ll pay you back on Thursday.",
+"ar": "ممكن أستلف 200 ريال؟ هرجعهملك يوم الخميس."
+},
+{
+"en": "We finally paid off the apartment loan.",
+"ar": "أخيراً خلصنا قرض الشقة."
+},
+{
+"en": "My son is saving up for a new bike.",
+"ar": "ابني بيحوّش لعجلة جديدة."
+},
+{
+"en": "We’re cutting down on eating out to save money.",
+"ar": "بنقلل الأكل بره عشان نوفر."
+},
+{
+"en": "Shop around before you buy a new laptop.",
+"ar": "قارن الأسعار في كذا مكان قبل ما تشتري لابتوب جديد."
+},
+{
+"en": "The Eid clothes sold out in two days.",
+"ar": "هدوم العيد خلصت في يومين."
+}
+],
+"mistakes": [
+{
+"wrong": "I’ll pay back you tomorrow.",
+"right": "I’ll pay you back tomorrow.",
+"why": {
+"en": "Pronoun in the middle.",
+"ar": "الضمير في النص."
+}
+},
+{
+"wrong": "We need to cut down sugar.",
+"right": "We need to cut down on sugar.",
+"why": {
+"en": "cut down ON + noun.",
+"ar": "cut down ON + اسم."
+}
+},
+{
+"wrong": "Can I try this shirt? (in a shop)",
+"right": "Can I try this shirt on? / try on this shirt",
+"why": {
+"en": "Clothes → try on.",
+"ar": "الهدوم ← try on."
+}
+},
+{
+"wrong": "The tickets were sold out of.",
+"right": "The tickets sold out. / The tickets were sold out.",
+"why": {
+"en": "sell out has no object here.",
+"ar": "sell out هنا من غير مفعول."
+}
+}
+],
+"tips": [
+{
+"en": "pay back vs pay off: pay back a person; pay off a debt. You can say both: I paid back my brother and paid off my credit card.",
+"ar": "pay back ولا pay off: pay back للشخص، و pay off للدين. ممكن تقول الاتنين: I paid back my brother and paid off my credit card."
+},
+{
+"en": "Shop English: Can I try it on? Where are the fitting rooms? Do you have it in a bigger size? Is this on sale?",
+"ar": "إنجليزي الشوبنج: Can I try it on? و Where are the fitting rooms? و Do you have it in a bigger size? و Is this on sale?"
+},
+{
+"en": "run up a bill or a debt = let it grow: Don’t run up a big bill on your card.",
+"ar": "run up a bill أو a debt = تسيب الفاتورة أو الدين يكبر: Don’t run up a big bill on your card."
+},
+{
+"en": "Family trick: give your son a savings jar and ask him in English each week — How much have you saved up? What are you saving up for?",
+"ar": "حيلة للعيلة: ادّي ابنك حصّالة واسأله كل أسبوع بالإنجليزي — How much have you saved up? و What are you saving up for?"
+},
+{
+"en": "Level-up trick: write your family’s money goals for next year in five sentences using save up, cut down on, pay off and splash out.",
+"ar": "حيلة للمستوى الأعلى: اكتب أهداف العيلة المالية للسنة الجاية في خمس جمل باستخدام save up و cut down on و pay off و splash out."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "I borrowed 100 riyals from Ali. I must ___ him ___.",
+"options": [
+"pay / back",
+"pay / off",
+"save / up"
+],
+"answer": 0,
+"explain": {
+"en": "Return money to a person → pay back.",
+"ar": "ترجّع فلوس لحد ← pay back."
+}
+},
+{
+"type": "mcq",
+"q": "It took five years to ___ the loan.",
+"options": [
+"pay off",
+"pay back",
+"sell out"
+],
+"answer": 0,
+"explain": {
+"en": "Finish a whole debt → pay off.",
+"ar": "تخلّص الدين ← pay off."
+}
+},
+{
+"type": "gap",
+"q": "We’re saving ___ for a holiday in Alexandria.",
+"accepted": [
+"up"
+],
+"explain": {
+"en": "save up for something.",
+"ar": "save up for حاجة."
+}
+},
+{
+"type": "gap",
+"q": "I’m trying to cut down ___ coffee.",
+"accepted": [
+"on"
+],
+"explain": {
+"en": "cut down on.",
+"ar": "cut down on."
+}
+},
+{
+"type": "mcq",
+"q": "Can I ___ these shoes ___? Size 42, please.",
+"options": [
+"try / on",
+"pick / out",
+"run / up"
+],
+"answer": 0,
+"explain": {
+"en": "Check clothes or shoes fit → try on.",
+"ar": "تقيس ← try on."
+}
+},
+{
+"type": "mcq",
+"q": "The concert tickets ___ in one hour.",
+"options": [
+"sold out",
+"paid off",
+"shopped around"
+],
+"answer": 0,
+"explain": {
+"en": "None left → sell out.",
+"ar": "خلصت ← sell out."
+}
+},
+{
+"type": "mcq",
+"q": "Before buying a car, you should ___.",
+"options": [
+"shop around",
+"splash out",
+"run up"
+],
+"answer": 0,
+"explain": {
+"en": "Compare prices → shop around.",
+"ar": "تقارن الأسعار ← shop around."
+}
+},
+{
+"type": "mcq",
+"q": "Help me ___ a present for Mum.",
+"options": [
+"pick out",
+"cut down on",
+"pay off"
+],
+"answer": 0,
+"explain": {
+"en": "Choose → pick out.",
+"ar": "تختار ← pick out."
+}
+},
+{
+"type": "order",
+"tokens": [
+"you back",
+"I'll",
+"pay",
+"on Thursday"
+],
+"answer": "I'll pay you back on Thursday",
+"explain": {
+"en": "Pronoun in the middle.",
+"ar": "الضمير في النص."
+}
+},
+{
+"type": "order",
+"tokens": [
+"on",
+"Can",
+"I",
+"try it"
+],
+"answer": "Can I try it on",
+"explain": {
+"en": "try + it + on.",
+"ar": "try + it + on."
+}
+}
+]
+}
+]
+}

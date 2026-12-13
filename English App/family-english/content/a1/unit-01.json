@@ -1,0 +1,806 @@
+{
+ "schema": "family-english-lesson",
+ "schemaVersion": 1,
+ "id": "a1-u01",
+ "level": "A1",
+ "unit": 1,
+ "title": {
+  "en": "Hello! Me and my family",
+  "ar": "أهلاً! أنا وعيلتي"
+ },
+ "goals": [
+  {
+   "en": "Say hello and introduce yourself.",
+   "ar": "تقول أهلاً وتعرّف بنفسك."
+  },
+  {
+   "en": "Use am, is and are with I, you, he, she, we and they.",
+   "ar": "تستخدم am و is و are مع I و you و he و she و we و they."
+  },
+  {
+   "en": "Talk about your family in short sentences.",
+   "ar": "تتكلم عن عيلتك بجمل قصيرة."
+  },
+  {
+   "en": "Understand a short conversation between new neighbours.",
+   "ar": "تفهم حوار قصير بين جيران جداد."
+  }
+ ],
+ "sections": [
+  {
+   "id": "words",
+   "type": "vocab",
+   "title": {
+    "en": "Words for this unit",
+    "ar": "كلمات الوحدة"
+   },
+   "intro": {
+    "en": "Ten words you will use in this unit. Tap 🔊 to hear each one.",
+    "ar": "عشر كلمات هتستخدمهم في الوحدة دي. دوس 🔊 عشان تسمع كل كلمة."
+   },
+   "words": [
+    "a1-family",
+    "a1-friend",
+    "a1-house",
+    "a1-happy",
+    "a1-tired",
+    "a1-morning",
+    "a1-please",
+    "a1-thank-you",
+    "a1-work-v",
+    "a1-school"
+   ]
+  },
+  {
+   "id": "be",
+   "type": "grammar",
+   "title": {
+    "en": "I am, you are, she is",
+    "ar": "am و is و are"
+   },
+   "explain": {
+    "en": "Use the verb “be” to say who someone is, how they feel, or where they are. I → am. He / she / it → is. You / we / they → are. Short forms: I'm, you're, he's, she's, we're, they're. To say “not”, add not: I'm not tired. To ask, put the verb first: Are you happy?",
+    "ar": "في العربي بنقول «أنا مبسوط» من غير فعل في النص. في الإنجليزي لازم الفعل be: مع I بنقول am، ومع he / she / it بنقول is، ومع you / we / they بنقول are. المختصر: I'm و you're و he's و she's و we're و they're. النفي: بنزوّد not ← I'm not tired = أنا مش تعبان. السؤال: بنقدّم الفعل ← Are you happy? = إنت مبسوط؟"
+   },
+   "mistake": {
+    "en": "Don't drop the verb: ✗ I happy → ✓ I am happy.",
+    "ar": "متنساش الفعل: ✗ I happy ← ✓ I am happy."
+   },
+   "examples": [
+    {
+     "en": "I am Omar.",
+     "ar": "أنا عمر."
+    },
+    {
+     "en": "She is my sister.",
+     "ar": "هي أختي."
+    },
+    {
+     "en": "We are a big family.",
+     "ar": "إحنا عيلة كبيرة."
+    },
+    {
+     "en": "They aren't tired.",
+     "ar": "هم مش تعبانين."
+    },
+    {
+     "en": "Are you a teacher? — Yes, I am.",
+     "ar": "إنتِ مدرّسة؟ — أيوه."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "q": "I ___ happy today.",
+     "accepted": [
+      "am"
+     ],
+     "explain": {
+      "en": "With I, use am.",
+      "ar": "مع I بنستخدم am."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "My friend ___ a teacher.",
+     "accepted": [
+      "is"
+     ],
+     "explain": {
+      "en": "“My friend” = he or she → is.",
+      "ar": "«My friend» يعني هو أو هي ← is."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "We ___ at home.",
+     "accepted": [
+      "are"
+     ],
+     "explain": {
+      "en": "With we, use are.",
+      "ar": "مع we بنستخدم are."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "They ___ tired. (not)",
+     "accepted": [
+      "aren't",
+      "are not",
+      "'re not"
+     ],
+     "explain": {
+      "en": "Negative: are + not = aren't.",
+      "ar": "النفي: are + not = aren't."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "___ you a student?",
+     "options": [
+      "Is",
+      "Are",
+      "Am"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Questions start with the verb. With you → Are.",
+      "ar": "السؤال بيبدأ بالفعل. مع you ← Are."
+     }
+    },
+    {
+     "type": "order",
+     "tokens": [
+      "friend",
+      "She",
+      "my",
+      "is"
+     ],
+     "answer": "She is my friend",
+     "explain": {
+      "en": "Subject + be + the rest: She is my friend.",
+      "ar": "الفاعل + be + الباقي: She is my friend."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "Which sentence is correct?",
+     "options": [
+      "I happy.",
+      "I am happy.",
+      "I is happy."
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "I always goes with am.",
+      "ar": "I دايماً معاها am."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "type": "listening",
+   "title": {
+    "en": "Listening: new neighbours",
+    "ar": "استماع: جيران جداد"
+   },
+   "intro": {
+    "en": "Listen to the conversation. Then answer the questions. You can show the transcript any time.",
+    "ar": "اسمع الحوار وبعدين جاوب الأسئلة. تقدر تظهر النص المكتوب في أي وقت."
+   },
+   "speakers": {
+    "Sara": {
+     "pitch": 1.2
+    },
+    "Karim": {
+     "pitch": 0.85
+    },
+    "Adam": {
+     "pitch": 1.5
+    }
+   },
+   "script": [
+    {
+     "speaker": "Sara",
+     "en": "Good morning! I'm Sara.",
+     "ar": "صباح الخير! أنا سارة."
+    },
+    {
+     "speaker": "Karim",
+     "en": "Hi, Sara. I'm Karim. Nice to meet you.",
+     "ar": "أهلاً يا سارة. أنا كريم. فرصة سعيدة."
+    },
+    {
+     "speaker": "Sara",
+     "en": "Nice to meet you too. Are you new here?",
+     "ar": "وأنا كمان. إنت جديد هنا؟"
+    },
+    {
+     "speaker": "Karim",
+     "en": "Yes, we are. This is our new house.",
+     "ar": "أيوه. ده بيتنا الجديد."
+    },
+    {
+     "speaker": "Sara",
+     "en": "Is this your family?",
+     "ar": "دي عيلتك؟"
+    },
+    {
+     "speaker": "Karim",
+     "en": "Yes. This is my wife, Mona, and this is our son, Adam.",
+     "ar": "أيوه. دي مراتي منى، وده ابننا آدم."
+    },
+    {
+     "speaker": "Sara",
+     "en": "Hello, Adam! Are you happy in your new house?",
+     "ar": "أهلاً يا آدم! إنت مبسوط في بيتك الجديد؟"
+    },
+    {
+     "speaker": "Adam",
+     "en": "Yes! But I'm tired.",
+     "ar": "أيوه! بس أنا تعبان."
+    },
+    {
+     "speaker": "Sara",
+     "en": "Welcome! See you tomorrow.",
+     "ar": "أهلاً بيكم! أشوفكم بكرة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Who is new here?",
+     "options": [
+      "Sara",
+      "Karim and his family",
+      "Adam's teacher"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Karim says: “Yes, we are. This is our new house.”",
+      "ar": "كريم بيقول: «أيوه، ده بيتنا الجديد»."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "Who is Mona?",
+     "options": [
+      "Karim's wife",
+      "Sara's sister",
+      "Karim's friend"
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "“This is my wife, Mona.”",
+      "ar": "«دي مراتي منى»."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "How is Adam?",
+     "options": [
+      "sad",
+      "tired",
+      "hungry"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Adam says: “But I'm tired.”",
+      "ar": "آدم بيقول: «بس أنا تعبان»."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "When will Sara see them again?",
+     "options": [
+      "today",
+      "tomorrow",
+      "on Friday"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "“See you tomorrow.”",
+      "ar": "«أشوفكم بكرة»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "repeat",
+   "type": "speaking",
+   "title": {
+    "en": "Speaking: listen and repeat",
+    "ar": "كلام: اسمع وكرّر"
+   },
+   "intro": {
+    "en": "Listen to each line, then say it out loud. Recording yourself is optional.",
+    "ar": "اسمع كل جملة وبعدين قولها بصوت عالي. تسجيل صوتك اختياري."
+   },
+   "lines": [
+    {
+     "en": "Good morning!",
+     "ar": "صباح الخير!"
+    },
+    {
+     "en": "Nice to meet you.",
+     "ar": "فرصة سعيدة.",
+     "tip": "Link the words: nice-to-meet-you."
+    },
+    {
+     "en": "I'm tired, but I'm happy.",
+     "ar": "أنا تعبان، بس مبسوط."
+    },
+    {
+     "en": "This is my family.",
+     "ar": "دي عيلتي.",
+     "tip": "“This” starts with a soft th: tongue between your teeth."
+    },
+    {
+     "en": "Thank you very much.",
+     "ar": "شكراً جزيلاً.",
+     "tip": "“Thank” starts with th, not s or t."
+    },
+    {
+     "en": "See you tomorrow!",
+     "ar": "أشوفك بكرة!"
+    }
+   ]
+  },
+  {
+   "id": "roleplay",
+   "type": "roleplay",
+   "title": {
+    "en": "Role-play: say hello",
+    "ar": "تمثيل أدوار: سلّم وعرّف بنفسك"
+   },
+   "intro": {
+    "en": "Choose a situation. Read the other person's line, pick your reply, and say it out loud.",
+    "ar": "اختار موقف. اقرا كلام الشخص التاني، اختار ردّك، وقوله بصوت عالي."
+   },
+   "variants": [
+    {
+     "id": "neighbour",
+     "title": {
+      "en": "Everyday: meeting a neighbour",
+      "ar": "كل يوم: تتعرف على جارك"
+     },
+     "nodes": {
+      "start": {
+       "en": "Hi! Good morning. I'm Laila. I live next door.",
+       "ar": "أهلاً! صباح الخير. أنا ليلى. أنا ساكنة جنبك.",
+       "choices": [
+        {
+         "en": "Good morning, Laila! I'm … (say your name). Nice to meet you.",
+         "next": "family"
+        },
+        {
+         "en": "Good morning. I am fine.",
+         "feedback": {
+          "en": "She didn't ask how you are — tell her your name.",
+          "ar": "هي مسألتكش عامل إيه — قولها اسمك."
+         }
+        }
+       ]
+      },
+      "family": {
+       "en": "Nice to meet you too! Is this your family?",
+       "ar": "فرصة سعيدة! دي عيلتك؟",
+       "choices": [
+        {
+         "en": "Yes, this is my wife, and this is my son.",
+         "next": "help"
+        },
+        {
+         "en": "Yes, they are my family.",
+         "next": "help"
+        },
+        {
+         "en": "Yes, he are my son.",
+         "feedback": {
+          "en": "With he, use is: he is my son.",
+          "ar": "مع he بنقول is: he is my son."
+         }
+        }
+       ]
+      },
+      "help": {
+       "en": "Welcome! Do you need anything?",
+       "ar": "أهلاً بيكم! محتاجين أي حاجة؟",
+       "choices": [
+        {
+         "en": "No, thank you. You're very kind.",
+         "next": "end"
+        },
+        {
+         "en": "Yes, please. Where is the school?",
+         "next": "school"
+        }
+       ]
+      },
+      "school": {
+       "en": "The school is near the park. It's a big school.",
+       "ar": "المدرسة قريبة من الجنينة. مدرسة كبيرة.",
+       "choices": [
+        {
+         "en": "Thank you very much!",
+         "next": "end"
+        }
+       ]
+      },
+      "end": {
+       "en": "You're welcome. See you tomorrow!",
+       "ar": "العفو. أشوفك بكرة!",
+       "choices": []
+      }
+     }
+    },
+    {
+     "id": "work",
+     "title": {
+      "en": "Work: first day at the office",
+      "ar": "الشغل: أول يوم في المكتب"
+     },
+     "nodes": {
+      "start": {
+       "en": "Good morning! You're new here, right? I'm Sam, from the finance team.",
+       "ar": "صباح الخير! إنت جديد هنا، صح؟ أنا سام، من فريق الماليات.",
+       "choices": [
+        {
+         "en": "Yes, I am. I'm … (say your name). Nice to meet you, Sam.",
+         "next": "job"
+        },
+        {
+         "en": "Yes, I new.",
+         "feedback": {
+          "en": "Don't drop the verb: I'm new.",
+          "ar": "متنساش الفعل: I'm new."
+         }
+        }
+       ]
+      },
+      "job": {
+       "en": "Nice to meet you! Are you an engineer?",
+       "ar": "فرصة سعيدة! إنت مهندس؟",
+       "choices": [
+        {
+         "en": "Yes, I am.",
+         "next": "desk"
+        },
+        {
+         "en": "No, I'm not. I'm an accountant.",
+         "next": "desk"
+        }
+       ]
+      },
+      "desk": {
+       "en": "Great. This is your desk. Are you tired after the drive?",
+       "ar": "تمام. ده مكتبك. إنت تعبان من السواقة؟",
+       "choices": [
+        {
+         "en": "No, I'm fine, thanks.",
+         "next": "end"
+        },
+        {
+         "en": "A little. But I'm happy to be here.",
+         "next": "end"
+        }
+       ]
+      },
+      "end": {
+       "en": "Good! Let's go and meet the team.",
+       "ar": "حلو! يلا نروح نتعرف على الفريق.",
+       "choices": []
+      }
+     }
+    },
+    {
+     "id": "hotel",
+     "title": {
+      "en": "Travel: at the hotel",
+      "ar": "السفر: في الفندق"
+     },
+     "nodes": {
+      "start": {
+       "en": "Good evening! Welcome to the Sea View Hotel.",
+       "ar": "مساء الخير! أهلاً بيك في فندق سي فيو.",
+       "choices": [
+        {
+         "en": "Good evening. My name is … (say your name). I have a room here.",
+         "next": "family"
+        },
+        {
+         "en": "Good morning!",
+         "feedback": {
+          "en": "It's evening — say “Good evening”.",
+          "ar": "إحنا بالليل — قول «Good evening»."
+         }
+        }
+       ]
+      },
+      "family": {
+       "en": "Thank you. Are you here with your family?",
+       "ar": "شكراً. إنت هنا مع عيلتك؟",
+       "choices": [
+        {
+         "en": "Yes, I am. My wife and my son are with me.",
+         "next": "key"
+        },
+        {
+         "en": "No, I'm alone. It's a work trip.",
+         "next": "key"
+        }
+       ]
+      },
+      "key": {
+       "en": "Here is your key. Room 204. Anything else?",
+       "ar": "اتفضل المفتاح. أوضة 204. أي حاجة تانية؟",
+       "choices": [
+        {
+         "en": "Yes, please. Some water for the room.",
+         "next": "end"
+        },
+        {
+         "en": "No, thank you.",
+         "next": "end"
+        }
+       ]
+      },
+      "end": {
+       "en": "Of course. Have a good stay!",
+       "ar": "أكيد. إقامة سعيدة!",
+       "choices": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "type": "reading",
+   "title": {
+    "en": "Reading: Karim's family",
+    "ar": "قراءة: عيلة كريم"
+   },
+   "text": "Hi! My name is Karim. I am an engineer. I work in a big office in the city. My wife is Mona. She is a teacher at a school near our house. Our son is Adam. He is six. He is a happy boy, but in the evening he is tired! My friend Hany is our neighbour. We are friends from school. On Fridays, our families eat lunch together.",
+   "textAr": "أهلاً! اسمي كريم. أنا مهندس. بشتغل في مكتب كبير في المدينة. مراتي اسمها منى. هي مدرّسة في مدرسة قريبة من بيتنا. ابننا اسمه آدم. عنده ست سنين. هو ولد مبسوط، بس بالليل بيبقى تعبان! صاحبي هاني جارنا. إحنا صحاب من أيام المدرسة. يوم الجمعة عيلتنا وعيلته بيتغدوا مع بعض.",
+   "glossary": [
+    {
+     "en": "engineer",
+     "ar": "مهندس"
+    },
+    {
+     "en": "office",
+     "ar": "مكتب"
+    },
+    {
+     "en": "city",
+     "ar": "مدينة"
+    },
+    {
+     "en": "neighbour",
+     "ar": "جار"
+    },
+    {
+     "en": "evening",
+     "ar": "المسا / بالليل"
+    },
+    {
+     "en": "lunch",
+     "ar": "الغدا"
+    },
+    {
+     "en": "together",
+     "ar": "مع بعض"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "What is Karim's job?",
+     "options": [
+      "teacher",
+      "engineer",
+      "doctor"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "“I am an engineer.”",
+      "ar": "«أنا مهندس»."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "Where is Mona's school?",
+     "options": [
+      "near their house",
+      "in the city centre",
+      "next to Karim's office"
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "“a school near our house”",
+      "ar": "«مدرسة قريبة من بيتنا»."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "How old is Adam?",
+     "options": [
+      "five",
+      "six",
+      "seven"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "“He is six.”",
+      "ar": "«عنده ست سنين»."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "Hany is Karim's …",
+     "options": [
+      "brother",
+      "neighbour and friend",
+      "boss"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "“My friend Hany is our neighbour.”",
+      "ar": "«صاحبي هاني جارنا»."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "True or false: the two families eat lunch together on Fridays.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "“On Fridays, our families eat lunch together.”",
+      "ar": "«يوم الجمعة بيتغدوا مع بعض»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "type": "writing",
+   "title": {
+    "en": "Writing: about my family",
+    "ar": "كتابة: عن عيلتي"
+   },
+   "prompt": {
+    "en": "Write 3–5 sentences about you and your family. Use am, is and are.",
+    "ar": "اكتب من 3 لـ 5 جمل عنك وعن عيلتك. استخدم am و is و are."
+   },
+   "starters": [
+    "My name is …",
+    "I am …",
+    "My wife / husband / son is …",
+    "We are …"
+   ],
+   "model": "My name is Omar. I am from Egypt and I live in Jeddah. I am an engineer. My wife is a teacher. Our son is four, and he is very happy. We are a small family, but we are a happy family.",
+   "checklist": [
+    {
+     "en": "I wrote 3 to 5 sentences.",
+     "ar": "كتبت من 3 لـ 5 جمل."
+    },
+    {
+     "en": "Every sentence has a verb (am / is / are).",
+     "ar": "كل جملة فيها فعل (am / is / are)."
+    },
+    {
+     "en": "I always wrote “I” as a capital letter.",
+     "ar": "كتبت I كابيتال دايماً."
+    },
+    {
+     "en": "Each sentence starts with a capital letter and ends with a full stop.",
+     "ar": "كل جملة بتبدأ بحرف كابيتال وبتخلص بنقطة."
+    },
+    {
+     "en": "I compared my sentences with the model answer.",
+     "ar": "قارنت جملي بالإجابة النموذجية."
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "type": "check",
+   "title": {
+    "en": "Progress check",
+    "ar": "اختبار تقدّم"
+   },
+   "intro": {
+    "en": "Six quick questions. This is practice, not a grade — retry as often as you like.",
+    "ar": "ست أسئلة سريعة. ده تدريب مش امتحان — عيده براحتك."
+   },
+   "pass": 4,
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "My son ___ six.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "My son = he → is.",
+      "ar": "My son يعني he ← is."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "We ___ a happy family.",
+     "accepted": [
+      "are",
+      "'re"
+     ],
+     "explain": {
+      "en": "With we, use are.",
+      "ar": "مع we بنستخدم are."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "What do you say when you meet someone for the first time?",
+     "options": [
+      "Nice to meet you.",
+      "See you tomorrow.",
+      "Thank you."
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "“Nice to meet you” = فرصة سعيدة.",
+      "ar": "«Nice to meet you» = فرصة سعيدة."
+     }
+    },
+    {
+     "type": "order",
+     "tokens": [
+      "tired?",
+      "you",
+      "Are"
+     ],
+     "answer": "Are you tired?",
+     "explain": {
+      "en": "Questions put the verb first.",
+      "ar": "السؤال بيقدّم الفعل."
+     }
+    },
+    {
+     "type": "mcq",
+     "q": "“بكرة” in English is …",
+     "options": [
+      "today",
+      "tomorrow",
+      "morning"
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "tomorrow = بكرة",
+      "ar": "tomorrow = بكرة"
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I ___ tired. (not)",
+     "accepted": [
+      "am not",
+      "'m not"
+     ],
+     "explain": {
+      "en": "I + am + not = I am not / I'm not.",
+      "ar": "I + am + not = I am not / I'm not."
+     }
+    }
+   ]
+  }
+ ]
+}

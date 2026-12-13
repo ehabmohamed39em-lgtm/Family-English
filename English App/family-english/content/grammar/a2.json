@@ -1,0 +1,4551 @@
+{
+"schema": "family-english-grammar",
+"schemaVersion": 1,
+"level": "A2",
+"topics": [
+{
+"id": "g-a2-past-continuous",
+"level": "A2",
+"title": {
+"en": "Past continuous",
+"ar": "الماضي المستمر (was / were + ing)"
+},
+"summary": {
+"en": "Say what was happening at a moment in the past, and tell stories: I was driving when you called.",
+"ar": "تقول إيه اللي كان بيحصل في لحظة في الماضي، وتحكي قصص: I was driving when you called."
+},
+"explain": [
+{
+"en": "Form: was / were + verb-ing. I was working. They were sleeping. Negative: wasn’t / weren’t + -ing. Question: Was she working? What were you doing?",
+"ar": "التكوين: was / were + الفعل بـ ing. I was working و They were sleeping. النفي: wasn’t / weren’t + ing. السؤال: Was she working? و What were you doing?"
+},
+{
+"en": "Use it for an action in progress at a past moment: At 8 pm yesterday I was having dinner. It sets the scene in a story: The sun was shining and the kids were playing…",
+"ar": "بنستخدمه لحاجة كانت شغالة في لحظة في الماضي: At 8 pm yesterday I was having dinner. وبيرسم المشهد في القصة: The sun was shining and the kids were playing…"
+},
+{
+"en": "With the past simple: the long action = past continuous, the short action that interrupts it = past simple. I was cooking when the phone rang. While I was driving, I saw an accident.",
+"ar": "مع الماضي البسيط: الحدث الطويل = ماضي مستمر، والحدث القصير اللي قطعه = ماضي بسيط. I was cooking when the phone rang و While I was driving, I saw an accident."
+}
+],
+"table": {
+"caption": {
+"en": "Forms",
+"ar": "الأشكال"
+},
+"head": [
+"",
+"I / he / she / it",
+"you / we / they"
+],
+"rows": [
+[
+"✔",
+"I was working.",
+"They were working."
+],
+[
+"✘",
+"She wasn’t listening.",
+"We weren’t watching."
+],
+[
+"?",
+"Was he sleeping?",
+"Were you waiting?"
+],
+[
+"long + short",
+"I was cooking when the phone rang.",
+"They were playing when it started to rain."
+]
+]
+},
+"examples": [
+{
+"en": "I was sleeping when you called.",
+"ar": "كنت نايم لما اتصلت."
+},
+{
+"en": "What were you doing at 10 last night?",
+"ar": "كنت بتعمل إيه الساعة 10 امبارح بالليل؟"
+},
+{
+"en": "While my wife was shopping, I was playing with our son.",
+"ar": "وإن مراتي بتتسوق، أنا كنت بلعب مع ابننا."
+},
+{
+"en": "It was raining when we left the mall.",
+"ar": "كانت بتمطر لما خرجنا من المول."
+},
+{
+"en": "Sorry, I wasn’t listening.",
+"ar": "آسف، مكنتش مركّز."
+},
+{
+"en": "He was driving too fast, so the police stopped him.",
+"ar": "كان سايق بسرعة زيادة، فالبوليس وقفه."
+}
+],
+"mistakes": [
+{
+"wrong": "I was cook when he arrived.",
+"right": "I was cooking when he arrived.",
+"why": {
+"en": "was / were + -ing.",
+"ar": "was / were + ing."
+}
+},
+{
+"wrong": "When the phone was ringing, I cooked.",
+"right": "I was cooking when the phone rang.",
+"why": {
+"en": "Long action → continuous; short action → simple.",
+"ar": "الحدث الطويل ← مستمر؛ القصير ← بسيط."
+}
+},
+{
+"wrong": "They was watching TV.",
+"right": "They were watching TV.",
+"why": {
+"en": "they → were.",
+"ar": "هم ← were."
+}
+},
+{
+"wrong": "I was knowing the answer.",
+"right": "I knew the answer.",
+"why": {
+"en": "State verbs (know, like, want) don’t use -ing.",
+"ar": "أفعال الحالة (know و like و want) مبتاخدش ing."
+}
+}
+],
+"tips": [
+{
+"en": "Picture a film: the past continuous is the background scene, the past simple is the sudden event. ‘While’ goes with the long action, ‘when’ usually with the short one.",
+"ar": "تخيل فيلم: الماضي المستمر هو الخلفية، والماضي البسيط هو الحدث المفاجئ. while بتيجي مع الحدث الطويل، و when غالباً مع القصير."
+},
+{
+"en": "Two long actions at the same time → both continuous: I was working while she was studying.",
+"ar": "حدثين طوال في نفس الوقت ← الاتنين مستمر: I was working while she was studying."
+},
+{
+"en": "Arabic “كنت بعمل” = I was doing. If you hear yourself say كنت + ب… in Egyptian, you probably need was/were + -ing.",
+"ar": "«كنت بعمل» = I was doing. لو لقيت نفسك بتقول «كنت + ب…» غالباً محتاج was/were + ing."
+},
+{
+"en": "Polite trick: “I was wondering if you could help me” is softer than “Can you help me?” — great for emails to your manager.",
+"ar": "حيلة أدب: «I was wondering if you could help me» أرق من «Can you help me?» — ممتازة في إيميلات المدير."
+},
+{
+"en": "Level-up trick: tell what each family member was doing at 9 pm last night, then add one thing that interrupted them.",
+"ar": "حيلة للمستوى الأعلى: قول كل واحد في العيلة كان بيعمل إيه الساعة 9 امبارح، وزوّد حاجة قطعتهم."
+}
+],
+"exercises": [
+{
+"type": "gap",
+"q": "At 7 am I ___ (have) breakfast.",
+"accepted": [
+"was having"
+],
+"explain": {
+"en": "I + was + -ing.",
+"ar": "I + was + ing."
+}
+},
+{
+"type": "gap",
+"q": "They ___ (play) football when it started to rain.",
+"accepted": [
+"were playing"
+],
+"explain": {
+"en": "they + were + -ing.",
+"ar": "هم + were + ing."
+}
+},
+{
+"type": "mcq",
+"q": "I ___ TV when you called.",
+"options": [
+"watched",
+"was watching",
+"am watching"
+],
+"answer": 1,
+"explain": {
+"en": "Long action interrupted → past continuous.",
+"ar": "حدث طويل اتقطع ← ماضي مستمر."
+}
+},
+{
+"type": "mcq",
+"q": "She was reading when the lights ___ out.",
+"options": [
+"went",
+"were going",
+"go"
+],
+"answer": 0,
+"explain": {
+"en": "Short interrupting action → past simple.",
+"ar": "الحدث القصير ← ماضي بسيط."
+}
+},
+{
+"type": "mcq",
+"q": "What ___ you doing at 10 last night?",
+"options": [
+"was",
+"were",
+"did"
+],
+"answer": 1,
+"explain": {
+"en": "you → were.",
+"ar": "you ← were."
+}
+},
+{
+"type": "gap",
+"q": "He ___ (not / listen) to the teacher. (short form)",
+"accepted": [
+"wasn't listening",
+"was not listening"
+],
+"explain": {
+"en": "Negative: wasn’t + -ing.",
+"ar": "النفي: wasn’t + ing."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I was knowing him.",
+"I knew him.",
+"I was know him."
+],
+"answer": 1,
+"explain": {
+"en": "know is a state verb → no -ing.",
+"ar": "know فعل حالة ← من غير ing."
+}
+},
+{
+"type": "mcq",
+"q": "___ I was driving, I saw an accident.",
+"options": [
+"While",
+"During",
+"When I"
+],
+"answer": 0,
+"explain": {
+"en": "While + long action.",
+"ar": "While + الحدث الطويل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"was",
+"My wife",
+"cooking",
+"when",
+"arrived",
+"I"
+],
+"answer": "My wife was cooking when I arrived",
+"explain": {
+"en": "Long (continuous) + when + short (simple).",
+"ar": "الطويل (مستمر) + when + القصير (بسيط)."
+}
+},
+{
+"type": "order",
+"tokens": [
+"were",
+"What",
+"doing",
+"you",
+"at 9"
+],
+"answer": "What were you doing at 9",
+"explain": {
+"en": "Question: What + were + you + -ing.",
+"ar": "السؤال: What + were + you + ing."
+}
+}
+]
+},
+{
+"id": "g-a2-present-perfect",
+"level": "A2",
+"title": {
+"en": "Present perfect (ever, never, just, already, yet)",
+"ar": "المضارع التام (have + التصريف التالت)"
+},
+"summary": {
+"en": "Talk about experiences and recent news connected to now: Have you ever been to London? I’ve just finished.",
+"ar": "تتكلم عن التجارب والأخبار الجديدة اللي ليها علاقة بدلوقتي: Have you ever been to London? و I’ve just finished."
+},
+"explain": [
+{
+"en": "Form: have / has + past participle (the 3rd form): I have finished. She has gone. Short: I’ve, she’s. Negative: haven’t / hasn’t. Question: Have you finished?",
+"ar": "التكوين: have / has + التصريف التالت: I have finished و She has gone. الاختصار: I’ve و she’s. النفي: haven’t / hasn’t. السؤال: Have you finished?"
+},
+{
+"en": "Use it for life experience with no time said: I’ve been to Turkey. Have you ever eaten sushi? I’ve never seen snow.",
+"ar": "بنستخدمه للتجارب في الحياة من غير ما نحدد إمتى: I’ve been to Turkey و Have you ever eaten sushi? و I’ve never seen snow."
+},
+{
+"en": "And for recent results: just (a moment ago), already (earlier than expected), yet (in questions/negatives, at the end): I’ve just arrived. I’ve already paid. Have you finished yet? I haven’t finished yet.",
+"ar": "وللنتايج الجديدة: just (لسه حالاً)، already (خلاص، بدري عن المتوقع)، yet (في السؤال والنفي، في آخر الجملة): I’ve just arrived و I’ve already paid و Have you finished yet? و I haven’t finished yet."
+}
+],
+"table": {
+"caption": {
+"en": "Forms and key words",
+"ar": "الأشكال والكلمات المهمة"
+},
+"head": [
+"",
+"Example"
+],
+"rows": [
+[
+"✔ have / has + 3rd form",
+"I’ve finished. She’s left."
+],
+[
+"✘",
+"We haven’t eaten. He hasn’t called."
+],
+[
+"?",
+"Have you seen it? — Yes, I have. / No, I haven’t."
+],
+[
+"ever / never",
+"Have you ever…? / I’ve never…"
+],
+[
+"just / already",
+"I’ve just… / I’ve already…"
+],
+[
+"yet (end)",
+"Has he called yet? / He hasn’t called yet."
+]
+]
+},
+"examples": [
+{
+"en": "Have you ever been to Egypt?",
+"ar": "عمرك رحت مصر؟"
+},
+{
+"en": "I’ve never tried Saudi kabsa.",
+"ar": "عمري ما جربت الكبسة."
+},
+{
+"en": "I’ve just sent you the report.",
+"ar": "لسه باعتلك التقرير حالاً."
+},
+{
+"en": "She has already left.",
+"ar": "هي مشيت خلاص."
+},
+{
+"en": "Have you finished your homework yet?",
+"ar": "خلصت الواجب ولا لسه؟"
+},
+{
+"en": "We haven’t decided yet.",
+"ar": "لسه مقررناش."
+}
+],
+"mistakes": [
+{
+"wrong": "I have seen him yesterday.",
+"right": "I saw him yesterday.",
+"why": {
+"en": "A finished time (yesterday, last week, in 2020) → past simple, not present perfect.",
+"ar": "وقت محدد خلص (yesterday و last week) ← ماضي بسيط مش مضارع تام."
+}
+},
+{
+"wrong": "Did you ever go to Paris?",
+"right": "Have you ever been to Paris?",
+"why": {
+"en": "Life experience → present perfect.",
+"ar": "التجارب في الحياة ← مضارع تام."
+}
+},
+{
+"wrong": "She has went home.",
+"right": "She has gone home.",
+"why": {
+"en": "have / has + 3rd form (go → went → gone).",
+"ar": "have / has + التصريف التالت (go → went → gone)."
+}
+},
+{
+"wrong": "I didn’t finish yet.",
+"right": "I haven’t finished yet.",
+"why": {
+"en": "yet goes with the present perfect.",
+"ar": "yet بتيجي مع المضارع التام."
+}
+}
+],
+"tips": [
+{
+"en": "The golden rule: if you SAY when (yesterday, last year, at 5), use the past simple. If the time is not said or not finished (ever, never, just, this week), use the present perfect.",
+"ar": "القاعدة الدهبية: لو قلت إمتى بالظبط (yesterday و last year و at 5) استخدم الماضي البسيط. لو مش محدد أو لسه مخلصش (ever و never و just و this week) استخدم المضارع التام."
+},
+{
+"en": "Conversation trick: ask with the present perfect, continue with the past simple: “Have you ever been to Abha?” “Yes, I have. I went there last summer. It was beautiful.”",
+"ar": "حيلة محادثة: اسأل بالمضارع التام وكمّل بالماضي البسيط: «Have you ever been to Abha?» «Yes, I have. I went there last summer»."
+},
+{
+"en": "been vs gone: He’s been to Cairo (he went and came back). He’s gone to Cairo (he is there now).",
+"ar": "been ولا gone: He’s been to Cairo (راح ورجع). He’s gone to Cairo (هو هناك دلوقتي)."
+},
+{
+"en": "Learn verbs in three forms (go–went–gone) — the third form is what you need here. Practise them in Learn → Irregular verbs.",
+"ar": "احفظ الأفعال بتلات تصريفات (go–went–gone) — التصريف التالت هو اللي محتاجه هنا. اتمرن عليهم في دروس ← الأفعال الشاذة."
+},
+{
+"en": "Level-up trick: make a “bucket list”: 5 things you’ve done (I’ve…) and 5 you’ve never done (I’ve never…).",
+"ar": "حيلة للمستوى الأعلى: اعمل ليستة: 5 حاجات عملتها (I’ve…) و5 عمرك ما عملتها (I’ve never…)."
+}
+],
+"exercises": [
+{
+"type": "gap",
+"q": "I ___ (finish) my work. (just)",
+"accepted": [
+"have just finished",
+"'ve just finished"
+],
+"explain": {
+"en": "have + just + 3rd form.",
+"ar": "have + just + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "___ you ever been to Turkey?",
+"options": [
+"Did",
+"Have",
+"Were"
+],
+"answer": 1,
+"explain": {
+"en": "Experience → Have you ever…?",
+"ar": "تجربة ← Have you ever…?"
+}
+},
+{
+"type": "gap",
+"q": "She ___ (not / call) yet. (short form)",
+"accepted": [
+"hasn't called"
+],
+"explain": {
+"en": "she → hasn’t + 3rd form.",
+"ar": "هي ← hasn’t + التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "I ___ him yesterday.",
+"options": [
+"have seen",
+"saw",
+"have saw"
+],
+"answer": 1,
+"explain": {
+"en": "yesterday = finished time → past simple.",
+"ar": "yesterday = وقت خلص ← ماضي بسيط."
+}
+},
+{
+"type": "mcq",
+"q": "They’ve ___ to Cairo. They’re there now.",
+"options": [
+"been",
+"gone",
+"went"
+],
+"answer": 1,
+"explain": {
+"en": "Still there → gone.",
+"ar": "لسه هناك ← gone."
+}
+},
+{
+"type": "mcq",
+"q": "Have you done your homework ___?",
+"options": [
+"already",
+"yet",
+"just"
+],
+"answer": 1,
+"explain": {
+"en": "Question, at the end → yet.",
+"ar": "سؤال، في الآخر ← yet."
+}
+},
+{
+"type": "gap",
+"q": "I’ve ___ eaten sushi. I don’t want to try it. (0 times)",
+"accepted": [
+"never"
+],
+"explain": {
+"en": "0 times → never.",
+"ar": "ولا مرة ← never."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"She has went out.",
+"She has gone out.",
+"She has goes out."
+],
+"answer": 1,
+"explain": {
+"en": "has + 3rd form: gone.",
+"ar": "has + التصريف التالت: gone."
+}
+},
+{
+"type": "order",
+"tokens": [
+"already",
+"I've",
+"paid",
+"the bill"
+],
+"answer": "I've already paid the bill",
+"explain": {
+"en": "have + already + 3rd form.",
+"ar": "have + already + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"ever",
+"Have",
+"you",
+"snow",
+"seen"
+],
+"answer": "Have you ever seen snow",
+"explain": {
+"en": "Have + you + ever + 3rd form.",
+"ar": "Have + you + ever + التصريف التالت."
+}
+}
+]
+},
+{
+"id": "g-a2-comparatives",
+"level": "A2",
+"title": {
+"en": "Comparatives and superlatives",
+"ar": "المقارنة والتفضيل (bigger / the biggest)"
+},
+"summary": {
+"en": "Compare things: Jeddah is bigger than Taif. It’s the biggest city in the region.",
+"ar": "تقارن بين الحاجات: Jeddah is bigger than Taif و It’s the biggest…"
+},
+"explain": [
+{
+"en": "Short adjectives (one syllable): add -er / -est: cheap → cheaper → the cheapest. Spelling: big → bigger (double), nice → nicer, easy → easier (y → i).",
+"ar": "الصفات القصيرة (مقطع واحد): زوّد er / est: cheap → cheaper → the cheapest. الإملا: big → bigger (يتضاعف)، nice → nicer، easy → easier (y تبقى i)."
+},
+{
+"en": "Long adjectives (two or more syllables, not ending in -y): more / the most: expensive → more expensive → the most expensive.",
+"ar": "الصفات الطويلة (مقطعين أو أكتر، مش منتهية بـ y): more / the most: expensive → more expensive → the most expensive."
+},
+{
+"en": "Comparatives use than: My car is older than yours. Superlatives use the: the best restaurant in Jeddah. Irregular: good → better → the best; bad → worse → the worst; far → further → the furthest.",
+"ar": "المقارنة بـ than: My car is older than yours. والتفضيل بـ the: the best restaurant in Jeddah. الشواذ: good → better → the best، bad → worse → the worst، far → further → the furthest."
+}
+],
+"table": {
+"caption": {
+"en": "Rules",
+"ar": "القواعد"
+},
+"head": [
+"Adjective",
+"Comparative",
+"Superlative"
+],
+"rows": [
+[
+"short: cheap",
+"cheaper than",
+"the cheapest"
+],
+[
+"double: big, hot",
+"bigger, hotter",
+"the biggest, the hottest"
+],
+[
+"-y: easy, happy",
+"easier, happier",
+"the easiest, the happiest"
+],
+[
+"long: expensive",
+"more expensive",
+"the most expensive"
+],
+[
+"good / bad",
+"better / worse",
+"the best / the worst"
+],
+[
+"far",
+"further",
+"the furthest"
+]
+]
+},
+"examples": [
+{
+"en": "Riyadh is hotter than Jeddah in summer.",
+"ar": "الرياض أحر من جدة في الصيف."
+},
+{
+"en": "This phone is more expensive than that one.",
+"ar": "الموبايل ده أغلى من ده."
+},
+{
+"en": "My son is taller than his cousin.",
+"ar": "ابني أطول من ابن عمه."
+},
+{
+"en": "It’s the best day of my life!",
+"ar": "ده أحلى يوم في حياتي!"
+},
+{
+"en": "This is the most difficult exam I’ve ever taken.",
+"ar": "ده أصعب امتحان دخلته في حياتي."
+},
+{
+"en": "The traffic is worse today.",
+"ar": "الزحمة أوحش النهارده."
+}
+],
+"mistakes": [
+{
+"wrong": "She is more tall than me.",
+"right": "She is taller than me.",
+"why": {
+"en": "Short adjective → -er, not more.",
+"ar": "صفة قصيرة ← er مش more."
+}
+},
+{
+"wrong": "This is more better.",
+"right": "This is better.",
+"why": {
+"en": "better is already comparative — no more.",
+"ar": "better مقارنة لوحدها — من غير more."
+}
+},
+{
+"wrong": "He is the most tallest.",
+"right": "He is the tallest.",
+"why": {
+"en": "Use -est OR most, never both.",
+"ar": "يا est يا most، مش الاتنين."
+}
+},
+{
+"wrong": "Cairo is bigger from Jeddah.",
+"right": "Cairo is bigger than Jeddah.",
+"why": {
+"en": "Comparative + than (not from).",
+"ar": "المقارنة + than مش from."
+}
+}
+],
+"tips": [
+{
+"en": "Arabic أفعل (أكبر، أحسن) = both comparative and superlative. In English decide: comparing two things → -er + than; one is top of a group → the -est.",
+"ar": "«أفعل» في العربي (أكبر، أحسن) للمقارنة والتفضيل الاتنين. في الإنجليزي حدد: بتقارن بين اتنين ← er + than؛ واحد الأعلى في مجموعة ← the + est."
+},
+{
+"en": "Two-syllable adjectives ending in -y take -ier/-iest (busy → busier, funny → funniest). Most other two-syllable ones take more/most (more modern, more careful).",
+"ar": "الصفات اللي مقطعين وبتخلص بـ y بتاخد ier / iest (busy → busier). ومعظم الباقي بياخد more / most (more modern)."
+},
+{
+"en": "Make it stronger: much / a lot / far + comparative: much bigger, a lot cheaper. Make it smaller: a bit / slightly: a bit older.",
+"ar": "علشان تقوّي: much أو a lot أو far + المقارنة: much bigger و a lot cheaper. وعلشان تخفف: a bit أو slightly: a bit older."
+},
+{
+"en": "Equal: as … as: My son is as tall as me. Not equal: not as … as: It’s not as hot as yesterday.",
+"ar": "المساواة: as … as: My son is as tall as me. وعدم المساواة: not as … as: It’s not as hot as yesterday."
+},
+{
+"en": "Level-up trick: compare Jeddah and Cairo in 6 sentences — weather, traffic, food, prices — and finish with one superlative.",
+"ar": "حيلة للمستوى الأعلى: قارن جدة والقاهرة في 6 جمل — الجو والزحمة والأكل والأسعار — واختم بجملة تفضيل."
+}
+],
+"exercises": [
+{
+"type": "gap",
+"q": "My car is ___ (old) than yours.",
+"accepted": [
+"older"
+],
+"explain": {
+"en": "Short adjective + er.",
+"ar": "صفة قصيرة + er."
+}
+},
+{
+"type": "gap",
+"q": "This bag is ___ (expensive) than that one.",
+"accepted": [
+"more expensive"
+],
+"explain": {
+"en": "Long adjective → more.",
+"ar": "صفة طويلة ← more."
+}
+},
+{
+"type": "gap",
+"q": "Today is ___ (hot) than yesterday.",
+"accepted": [
+"hotter"
+],
+"explain": {
+"en": "hot → hotter (double t).",
+"ar": "hot ← hotter (t مضاعفة)."
+}
+},
+{
+"type": "mcq",
+"q": "This is ___ restaurant in town.",
+"options": [
+"the better",
+"the best",
+"the most good"
+],
+"answer": 1,
+"explain": {
+"en": "good → the best.",
+"ar": "good ← the best."
+}
+},
+{
+"type": "gap",
+"q": "This exercise is ___ (easy) than the last one.",
+"accepted": [
+"easier"
+],
+"explain": {
+"en": "y → ier.",
+"ar": "y ← ier."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"She’s more taller than me.",
+"She’s taller than me.",
+"She’s taller from me."
+],
+"answer": 1,
+"explain": {
+"en": "-er + than.",
+"ar": "er + than."
+}
+},
+{
+"type": "mcq",
+"q": "The traffic today is ___ than yesterday.",
+"options": [
+"bad",
+"worse",
+"worst"
+],
+"answer": 1,
+"explain": {
+"en": "bad → worse.",
+"ar": "bad ← worse."
+}
+},
+{
+"type": "mcq",
+"q": "It’s ___ day of the year.",
+"options": [
+"the hottest",
+"the most hot",
+"hottest"
+],
+"answer": 0,
+"explain": {
+"en": "Superlative: the + -est.",
+"ar": "التفضيل: the + est."
+}
+},
+{
+"type": "order",
+"tokens": [
+"as",
+"is",
+"My son",
+"tall",
+"as",
+"me"
+],
+"answer": "My son is as tall as me",
+"explain": {
+"en": "Equal: as + adjective + as.",
+"ar": "المساواة: as + صفة + as."
+}
+},
+{
+"type": "order",
+"tokens": [
+"the most",
+"is",
+"This",
+"beautiful",
+"beach"
+],
+"answer": "This is the most beautiful beach",
+"explain": {
+"en": "Long adjective → the most.",
+"ar": "صفة طويلة ← the most."
+}
+}
+]
+},
+{
+"id": "g-a2-future",
+"level": "A2",
+"title": {
+"en": "Future: going to and will",
+"ar": "المستقبل: going to و will"
+},
+"summary": {
+"en": "Talk about plans, predictions, quick decisions and promises.",
+"ar": "تتكلم عن الخطط والتوقعات والقرارات السريعة والوعود."
+},
+"explain": [
+{
+"en": "going to + verb for plans you already decided: I’m going to visit my parents next month. And for predictions with evidence now: Look at the clouds — it’s going to rain.",
+"ar": "going to + الفعل للخطط اللي اتقررت قبل كده: I’m going to visit my parents next month. وللتوقع اللي عليه دليل دلوقتي: Look at the clouds — it’s going to rain."
+},
+{
+"en": "will + verb for decisions made at the moment of speaking (I’ll get it!), offers and promises (I’ll help you. I’ll call you tomorrow), and general predictions (I think it will be hot).",
+"ar": "will + الفعل للقرار اللي بتاخده ساعتها (I’ll get it!)، وللعرض والوعد (I’ll help you و I’ll call you tomorrow)، وللتوقع العام (I think it will be hot)."
+},
+{
+"en": "Forms: am/is/are going to + verb; will (’ll) + verb, won’t (= will not). Questions: Are you going to…? Will you…?",
+"ar": "الأشكال: am/is/are going to + الفعل؛ will (’ll) + الفعل، و won’t = will not. السؤال: Are you going to…? و Will you…?"
+}
+],
+"table": {
+"caption": {
+"en": "Which one?",
+"ar": "أنهي واحدة؟"
+},
+"head": [
+"Situation",
+"Use",
+"Example"
+],
+"rows": [
+[
+"plan / intention",
+"going to",
+"We’re going to buy a car."
+],
+[
+"evidence now",
+"going to",
+"Watch out! You’re going to fall."
+],
+[
+"decision now",
+"will",
+"“The phone’s ringing.” “I’ll answer it.”"
+],
+[
+"offer / promise",
+"will",
+"I’ll carry that for you."
+],
+[
+"opinion / guess",
+"will",
+"I think Egypt will win."
+],
+[
+"negative",
+"won’t / not going to",
+"I won’t tell anyone."
+]
+]
+},
+"examples": [
+{
+"en": "I’m going to start an MBA next year.",
+"ar": "هبدأ ماجستير إدارة أعمال السنة الجاية."
+},
+{
+"en": "Don’t worry, I’ll fix it.",
+"ar": "متقلقش، هصلحها."
+},
+{
+"en": "It’s going to be a busy week.",
+"ar": "هيبقى أسبوع زحمة."
+},
+{
+"en": "I think the price will go up.",
+"ar": "أعتقد السعر هيعلى."
+},
+{
+"en": "We aren’t going to travel this summer.",
+"ar": "مش هنسافر الصيف ده."
+},
+{
+"en": "I promise I won’t be late.",
+"ar": "أوعدك مش هتأخر."
+}
+],
+"mistakes": [
+{
+"wrong": "I will to call you.",
+"right": "I will call you.",
+"why": {
+"en": "will + base verb (no to).",
+"ar": "will + الفعل في أصله من غير to."
+}
+},
+{
+"wrong": "She going to study.",
+"right": "She is going to study.",
+"why": {
+"en": "Don’t forget am / is / are.",
+"ar": "متنساش am / is / are."
+}
+},
+{
+"wrong": "“Someone’s at the door.” “I’m going to open it.”",
+"right": "“I’ll open it.”",
+"why": {
+"en": "Decision at the moment → will.",
+"ar": "قرار ساعتها ← will."
+}
+},
+{
+"wrong": "I will go to the dentist tomorrow at 4. (already booked)",
+"right": "I’m going to the dentist tomorrow at 4. / I’m going to go…",
+"why": {
+"en": "Fixed plans: going to (or present continuous).",
+"ar": "الخطط المحددة: going to (أو المضارع المستمر)."
+}
+}
+],
+"tips": [
+{
+"en": "Quick test: did you decide BEFORE speaking? → going to. Are you deciding NOW? → will.",
+"ar": "اختبار سريع: قررت قبل ما تتكلم؟ ← going to. بتقرر دلوقتي؟ ← will."
+},
+{
+"en": "In fast speech going to sounds like “gonna” — understand it, but write going to in emails.",
+"ar": "في الكلام السريع going to بتتسمع «gonna» — افهمها بس اكتب going to في الإيميلات."
+},
+{
+"en": "Fixed arrangements with a time and place often use the present continuous: I’m meeting the client at 10. It sounds very natural.",
+"ar": "المواعيد المحددة بوقت ومكان غالباً بتتقال بالمضارع المستمر: I’m meeting the client at 10. طبيعية جداً."
+},
+{
+"en": "won’t also means “refuses to”: The car won’t start. My son won’t eat vegetables.",
+"ar": "won’t كمان معناها «مش راضي»: The car won’t start و My son won’t eat vegetables."
+},
+{
+"en": "Level-up trick: write 3 plans for next year with going to, and 3 promises to your family with will.",
+"ar": "حيلة للمستوى الأعلى: اكتب 3 خطط للسنة الجاية بـ going to، و3 وعود لعيلتك بـ will."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "Look at those clouds! It ___ rain.",
+"options": [
+"will",
+"is going to",
+"going to"
+],
+"answer": 1,
+"explain": {
+"en": "Evidence now → going to.",
+"ar": "دليل دلوقتي ← going to."
+}
+},
+{
+"type": "mcq",
+"q": "“I’m thirsty.” “I ___ get you some water.”",
+"options": [
+"will",
+"am going to",
+"going"
+],
+"answer": 0,
+"explain": {
+"en": "Offer / decision now → will (I’ll).",
+"ar": "عرض / قرار ساعتها ← will."
+}
+},
+{
+"type": "gap",
+"q": "We ___ (visit) Cairo next month. We booked the tickets. (going to)",
+"accepted": [
+"are going to visit",
+"'re going to visit"
+],
+"explain": {
+"en": "Plan → are going to + verb.",
+"ar": "خطة ← are going to + الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I will to help you.",
+"I will help you.",
+"I will helping you."
+],
+"answer": 1,
+"explain": {
+"en": "will + base verb.",
+"ar": "will + الفعل في أصله."
+}
+},
+{
+"type": "gap",
+"q": "I promise I ___ (not) tell anyone. (short form)",
+"accepted": [
+"won't"
+],
+"explain": {
+"en": "will not = won’t.",
+"ar": "will not = won’t."
+}
+},
+{
+"type": "mcq",
+"q": "I think Al Ahly ___ win the match.",
+"options": [
+"will",
+"is going",
+"are going to"
+],
+"answer": 0,
+"explain": {
+"en": "Opinion → will.",
+"ar": "رأي ← will."
+}
+},
+{
+"type": "mcq",
+"q": "She ___ going to start a new job.",
+"options": [
+"is",
+"will",
+"are"
+],
+"answer": 0,
+"explain": {
+"en": "she → is going to.",
+"ar": "هي ← is going to."
+}
+},
+{
+"type": "mcq",
+"q": "The car ___ start. I think the battery is dead.",
+"options": [
+"won’t",
+"isn’t",
+"doesn’t going"
+],
+"answer": 0,
+"explain": {
+"en": "won’t = refuses to.",
+"ar": "won’t = مش راضي."
+}
+},
+{
+"type": "order",
+"tokens": [
+"going to",
+"I'm",
+"learn",
+"French"
+],
+"answer": "I'm going to learn French",
+"explain": {
+"en": "am + going to + verb.",
+"ar": "am + going to + الفعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"call",
+"I'll",
+"tomorrow",
+"you"
+],
+"answer": "I'll call you tomorrow",
+"explain": {
+"en": "will + verb + object + time.",
+"ar": "will + الفعل + المفعول + الوقت."
+}
+}
+]
+},
+{
+"id": "g-a2-quantifiers",
+"level": "A2",
+"title": {
+"en": "much, many, a lot of, a few, a little",
+"ar": "much و many و a lot of و a few و a little"
+},
+"summary": {
+"en": "Say how much or how many: a lot of people, not much time, a few friends, a little sugar.",
+"ar": "تقول الكمية أو العدد: a lot of people و not much time و a few friends و a little sugar."
+},
+"explain": [
+{
+"en": "Countable plural: many, a few, (not) many. Uncountable: much, a little, (not) much. Both: a lot of / lots of, some, any.",
+"ar": "المعدود الجمع: many و a few. غير المعدود: much و a little. الاتنين: a lot of / lots of و some و any."
+},
+{
+"en": "In positive sentences we usually say a lot of: I have a lot of work. much and many are more common in negatives and questions: I don’t have much time. Are there many people?",
+"ar": "في الجملة المثبتة غالباً بنقول a lot of: I have a lot of work. أما much و many أشيع في النفي والسؤال: I don’t have much time و Are there many people?"
+},
+{
+"en": "a few / a little = some (positive: enough). few / little without a = not enough (negative feeling): I have a few friends here (good). I have few friends here (sad).",
+"ar": "a few و a little = شوية (إيجابي: كفاية). few و little من غير a = مش كفاية (إحساس سلبي): I have a few friends (كويس) و I have few friends (للأسف)."
+}
+],
+"table": {
+"caption": {
+"en": "Which word?",
+"ar": "أنهي كلمة؟"
+},
+"head": [
+"",
+"Countable (cars, friends)",
+"Uncountable (money, time)"
+],
+"rows": [
+[
+"big amount (✔)",
+"a lot of cars",
+"a lot of money"
+],
+[
+"big amount (✘ / ?)",
+"not many cars / How many cars?",
+"not much money / How much money?"
+],
+[
+"small amount (positive)",
+"a few friends",
+"a little time"
+],
+[
+"small amount (negative)",
+"few friends",
+"little time"
+],
+[
+"too big",
+"too many cars",
+"too much money"
+]
+]
+},
+"examples": [
+{
+"en": "There are a lot of cars on the road today.",
+"ar": "فيه عربيات كتير في الطريق النهارده."
+},
+{
+"en": "I don’t have much time this week.",
+"ar": "معنديش وقت كتير الأسبوع ده."
+},
+{
+"en": "How many children do you have?",
+"ar": "عندك كام طفل؟"
+},
+{
+"en": "I speak a little French.",
+"ar": "بتكلم فرنساوي شوية."
+},
+{
+"en": "We stayed in Abha for a few days.",
+"ar": "قعدنا في أبها كام يوم."
+},
+{
+"en": "There’s too much sugar in this tea.",
+"ar": "السكر كتير أوي في الشاي ده."
+}
+],
+"mistakes": [
+{
+"wrong": "How much people came?",
+"right": "How many people came?",
+"why": {
+"en": "people is countable → many.",
+"ar": "people بتتعد ← many."
+}
+},
+{
+"wrong": "I have many work.",
+"right": "I have a lot of work.",
+"why": {
+"en": "work is uncountable; positive → a lot of.",
+"ar": "work متتعدش؛ والمثبت ← a lot of."
+}
+},
+{
+"wrong": "There is a few milk.",
+"right": "There is a little milk.",
+"why": {
+"en": "milk is uncountable → a little.",
+"ar": "اللبن ميتعدش ← a little."
+}
+},
+{
+"wrong": "I have a lot money.",
+"right": "I have a lot of money.",
+"why": {
+"en": "a lot OF.",
+"ar": "a lot OF."
+}
+}
+],
+"tips": [
+{
+"en": "Safe choice: a lot of works with everything in positive sentences — use it when you’re not sure.",
+"ar": "الاختيار الآمن: a lot of بتنفع مع كل حاجة في الجملة المثبتة — استخدمها لو مش متأكد."
+},
+{
+"en": "Money and time are uncountable, but their units are countable: How much money? → How many riyals? How much time? → How many hours?",
+"ar": "الفلوس والوقت مبيتعدوش، بس وحداتهم بتتعد: How much money? ← How many riyals? و How much time? ← How many hours?"
+},
+{
+"en": "too much / too many = more than you want (negative): too much noise, too many emails. a lot of is neutral.",
+"ar": "too much و too many = أكتر من اللازم (سلبي): too much noise و too many emails. أما a lot of محايدة."
+},
+{
+"en": "“How much is it?” = price. “How many?” = number. Very useful in shops.",
+"ar": "How much is it? = السعر. و How many? = العدد. مفيدة جداً في المحلات."
+},
+{
+"en": "Level-up trick: describe your fridge, your inbox and your week with much / many / a few / a little / a lot of.",
+"ar": "حيلة للمستوى الأعلى: اوصف تلاجتك وإيميلاتك وأسبوعك بـ much و many و a few و a little و a lot of."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "How ___ brothers do you have?",
+"options": [
+"much",
+"many",
+"a lot"
+],
+"answer": 1,
+"explain": {
+"en": "brothers: countable → many.",
+"ar": "brothers بتتعد ← many."
+}
+},
+{
+"type": "mcq",
+"q": "I don’t have ___ money.",
+"options": [
+"many",
+"much",
+"a few"
+],
+"answer": 1,
+"explain": {
+"en": "money: uncountable → much.",
+"ar": "الفلوس متتعدش ← much."
+}
+},
+{
+"type": "gap",
+"q": "There are a ___ of people here. (big number)",
+"accepted": [
+"lot"
+],
+"explain": {
+"en": "a lot of.",
+"ar": "a lot of."
+}
+},
+{
+"type": "mcq",
+"q": "Can I have ___ sugar, please? (small amount)",
+"options": [
+"a few",
+"a little",
+"many"
+],
+"answer": 1,
+"explain": {
+"en": "sugar: uncountable, small → a little.",
+"ar": "السكر ميتعدش وكمية صغيرة ← a little."
+}
+},
+{
+"type": "mcq",
+"q": "I stayed there for ___ days.",
+"options": [
+"a few",
+"a little",
+"much"
+],
+"answer": 0,
+"explain": {
+"en": "days: countable, small → a few.",
+"ar": "الأيام بتتعد وعدد صغير ← a few."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I have many work today.",
+"I have a lot of work today.",
+"I have a lot work today."
+],
+"answer": 1,
+"explain": {
+"en": "work: uncountable → a lot of.",
+"ar": "work متتعدش ← a lot of."
+}
+},
+{
+"type": "gap",
+"q": "How ___ is this jacket? (price)",
+"accepted": [
+"much"
+],
+"explain": {
+"en": "Price → How much.",
+"ar": "السعر ← How much."
+}
+},
+{
+"type": "mcq",
+"q": "There are too ___ cars in the city centre.",
+"options": [
+"much",
+"many",
+"lot"
+],
+"answer": 1,
+"explain": {
+"en": "cars: countable → too many.",
+"ar": "العربيات بتتعد ← too many."
+}
+},
+{
+"type": "order",
+"tokens": [
+"much",
+"I",
+"have",
+"don't",
+"time"
+],
+"answer": "I don't have much time",
+"explain": {
+"en": "Negative + much + uncountable.",
+"ar": "نفي + much + غير معدود."
+}
+},
+{
+"type": "order",
+"tokens": [
+"a few",
+"She",
+"friends",
+"has",
+"in Jeddah"
+],
+"answer": "She has a few friends in Jeddah",
+"explain": {
+"en": "a few + plural countable.",
+"ar": "a few + جمع معدود."
+}
+}
+]
+},
+{
+"id": "g-a2-adverbs-manner",
+"level": "A2",
+"title": {
+"en": "Adverbs of manner (slowly, well, carefully)",
+"ar": "ظروف الطريقة (slowly و well و carefully)"
+},
+"summary": {
+"en": "Say HOW someone does something: She drives carefully. He speaks English well.",
+"ar": "تقول الحاجة بتتعمل إزاي: She drives carefully و He speaks English well."
+},
+"explain": [
+{
+"en": "Adjectives describe nouns (a careful driver). Adverbs describe verbs (He drives carefully). Most adverbs = adjective + -ly: quick → quickly, quiet → quietly, careful → carefully.",
+"ar": "الصفة بتوصف الاسم (a careful driver)، والظرف بيوصف الفعل (He drives carefully). معظم الظروف = الصفة + ly: quick → quickly و careful → carefully."
+},
+{
+"en": "Spelling: easy → easily (y → i), gentle → gently (-le → -ly), automatic → automatically (-ic → -ically).",
+"ar": "الإملا: easy → easily (y تبقى i)، gentle → gently، automatic → automatically."
+},
+{
+"en": "Irregular: good → well; fast → fast; hard → hard; late → late; early → early. Careful: hardly = almost not, lately = recently — different meanings!",
+"ar": "الشواذ: good → well، fast → fast، hard → hard، late → late، early → early. خلي بالك: hardly = تقريباً لأ، و lately = مؤخراً — معاني تانية خالص!"
+}
+],
+"table": {
+"caption": {
+"en": "Adjective → adverb",
+"ar": "صفة ← ظرف"
+},
+"head": [
+"Adjective",
+"Adverb",
+"Example"
+],
+"rows": [
+[
+"slow",
+"slowly",
+"Please speak slowly."
+],
+[
+"careful",
+"carefully",
+"Drive carefully."
+],
+[
+"easy",
+"easily",
+"She won easily."
+],
+[
+"good",
+"well",
+"He plays well."
+],
+[
+"fast",
+"fast",
+"Don’t drive so fast."
+],
+[
+"hard",
+"hard",
+"She works hard."
+]
+]
+},
+"examples": [
+{
+"en": "Please speak slowly.",
+"ar": "اتكلم بالراحة لو سمحت."
+},
+{
+"en": "My wife cooks very well.",
+"ar": "مراتي بتطبخ حلو جداً."
+},
+{
+"en": "He works hard every day.",
+"ar": "بيشتغل بجد كل يوم."
+},
+{
+"en": "Read the contract carefully.",
+"ar": "اقرا العقد بتركيز."
+},
+{
+"en": "The children were playing quietly.",
+"ar": "العيال كانوا بيلعبوا بهدوء."
+},
+{
+"en": "I passed the exam easily.",
+"ar": "نجحت في الامتحان بسهولة."
+}
+],
+"mistakes": [
+{
+"wrong": "He speaks English very good.",
+"right": "He speaks English very well.",
+"why": {
+"en": "Describing the verb → well (adverb).",
+"ar": "بيوصف الفعل ← well (ظرف)."
+}
+},
+{
+"wrong": "She drives careful.",
+"right": "She drives carefully.",
+"why": {
+"en": "Adverb after the verb.",
+"ar": "ظرف بعد الفعل."
+}
+},
+{
+"wrong": "He works hardly.",
+"right": "He works hard.",
+"why": {
+"en": "hard is the adverb; hardly = almost not.",
+"ar": "hard هي الظرف؛ hardly = تقريباً لأ."
+}
+},
+{
+"wrong": "He speaks well English.",
+"right": "He speaks English well.",
+"why": {
+"en": "Don’t put the adverb between the verb and its object.",
+"ar": "متحطش الظرف بين الفعل والمفعول."
+}
+}
+],
+"tips": [
+{
+"en": "Ask HOW? about the verb: How does she drive? → carefully. Ask WHAT KIND? about the noun: What kind of driver? → careful.",
+"ar": "اسأل «إزاي؟» عن الفعل: How does she drive? ← carefully. واسأل «أنهي نوع؟» عن الاسم: What kind of driver? ← careful."
+},
+{
+"en": "After look, feel, sound, smell, taste, seem, be use an ADJECTIVE: You look tired. It sounds great. I feel good (not “well” unless you mean healthy).",
+"ar": "بعد look و feel و sound و smell و taste و seem و be استخدم صفة: You look tired و It sounds great و I feel good."
+},
+{
+"en": "Position: usually after the verb + object: She closed the door quietly. Not between the verb and the object.",
+"ar": "المكان: غالباً بعد الفعل والمفعول: She closed the door quietly. مش بين الفعل والمفعول."
+},
+{
+"en": "friendly, lovely, lonely, ugly end in -ly but are ADJECTIVES. Say “in a friendly way”.",
+"ar": "friendly و lovely و lonely و ugly بتخلص بـ ly بس هي صفات. قول in a friendly way."
+},
+{
+"en": "Level-up trick: describe how each family member does one thing: My son eats slowly, my wife drives carefully, I sing badly!",
+"ar": "حيلة للمستوى الأعلى: اوصف كل واحد في العيلة بيعمل حاجة إزاي: My son eats slowly و my wife drives carefully و I sing badly!"
+}
+],
+"exercises": [
+{
+"type": "gap",
+"q": "Please drive ___ (careful).",
+"accepted": [
+"carefully"
+],
+"explain": {
+"en": "careful + ly.",
+"ar": "careful + ly."
+}
+},
+{
+"type": "mcq",
+"q": "She speaks English very ___.",
+"options": [
+"good",
+"well",
+"goodly"
+],
+"answer": 1,
+"explain": {
+"en": "good → well.",
+"ar": "good ← well."
+}
+},
+{
+"type": "gap",
+"q": "He passed the test ___ (easy).",
+"accepted": [
+"easily"
+],
+"explain": {
+"en": "easy → easily (y → i).",
+"ar": "easy ← easily."
+}
+},
+{
+"type": "mcq",
+"q": "He works ___. He never stops.",
+"options": [
+"hard",
+"hardly",
+"hardy"
+],
+"answer": 0,
+"explain": {
+"en": "hard = with effort.",
+"ar": "hard = بجد."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"She sings beautiful.",
+"She sings beautifully.",
+"She beautifully sings the song."
+],
+"answer": 1,
+"explain": {
+"en": "Adverb describes the verb.",
+"ar": "الظرف بيوصف الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "You look ___ today.",
+"options": [
+"tired",
+"tiredly",
+"tiring"
+],
+"answer": 0,
+"explain": {
+"en": "After look → adjective.",
+"ar": "بعد look ← صفة."
+}
+},
+{
+"type": "gap",
+"q": "The kids were playing ___ (quiet).",
+"accepted": [
+"quietly"
+],
+"explain": {
+"en": "quiet + ly.",
+"ar": "quiet + ly."
+}
+},
+{
+"type": "mcq",
+"q": "Don’t drive so ___!",
+"options": [
+"fastly",
+"fast",
+"faster than"
+],
+"answer": 1,
+"explain": {
+"en": "fast → fast (same form).",
+"ar": "fast ← fast (نفس الشكل)."
+}
+},
+{
+"type": "order",
+"tokens": [
+"English",
+"He",
+"well",
+"speaks"
+],
+"answer": "He speaks English well",
+"explain": {
+"en": "Verb + object + adverb.",
+"ar": "الفعل + المفعول + الظرف."
+}
+},
+{
+"type": "order",
+"tokens": [
+"the door",
+"She",
+"quietly",
+"closed"
+],
+"answer": "She closed the door quietly",
+"explain": {
+"en": "Adverb after the object.",
+"ar": "الظرف بعد المفعول."
+}
+}
+]
+},
+{
+"id": "g-a2-should-must",
+"level": "A2",
+"title": {
+"en": "should, must, have to",
+"ar": "should و must و have to (لازم / المفروض)"
+},
+"summary": {
+"en": "Give advice and talk about rules and obligations: You should rest. I have to work on Saturday. You mustn’t smoke here.",
+"ar": "تدي نصيحة وتتكلم عن القواعد والإلزام: You should rest و I have to work on Saturday و You mustn’t smoke here."
+},
+"explain": [
+{
+"en": "should + verb = advice / the right thing to do: You should see a doctor. You shouldn’t eat so much sugar.",
+"ar": "should + الفعل = نصيحة / المفروض: You should see a doctor و You shouldn’t eat so much sugar."
+},
+{
+"en": "must + verb = a strong rule or what the speaker feels is necessary: I must call my mother. You must wear a seat belt. have to = an obligation from outside (job, law, situation): I have to wear a uniform at work. She has to leave early.",
+"ar": "must + الفعل = لازم قوي، غالباً من رأي المتكلم أو قاعدة مكتوبة: I must call my mother و You must wear a seat belt. أما have to = إلزام من بره (الشغل أو القانون أو الظروف): I have to wear a uniform و She has to leave early."
+},
+{
+"en": "The negatives are very different: mustn’t = it’s forbidden (ممنوع). don’t have to = it’s not necessary (مش لازم). You mustn’t park here. You don’t have to come — it’s optional.",
+"ar": "النفي مختلف خالص: mustn’t = ممنوع. و don’t have to = مش لازم (براحتك). You mustn’t park here و You don’t have to come."
+}
+],
+"table": {
+"caption": {
+"en": "Meaning",
+"ar": "المعنى"
+},
+"head": [
+"Word",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"should",
+"advice (المفروض)",
+"You should sleep early."
+],
+[
+"shouldn’t",
+"advice: not a good idea",
+"You shouldn’t drive so fast."
+],
+[
+"must",
+"strong necessity / rule (لازم)",
+"Passengers must show their passports."
+],
+[
+"have to / has to",
+"obligation from outside (لازم، مضطر)",
+"I have to work on Saturday."
+],
+[
+"mustn’t",
+"forbidden (ممنوع)",
+"You mustn’t smoke here."
+],
+[
+"don’t have to",
+"not necessary (مش لازم)",
+"You don’t have to pay. It’s free."
+]
+]
+},
+"examples": [
+{
+"en": "You should drink more water.",
+"ar": "المفروض تشرب مية أكتر."
+},
+{
+"en": "I have to submit the report by Thursday.",
+"ar": "لازم أسلم التقرير قبل الخميس."
+},
+{
+"en": "Children must wear seat belts.",
+"ar": "الأطفال لازم يلبسوا حزام الأمان."
+},
+{
+"en": "You mustn’t touch the oven.",
+"ar": "ممنوع تلمس الفرن."
+},
+{
+"en": "We don’t have to get up early tomorrow — it’s Friday!",
+"ar": "مش لازم نصحى بدري بكرة — النهارده الجمعة!"
+},
+{
+"en": "Did you have to wait long?",
+"ar": "اضطريت تستنى كتير؟"
+}
+],
+"mistakes": [
+{
+"wrong": "You should to rest.",
+"right": "You should rest.",
+"why": {
+"en": "should / must + base verb (no to).",
+"ar": "should و must + الفعل في أصله من غير to."
+}
+},
+{
+"wrong": "She have to work.",
+"right": "She has to work.",
+"why": {
+"en": "he / she / it → has to.",
+"ar": "هو / هي ← has to."
+}
+},
+{
+"wrong": "You mustn’t come tomorrow. (= not necessary)",
+"right": "You don’t have to come tomorrow.",
+"why": {
+"en": "mustn’t = forbidden; for “not necessary” use don’t have to.",
+"ar": "mustn’t = ممنوع؛ لو قصدك «مش لازم» قول don’t have to."
+}
+},
+{
+"wrong": "I must went to the bank yesterday.",
+"right": "I had to go to the bank yesterday.",
+"why": {
+"en": "must has no past — use had to.",
+"ar": "must ملهاش ماضي — استخدم had to."
+}
+}
+],
+"tips": [
+{
+"en": "The most important difference: mustn’t (ممنوع) vs don’t have to (مش لازم). Say them aloud with your own examples until it’s automatic.",
+"ar": "أهم فرق: mustn’t (ممنوع) و don’t have to (مش لازم). قولهم بصوت عالي بأمثلة من عندك لحد ما يبقوا تلقائي."
+},
+{
+"en": "In everyday speech have to is more common than must. must is common in signs, rules and strong personal feelings: I must lose weight!",
+"ar": "في الكلام اليومي have to أشيع من must. و must بتيجي كتير في اللافتات والقواعد والإحساس الشخصي القوي: I must lose weight!"
+},
+{
+"en": "Past and future use have to: I had to work late yesterday. I’ll have to buy a new phone.",
+"ar": "الماضي والمستقبل بـ have to: I had to work late yesterday و I’ll have to buy a new phone."
+},
+{
+"en": "Softer advice: I think you should… / Maybe you should… / If I were you, I’d… — great with colleagues.",
+"ar": "نصيحة أرق: I think you should… أو Maybe you should… أو If I were you, I’d… — ممتازة مع الزملا."
+},
+{
+"en": "Level-up trick: write the rules of your home: 3 things the kids must do, 3 they mustn’t do, 3 they don’t have to do.",
+"ar": "حيلة للمستوى الأعلى: اكتب قواعد البيت: 3 حاجات العيال must يعملوها، و3 mustn’t، و3 don’t have to."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "You look tired. You ___ go to bed.",
+"options": [
+"should",
+"mustn’t",
+"don’t have to"
+],
+"answer": 0,
+"explain": {
+"en": "Advice → should.",
+"ar": "نصيحة ← should."
+}
+},
+{
+"type": "mcq",
+"q": "You ___ smoke in the hospital. It’s forbidden.",
+"options": [
+"don’t have to",
+"mustn’t",
+"shouldn’t to"
+],
+"answer": 1,
+"explain": {
+"en": "Forbidden → mustn’t.",
+"ar": "ممنوع ← mustn’t."
+}
+},
+{
+"type": "mcq",
+"q": "It’s free. You ___ pay.",
+"options": [
+"mustn’t",
+"don’t have to",
+"have to"
+],
+"answer": 1,
+"explain": {
+"en": "Not necessary → don’t have to.",
+"ar": "مش لازم ← don’t have to."
+}
+},
+{
+"type": "gap",
+"q": "My wife ___ to work on Saturdays. (have)",
+"accepted": [
+"has"
+],
+"explain": {
+"en": "she → has to.",
+"ar": "هي ← has to."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"You should to see a doctor.",
+"You should see a doctor.",
+"You should seeing a doctor."
+],
+"answer": 1,
+"explain": {
+"en": "should + base verb.",
+"ar": "should + الفعل في أصله."
+}
+},
+{
+"type": "gap",
+"q": "Yesterday I ___ to stay late at the office. (past of have to)",
+"accepted": [
+"had"
+],
+"explain": {
+"en": "Past → had to.",
+"ar": "الماضي ← had to."
+}
+},
+{
+"type": "mcq",
+"q": "Passengers ___ show their boarding pass. (rule)",
+"options": [
+"must",
+"should not",
+"don’t have to"
+],
+"answer": 0,
+"explain": {
+"en": "Official rule → must.",
+"ar": "قاعدة رسمية ← must."
+}
+},
+{
+"type": "gap",
+"q": "You ___ eat so much sugar. It’s not good for you. (negative advice, short form)",
+"accepted": [
+"shouldn't"
+],
+"explain": {
+"en": "Negative advice → shouldn’t.",
+"ar": "نصيحة بالنفي ← shouldn’t."
+}
+},
+{
+"type": "order",
+"tokens": [
+"have to",
+"I",
+"the report",
+"finish",
+"today"
+],
+"answer": "I have to finish the report today",
+"explain": {
+"en": "subject + have to + verb.",
+"ar": "الفاعل + have to + الفعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"don't",
+"We",
+"to",
+"have",
+"wear",
+"a tie"
+],
+"answer": "We don't have to wear a tie",
+"explain": {
+"en": "don’t have to = not necessary.",
+"ar": "don’t have to = مش لازم."
+}
+}
+]
+},
+{
+"id": "g-a2-subject-questions",
+"level": "A2",
+"title": {
+"en": "Subject and object questions (Who called? / Who did you call?)",
+"ar": "أسئلة الفاعل والمفعول"
+},
+"summary": {
+"en": "Ask about the person who did the action, or about the person or thing that received it.",
+"ar": "تسأل عن اللي عمل الفعل، أو عن اللي الفعل وقع عليه."
+},
+"explain": [
+{
+"en": "Object questions (the usual kind) need an auxiliary: do / does / did. Who did you call? (you called someone). What does she want?",
+"ar": "أسئلة المفعول (العادية) محتاجة فعل مساعد do / does / did: Who did you call? (إنت كلمت حد) و What does she want?"
+},
+{
+"en": "Subject questions ask about the doer. The question word IS the subject, so there is NO do / does / did, and the verb keeps its normal form: Who called you? (someone called you). What happened? Who lives here?",
+"ar": "أسئلة الفاعل بتسأل عن اللي عمل الحاجة. أداة السؤال هي نفسها الفاعل، فمفيش do / does / did، والفعل بيفضل في شكله العادي: Who called you? و What happened? و Who lives here?"
+},
+{
+"en": "Compare: Who loves Sara? → Ahmed loves Sara (Ahmed = subject). Who does Sara love? → Sara loves Ahmed (Ahmed = object).",
+"ar": "قارن: Who loves Sara? ← Ahmed loves Sara (أحمد فاعل). Who does Sara love? ← Sara loves Ahmed (أحمد مفعول)."
+}
+],
+"table": {
+"caption": {
+"en": "Two kinds of question",
+"ar": "نوعين أسئلة"
+},
+"head": [
+"Answer",
+"Question about the subject",
+"Question about the object"
+],
+"rows": [
+[
+"Ali called Mona.",
+"Who called Mona?",
+"Who did Ali call?"
+],
+[
+"The dog bit my son.",
+"What bit your son?",
+"Who did the dog bite?"
+],
+[
+"Sara likes pizza.",
+"Who likes pizza?",
+"What does Sara like?"
+],
+[
+"Something broke the window.",
+"What broke the window?",
+"—"
+]
+]
+},
+"examples": [
+{
+"en": "Who told you that?",
+"ar": "مين قالك كده؟"
+},
+{
+"en": "What happened at the meeting?",
+"ar": "إيه اللي حصل في الاجتماع؟"
+},
+{
+"en": "Who did you meet yesterday?",
+"ar": "قابلت مين امبارح؟"
+},
+{
+"en": "Which team won the match?",
+"ar": "أنهي فريق كسب الماتش؟"
+},
+{
+"en": "What did you buy?",
+"ar": "اشتريت إيه؟"
+},
+{
+"en": "How many people came to the party?",
+"ar": "كام واحد جه الحفلة؟"
+}
+],
+"mistakes": [
+{
+"wrong": "What did happen?",
+"right": "What happened?",
+"why": {
+"en": "What is the subject → no did.",
+"ar": "What هي الفاعل ← من غير did."
+}
+},
+{
+"wrong": "Who did call you?",
+"right": "Who called you?",
+"why": {
+"en": "Asking about the caller (subject) → no did.",
+"ar": "بتسأل عن اللي اتصل (الفاعل) ← من غير did."
+}
+},
+{
+"wrong": "Who you called?",
+"right": "Who did you call?",
+"why": {
+"en": "Asking about the object → you need did.",
+"ar": "بتسأل عن المفعول ← محتاج did."
+}
+},
+{
+"wrong": "Who live here?",
+"right": "Who lives here?",
+"why": {
+"en": "Who is singular → lives.",
+"ar": "Who مفرد ← lives."
+}
+}
+],
+"tips": [
+{
+"en": "Test: answer the question in your head. If the answer replaces the FIRST person in the sentence (Ali called…), it’s a subject question → no do/did.",
+"ar": "اختبار: جاوب السؤال في دماغك. لو الإجابة بتحل محل أول اسم في الجملة (Ali called…) يبقى سؤال فاعل ← من غير do/did."
+},
+{
+"en": "Common subject questions to memorise: What happened? Who knows? Who wants…? What’s wrong? Which one is better? How many people work here?",
+"ar": "أسئلة فاعل شائعة احفظها: What happened? و Who knows? و Who wants…? و What’s wrong? و How many people work here?"
+},
+{
+"en": "Who in subject questions takes a singular verb even when the answer is plural: Who wants coffee? (not “Who want”).",
+"ar": "Who في سؤال الفاعل بتاخد فعل مفرد حتى لو الإجابة جمع: Who wants coffee?"
+},
+{
+"en": "Arabic doesn’t change the order much here (مين اتصل؟ / اتصلت بمين؟), so focus on the do/did rule.",
+"ar": "العربي مش بيغيّر الترتيب كتير هنا (مين اتصل؟ / اتصلت بمين؟)، فركز على قاعدة do/did."
+},
+{
+"en": "Level-up trick: take one sentence (My wife bought a cake for my son) and make 3 questions: Who bought…? What did she buy? Who did she buy it for?",
+"ar": "حيلة للمستوى الأعلى: خد جملة واحدة (My wife bought a cake for my son) واعمل 3 أسئلة: Who bought…? و What did she buy? و Who did she buy it for?"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "___ called you? — My boss.",
+"options": [
+"Who",
+"Who did",
+"Whom did"
+],
+"answer": 0,
+"explain": {
+"en": "The answer is the subject → no did.",
+"ar": "الإجابة هي الفاعل ← من غير did."
+}
+},
+{
+"type": "mcq",
+"q": "Who ___ you call? — My boss.",
+"options": [
+"did",
+"—",
+"does"
+],
+"answer": 0,
+"explain": {
+"en": "The answer is the object → did.",
+"ar": "الإجابة هي المفعول ← did."
+}
+},
+{
+"type": "mcq",
+"q": "What ___?",
+"options": [
+"did happen",
+"happened",
+"does happened"
+],
+"answer": 1,
+"explain": {
+"en": "What is the subject → What happened?",
+"ar": "What فاعل ← What happened?"
+}
+},
+{
+"type": "gap",
+"q": "Who ___ (live) in that house? (present)",
+"accepted": [
+"lives"
+],
+"explain": {
+"en": "Who + singular verb.",
+"ar": "Who + فعل مفرد."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"Who did break the window?",
+"Who broke the window?",
+"Who breaked the window?"
+],
+"answer": 1,
+"explain": {
+"en": "Subject question, past → broke.",
+"ar": "سؤال فاعل في الماضي ← broke."
+}
+},
+{
+"type": "mcq",
+"q": "What ___ your wife like? — Chocolate.",
+"options": [
+"does",
+"—",
+"is"
+],
+"answer": 0,
+"explain": {
+"en": "Object question → does.",
+"ar": "سؤال مفعول ← does."
+}
+},
+{
+"type": "gap",
+"q": "How many people ___ (come) to the meeting yesterday?",
+"accepted": [
+"came"
+],
+"explain": {
+"en": "Subject question → came (no did).",
+"ar": "سؤال فاعل ← came."
+}
+},
+{
+"type": "mcq",
+"q": "Who ___ coffee? — Me!",
+"options": [
+"want",
+"wants",
+"does want"
+],
+"answer": 1,
+"explain": {
+"en": "Who + wants.",
+"ar": "Who + wants."
+}
+},
+{
+"type": "order",
+"tokens": [
+"you",
+"did",
+"Who",
+"see"
+],
+"answer": "Who did you see",
+"explain": {
+"en": "Object question: Who + did + you + verb.",
+"ar": "سؤال مفعول: Who + did + you + الفعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"told",
+"Who",
+"that",
+"you"
+],
+"answer": "Who told you that",
+"explain": {
+"en": "Subject question: Who + verb.",
+"ar": "سؤال فاعل: Who + الفعل."
+}
+}
+]
+},
+{
+"id": "g-a2-possessive-pronouns",
+"level": "A2",
+"title": {
+"en": "Possessive pronouns (mine, yours, hers…)",
+"ar": "ضماير الملكية (mine و yours و hers…)"
+},
+"summary": {
+"en": "Say who owns something without repeating the noun: This phone is mine. Is that bag yours?",
+"ar": "تقول الحاجة بتاعة مين من غير ما تكرر الاسم: This phone is mine و Is that bag yours?"
+},
+"explain": [
+{
+"en": "Possessive adjectives come BEFORE a noun: my car, your house, her bag. Possessive pronouns stand ALONE, replacing the noun: The car is mine. The house is yours. The bag is hers.",
+"ar": "صفات الملكية بتيجي قبل اسم: my car و your house و her bag. ضماير الملكية بتيجي لوحدها بدل الاسم: The car is mine و The house is yours و The bag is hers."
+},
+{
+"en": "The forms: mine, yours, his, hers, ours, theirs. (its is almost never used alone.) No apostrophe: yours, hers, ours, theirs — never your’s or her’s.",
+"ar": "الأشكال: mine و yours و his و hers و ours و theirs. (its تقريباً مبتجيش لوحدها). ومن غير أبوستروف: yours و hers — أبداً your’s ولا her’s."
+},
+{
+"en": "Also: a friend of mine (= one of my friends), Whose is this? — It’s mine.",
+"ar": "وكمان: a friend of mine (= واحد من صحابي)، و Whose is this? — It’s mine."
+}
+],
+"table": {
+"caption": {
+"en": "Adjective + noun vs pronoun alone",
+"ar": "صفة + اسم ولا ضمير لوحده"
+},
+"head": [
+"Subject",
+"Before a noun",
+"Alone"
+],
+"rows": [
+[
+"I",
+"my phone",
+"mine"
+],
+[
+"you",
+"your phone",
+"yours"
+],
+[
+"he",
+"his phone",
+"his"
+],
+[
+"she",
+"her phone",
+"hers"
+],
+[
+"we",
+"our phone",
+"ours"
+],
+[
+"they",
+"their phone",
+"theirs"
+]
+]
+},
+"examples": [
+{
+"en": "This pen isn’t mine. Is it yours?",
+"ar": "القلم ده مش بتاعي. بتاعك؟"
+},
+{
+"en": "Their house is bigger than ours.",
+"ar": "بيتهم أكبر من بيتنا."
+},
+{
+"en": "“Whose keys are these?” “They’re hers.”",
+"ar": "«المفاتيح دي بتاعة مين؟» «بتاعتها.»"
+},
+{
+"en": "He’s a friend of mine.",
+"ar": "ده واحد صاحبي."
+},
+{
+"en": "My car is white and his is black.",
+"ar": "عربيتي بيضا وعربيته سودا."
+},
+{
+"en": "The decision is yours.",
+"ar": "القرار قرارك."
+}
+],
+"mistakes": [
+{
+"wrong": "This is mine book.",
+"right": "This is my book. / This book is mine.",
+"why": {
+"en": "Before a noun → my; alone → mine.",
+"ar": "قبل اسم ← my؛ لوحدها ← mine."
+}
+},
+{
+"wrong": "Is this your’s?",
+"right": "Is this yours?",
+"why": {
+"en": "No apostrophe in yours, hers, ours, theirs.",
+"ar": "مفيش أبوستروف في yours و hers و ours و theirs."
+}
+},
+{
+"wrong": "He is a friend of me.",
+"right": "He is a friend of mine.",
+"why": {
+"en": "a friend of + possessive pronoun.",
+"ar": "a friend of + ضمير ملكية."
+}
+},
+{
+"wrong": "Your car is new, but our is old.",
+"right": "Your car is new, but ours is old.",
+"why": {
+"en": "Alone (no noun after it) → ours.",
+"ar": "لوحدها من غير اسم ← ours."
+}
+}
+],
+"tips": [
+{
+"en": "Trick: if a noun comes next → my / your / our…; if nothing comes next → mine / yours / ours… Most of them just add -s (yours, hers, ours, theirs); mine is the odd one.",
+"ar": "حيلة: لو بعدها اسم ← my و your و our؛ لو مفيش ← mine و yours و ours. معظمهم بيزوّدوا s بس (yours و hers و ours و theirs)، و mine هي الشاذة."
+},
+{
+"en": "his is the same before a noun and alone: his car / The car is his.",
+"ar": "his زي ما هي قبل الاسم ولوحدها: his car و The car is his."
+},
+{
+"en": "Use them to avoid repeating: I forgot my umbrella. Can I borrow yours? (= your umbrella).",
+"ar": "استخدمهم عشان متكررش: I forgot my umbrella. Can I borrow yours?"
+},
+{
+"en": "Don’t confuse theirs / there’s, yours / you’re, its / it’s — they sound similar but mean different things.",
+"ar": "متخلطش بين theirs و there’s، و yours و you’re، و its و it’s — نطقهم قريب بس معناهم مختلف."
+},
+{
+"en": "Level-up trick: at home, pick up 8 things and say whose they are: This is mine, that’s my wife’s, these are my son’s… then switch to pronouns: hers, his.",
+"ar": "حيلة للمستوى الأعلى: في البيت امسك 8 حاجات وقول بتاعة مين: This is mine و that’s my wife’s… وبعدين حوّل لضماير: hers و his."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "This bag is ___. (I)",
+"options": [
+"my",
+"mine",
+"me"
+],
+"answer": 1,
+"explain": {
+"en": "Alone → mine.",
+"ar": "لوحدها ← mine."
+}
+},
+{
+"type": "mcq",
+"q": "Is this ___ phone?",
+"options": [
+"your",
+"yours",
+"you"
+],
+"answer": 0,
+"explain": {
+"en": "Before a noun → your.",
+"ar": "قبل اسم ← your."
+}
+},
+{
+"type": "gap",
+"q": "That car belongs to Mona. It’s ___.",
+"accepted": [
+"hers"
+],
+"explain": {
+"en": "she → hers.",
+"ar": "هي ← hers."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"The choice is your’s.",
+"The choice is yours.",
+"The choice is your."
+],
+"answer": 1,
+"explain": {
+"en": "yours (no apostrophe).",
+"ar": "yours من غير أبوستروف."
+}
+},
+{
+"type": "gap",
+"q": "Their garden is small, but ___ is big. (we)",
+"accepted": [
+"ours"
+],
+"explain": {
+"en": "we → ours.",
+"ar": "إحنا ← ours."
+}
+},
+{
+"type": "mcq",
+"q": "He’s a friend of ___.",
+"options": [
+"me",
+"my",
+"mine"
+],
+"answer": 2,
+"explain": {
+"en": "a friend of mine.",
+"ar": "a friend of mine."
+}
+},
+{
+"type": "gap",
+"q": "These are the children’s toys. They’re ___.",
+"accepted": [
+"theirs"
+],
+"explain": {
+"en": "they → theirs.",
+"ar": "هم ← theirs."
+}
+},
+{
+"type": "mcq",
+"q": "My phone is old. ___ is new.",
+"options": [
+"His",
+"He",
+"Him"
+],
+"answer": 0,
+"explain": {
+"en": "his alone = his phone.",
+"ar": "his لوحدها = موبايله."
+}
+},
+{
+"type": "order",
+"tokens": [
+"is",
+"This",
+"not",
+"mine",
+"pen"
+],
+"answer": "This pen is not mine",
+"explain": {
+"en": "Possessive pronoun at the end, alone.",
+"ar": "ضمير الملكية في الآخر لوحده."
+}
+},
+{
+"type": "order",
+"tokens": [
+"is",
+"Whose",
+"this",
+"coat"
+],
+"answer": "Whose coat is this",
+"explain": {
+"en": "Whose + noun + is + this.",
+"ar": "Whose + الاسم + is + this."
+}
+}
+]
+},
+{
+"id": "g-a2-too-enough",
+"level": "A2",
+"title": {
+"en": "too and enough",
+"ar": "too و enough (زيادة عن اللزوم / كفاية)"
+},
+"summary": {
+"en": "Say there is more or less than you need: It’s too hot. I’m not old enough. We don’t have enough time.",
+"ar": "تقول إن الحاجة أكتر أو أقل من اللازم: It’s too hot و I’m not old enough و We don’t have enough time."
+},
+"explain": [
+{
+"en": "too + adjective / adverb = more than is good or possible: This coffee is too hot (I can’t drink it). He drives too fast.",
+"ar": "too + صفة أو ظرف = أكتر من اللازم أو من الممكن: This coffee is too hot (مقدرش أشربها) و He drives too fast."
+},
+{
+"en": "enough comes AFTER adjectives and adverbs (old enough, fast enough) but BEFORE nouns (enough money, enough chairs). not … enough = less than needed.",
+"ar": "enough بتيجي بعد الصفة والظرف (old enough و fast enough) لكن قبل الاسم (enough money و enough chairs). و not … enough = أقل من المطلوب."
+},
+{
+"en": "Both can take to + verb or for + person: It’s too late to go out. He’s not tall enough to play basketball. This box is too heavy for me.",
+"ar": "الاتنين ممكن ياخدوا to + فعل أو for + شخص: It’s too late to go out و He’s not tall enough to play و This box is too heavy for me."
+}
+],
+"table": {
+"caption": {
+"en": "Positions",
+"ar": "المكان"
+},
+"head": [
+"Pattern",
+"Example"
+],
+"rows": [
+[
+"too + adjective",
+"too expensive, too small"
+],
+[
+"too much + uncountable / too many + plural",
+"too much sugar, too many cars"
+],
+[
+"adjective + enough",
+"big enough, warm enough"
+],
+[
+"enough + noun",
+"enough time, enough eggs"
+],
+[
+"not + adjective + enough",
+"not old enough"
+],
+[
+"… + to + verb / for + person",
+"too hot to drink · big enough for us"
+]
+]
+},
+"examples": [
+{
+"en": "This flat is too small for our family.",
+"ar": "الشقة دي صغيرة على عيلتنا."
+},
+{
+"en": "I’m too tired to cook tonight.",
+"ar": "أنا تعبان جداً ومش قادر أطبخ الليلة."
+},
+{
+"en": "Is the room warm enough?",
+"ar": "الأوضة دافية كفاية؟"
+},
+{
+"en": "We don’t have enough chairs.",
+"ar": "معندناش كراسي كفاية."
+},
+{
+"en": "My son isn’t old enough to drive.",
+"ar": "ابني لسه صغير على السواقة."
+},
+{
+"en": "There are too many people here.",
+"ar": "فيه ناس كتير أوي هنا."
+}
+],
+"mistakes": [
+{
+"wrong": "He is enough old.",
+"right": "He is old enough.",
+"why": {
+"en": "enough goes AFTER the adjective.",
+"ar": "enough بعد الصفة."
+}
+},
+{
+"wrong": "We have time enough.",
+"right": "We have enough time.",
+"why": {
+"en": "enough goes BEFORE the noun.",
+"ar": "enough قبل الاسم."
+}
+},
+{
+"wrong": "It’s too much hot.",
+"right": "It’s too hot.",
+"why": {
+"en": "too + adjective (no much).",
+"ar": "too + الصفة من غير much."
+}
+},
+{
+"wrong": "This tea is too hot that I can’t drink it.",
+"right": "This tea is too hot to drink.",
+"why": {
+"en": "too + adjective + to + verb.",
+"ar": "too + الصفة + to + الفعل."
+}
+}
+],
+"tips": [
+{
+"en": "too is NEGATIVE (a problem). very is neutral: It’s very hot (just a fact). It’s too hot (so I can’t go out).",
+"ar": "too معناها سلبي (فيه مشكلة). و very محايدة: It’s very hot (معلومة) لكن It’s too hot (يعني مش هقدر أخرج)."
+},
+{
+"en": "Position trick: enough sits AFTER describing words but BEFORE things. Adjectives → after; nouns → before.",
+"ar": "حيلة المكان: enough بعد الكلمة اللي بتوصف، وقبل الحاجة نفسها. صفة ← بعدها؛ اسم ← قبله."
+},
+{
+"en": "too much / too many follow the usual rule: too much money (uncountable), too many emails (countable).",
+"ar": "too much و too many زي القاعدة العادية: too much money (ميتعدش) و too many emails (بيتعد)."
+},
+{
+"en": "Polite refusal: “It’s a bit too expensive for us” is softer than “It’s expensive”.",
+"ar": "رفض بأدب: It’s a bit too expensive for us أرق من It’s expensive."
+},
+{
+"en": "Level-up trick: describe your flat search: 3 flats that were too … and 3 things that weren’t … enough.",
+"ar": "حيلة للمستوى الأعلى: اوصف تدوير الشقق: 3 شقق كانت too … و3 حاجات مكانتش … enough."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "This coffee is ___ hot to drink.",
+"options": [
+"too",
+"enough",
+"very much"
+],
+"answer": 0,
+"explain": {
+"en": "More than possible → too.",
+"ar": "أكتر من الممكن ← too."
+}
+},
+{
+"type": "mcq",
+"q": "He isn’t ___ to drive.",
+"options": [
+"enough old",
+"old enough",
+"too old"
+],
+"answer": 1,
+"explain": {
+"en": "adjective + enough.",
+"ar": "صفة + enough."
+}
+},
+{
+"type": "mcq",
+"q": "We don’t have ___.",
+"options": [
+"money enough",
+"enough money",
+"too money"
+],
+"answer": 1,
+"explain": {
+"en": "enough + noun.",
+"ar": "enough + اسم."
+}
+},
+{
+"type": "gap",
+"q": "There are too ___ cars in the city. (countable)",
+"accepted": [
+"many"
+],
+"explain": {
+"en": "too many + plural.",
+"ar": "too many + جمع."
+}
+},
+{
+"type": "gap",
+"q": "I put too ___ salt in the soup. (uncountable)",
+"accepted": [
+"much"
+],
+"explain": {
+"en": "too much + uncountable.",
+"ar": "too much + غير معدود."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"It’s too much expensive.",
+"It’s too expensive.",
+"It’s expensive enough too."
+],
+"answer": 1,
+"explain": {
+"en": "too + adjective.",
+"ar": "too + الصفة."
+}
+},
+{
+"type": "mcq",
+"q": "The room is big ___ for three beds.",
+"options": [
+"too",
+"enough",
+"very"
+],
+"answer": 1,
+"explain": {
+"en": "adjective + enough.",
+"ar": "صفة + enough."
+}
+},
+{
+"type": "mcq",
+"q": "I’m ___ tired to go out tonight.",
+"options": [
+"too",
+"enough",
+"so much"
+],
+"answer": 0,
+"explain": {
+"en": "too + adjective + to + verb.",
+"ar": "too + صفة + to + فعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"is",
+"This box",
+"heavy",
+"too",
+"for me"
+],
+"answer": "This box is too heavy for me",
+"explain": {
+"en": "too + adjective + for + person.",
+"ar": "too + صفة + for + شخص."
+}
+},
+{
+"type": "order",
+"tokens": [
+"enough",
+"We",
+"have",
+"don't",
+"chairs"
+],
+"answer": "We don't have enough chairs",
+"explain": {
+"en": "enough before the noun.",
+"ar": "enough قبل الاسم."
+}
+}
+]
+},
+{
+"id": "g-a2-first-conditional",
+"level": "A2",
+"title": {
+"en": "First conditional (If it rains, we’ll stay home)",
+"ar": "الحالة الشرطية الأولى (if + مضارع، will)"
+},
+"summary": {
+"en": "Talk about real possibilities in the future and their results.",
+"ar": "تتكلم عن احتمالات حقيقية في المستقبل ونتايجها."
+},
+"explain": [
+{
+"en": "Form: If + present simple, will + verb. If it rains, we’ll stay at home. You can swap the halves: We’ll stay at home if it rains. (Comma only when if comes first.)",
+"ar": "التكوين: If + مضارع بسيط، will + الفعل. If it rains, we’ll stay at home. وممكن تبدّل النصين: We’ll stay at home if it rains. (الفصلة بس لما if تيجي الأول)."
+},
+{
+"en": "Use it for something that is really possible: If you study, you’ll pass. If I finish early, I’ll call you.",
+"ar": "بنستخدمها لحاجة ممكن تحصل فعلاً: If you study, you’ll pass و If I finish early, I’ll call you."
+},
+{
+"en": "Important: NO will after if, even though the meaning is future. If I see him tomorrow (not “If I will see him”), I’ll tell him. Same with when, as soon as, before, after, until: I’ll call you when I arrive.",
+"ar": "مهم: مفيش will بعد if حتى لو المعنى مستقبل. If I see him tomorrow مش If I will see him. ونفس الكلام مع when و as soon as و before و after و until: I’ll call you when I arrive."
+}
+],
+"table": {
+"caption": {
+"en": "Patterns",
+"ar": "الأنماط"
+},
+"head": [
+"if-part (present)",
+"result (will / imperative / can)"
+],
+"rows": [
+[
+"If it rains,",
+"we’ll stay home."
+],
+[
+"If you’re tired,",
+"go to bed. (imperative)"
+],
+[
+"If you finish early,",
+"you can leave."
+],
+[
+"If she doesn’t call,",
+"I won’t wait."
+],
+[
+"unless = if not",
+"Unless you hurry, you’ll miss the bus."
+],
+[
+"when (sure to happen)",
+"When I get home, I’ll call you."
+]
+]
+},
+"examples": [
+{
+"en": "If you need help, I’ll be in my office.",
+"ar": "لو احتجت مساعدة، هكون في مكتبي."
+},
+{
+"en": "If the client approves, we’ll start next week.",
+"ar": "لو العميل وافق، هنبدأ الأسبوع الجاي."
+},
+{
+"en": "If it’s sunny on Friday, we’ll go to the beach.",
+"ar": "لو الجو حلو يوم الجمعة، هنروح البحر."
+},
+{
+"en": "You’ll feel better if you sleep early.",
+"ar": "هتحس أحسن لو نمت بدري."
+},
+{
+"en": "If you don’t hurry, you’ll be late.",
+"ar": "لو مستعجلتش، هتتأخر."
+},
+{
+"en": "I’ll text you when I arrive.",
+"ar": "هبعتلك رسالة لما أوصل."
+}
+],
+"mistakes": [
+{
+"wrong": "If it will rain, we will stay home.",
+"right": "If it rains, we will stay home.",
+"why": {
+"en": "No will in the if-part.",
+"ar": "مفيش will في جزء if."
+}
+},
+{
+"wrong": "If you will study, you pass.",
+"right": "If you study, you will pass.",
+"why": {
+"en": "Present in the if-part, will in the result.",
+"ar": "مضارع في جزء if، و will في النتيجة."
+}
+},
+{
+"wrong": "I’ll call you when I will arrive.",
+"right": "I’ll call you when I arrive.",
+"why": {
+"en": "when + present for the future.",
+"ar": "when + مضارع للمستقبل."
+}
+},
+{
+"wrong": "Unless you don’t hurry, you’ll miss it.",
+"right": "Unless you hurry, you’ll miss it.",
+"why": {
+"en": "unless already means if not.",
+"ar": "unless معناها if not خلاص."
+}
+}
+],
+"tips": [
+{
+"en": "Arabic “لو” covers many types. In English, if the situation is real and possible, use: if + present, will.",
+"ar": "«لو» في العربي بتغطي أنواع كتير. في الإنجليزي لو الموقف حقيقي وممكن: if + مضارع، will."
+},
+{
+"en": "The no-will rule also works after when, as soon as, before, after, until — this is one of the most common mistakes, even at B2.",
+"ar": "قاعدة «مفيش will» شغالة كمان بعد when و as soon as و before و after و until — دي من أشهر الأخطاء حتى في B2."
+},
+{
+"en": "if vs when: if = maybe (If I see Ali…), when = sure (When I see Ali tomorrow… — you know you will).",
+"ar": "if ولا when: if = يمكن، و when = أكيد هيحصل."
+},
+{
+"en": "Business use: “If you confirm by Thursday, we’ll deliver on Sunday.” Clear, polite, very common in emails.",
+"ar": "في الشغل: If you confirm by Thursday, we’ll deliver on Sunday. واضحة ومؤدبة وشائعة في الإيميلات."
+},
+{
+"en": "Level-up trick: make a ‘chain’: If I wake up early, I’ll go to the gym. If I go to the gym, I’ll feel great. If I feel great, I’ll…",
+"ar": "حيلة للمستوى الأعلى: اعمل سلسلة: If I wake up early, I’ll go to the gym. If I go to the gym, I’ll feel great. If I feel great, I’ll…"
+}
+],
+"exercises": [
+{
+"type": "gap",
+"q": "If it ___ (rain) tomorrow, we’ll stay at home.",
+"accepted": [
+"rains"
+],
+"explain": {
+"en": "if + present simple.",
+"ar": "if + مضارع بسيط."
+}
+},
+{
+"type": "gap",
+"q": "If you study hard, you ___ (pass). (will, short form OK)",
+"accepted": [
+"will pass",
+"'ll pass"
+],
+"explain": {
+"en": "Result → will + verb.",
+"ar": "النتيجة ← will + الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"If I will see him, I’ll tell him.",
+"If I see him, I’ll tell him.",
+"If I see him, I tell him tomorrow."
+],
+"answer": 1,
+"explain": {
+"en": "if + present, will.",
+"ar": "if + مضارع، will."
+}
+},
+{
+"type": "mcq",
+"q": "I’ll call you when I ___.",
+"options": [
+"arrive",
+"will arrive",
+"arrived"
+],
+"answer": 0,
+"explain": {
+"en": "when + present for the future.",
+"ar": "when + مضارع للمستقبل."
+}
+},
+{
+"type": "mcq",
+"q": "___ you hurry, you’ll miss the bus.",
+"options": [
+"If",
+"Unless",
+"When"
+],
+"answer": 1,
+"explain": {
+"en": "unless = if not.",
+"ar": "unless = لو مش."
+}
+},
+{
+"type": "gap",
+"q": "If she ___ (not / call), I won’t wait. (short form)",
+"accepted": [
+"doesn't call"
+],
+"explain": {
+"en": "Negative present: doesn’t + verb.",
+"ar": "نفي المضارع: doesn’t + الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "If you’re tired, ___ to bed.",
+"options": [
+"go",
+"will go",
+"went"
+],
+"answer": 0,
+"explain": {
+"en": "Imperative in the result is fine.",
+"ar": "الأمر في النتيجة مسموح."
+}
+},
+{
+"type": "mcq",
+"q": "We ___ to the beach if it’s sunny.",
+"options": [
+"go",
+"will go",
+"would went"
+],
+"answer": 1,
+"explain": {
+"en": "Result → will.",
+"ar": "النتيجة ← will."
+}
+},
+{
+"type": "order",
+"tokens": [
+"you",
+"If",
+"need",
+"help",
+"call me"
+],
+"answer": "If you need help call me",
+"explain": {
+"en": "If + present, imperative.",
+"ar": "If + مضارع، أمر."
+}
+},
+{
+"type": "order",
+"tokens": [
+"I'll",
+"when",
+"text you",
+"I",
+"arrive"
+],
+"answer": "I'll text you when I arrive",
+"explain": {
+"en": "will + … + when + present.",
+"ar": "will + … + when + مضارع."
+}
+}
+]
+},
+{
+"id": "g-a2-purpose",
+"level": "A2",
+"title": {
+"en": "Infinitive of purpose (to + verb = عشان)",
+"ar": "to للغرض (عشان)"
+},
+"summary": {
+"en": "Say why you do something: I went to the bank to get money. I’m learning English to get a better job.",
+"ar": "تقول بتعمل الحاجة ليه: I went to the bank to get money و I’m learning English to get a better job."
+},
+"explain": [
+{
+"en": "Use to + verb to give the purpose (the reason why): I called him to say thank you. She saves money to buy a car.",
+"ar": "استخدم to + الفعل عشان توضح الغرض (ليه): I called him to say thank you و She saves money to buy a car."
+},
+{
+"en": "Answer Why…? with to + verb: Why did you go to the supermarket? — To buy milk.",
+"ar": "جاوب على Why…? بـ to + الفعل: Why did you go to the supermarket? — To buy milk."
+},
+{
+"en": "Negative purpose: so as not to / in order not to (formal), or so that … won’t: I left early so as not to miss the train. for + NOUN (not verb): I went out for a walk / for coffee.",
+"ar": "الغرض بالنفي: so as not to أو in order not to (رسمي)، أو so that … won’t: I left early so as not to miss the train. و for + اسم (مش فعل): I went out for a walk."
+}
+],
+"table": {
+"caption": {
+"en": "Ways to give a purpose",
+"ar": "طرق تقول بيها الغرض"
+},
+"head": [
+"Pattern",
+"Example"
+],
+"rows": [
+[
+"to + verb",
+"I went to Cairo to visit my parents."
+],
+[
+"in order to + verb (formal)",
+"We met in order to discuss the budget."
+],
+[
+"so as not to + verb",
+"Speak quietly so as not to wake the baby."
+],
+[
+"for + noun",
+"I went to the shop for some bread."
+],
+[
+"so that + subject + can / will",
+"I’ll send it now so that you can check it."
+]
+]
+},
+"examples": [
+{
+"en": "I’m learning English to get a better job.",
+"ar": "بتعلم إنجليزي عشان أجيب شغل أحسن."
+},
+{
+"en": "She went to the pharmacy to buy medicine.",
+"ar": "راحت الصيدلية تشتري دوا."
+},
+{
+"en": "We moved to Jeddah to be near the sea.",
+"ar": "نقلنا جدة عشان نبقى قريبين من البحر."
+},
+{
+"en": "I’m calling to confirm the meeting.",
+"ar": "بتصل عشان أأكد الاجتماع."
+},
+{
+"en": "Let’s go out for dinner.",
+"ar": "يلا نخرج نتعشى بره."
+},
+{
+"en": "I wrote it down so as not to forget.",
+"ar": "كتبته عشان منساش."
+}
+],
+"mistakes": [
+{
+"wrong": "I went to the bank for get money.",
+"right": "I went to the bank to get money.",
+"why": {
+"en": "Purpose + verb → to, not for.",
+"ar": "الغرض + فعل ← to مش for."
+}
+},
+{
+"wrong": "I came here for to study.",
+"right": "I came here to study.",
+"why": {
+"en": "No for before to.",
+"ar": "مفيش for قبل to."
+}
+},
+{
+"wrong": "I study English for that I get a job.",
+"right": "I study English to get a job. / so that I can get a job.",
+"why": {
+"en": "Use to + verb or so that.",
+"ar": "استخدم to + الفعل أو so that."
+}
+},
+{
+"wrong": "I went out to a walk.",
+"right": "I went out for a walk.",
+"why": {
+"en": "Noun → for.",
+"ar": "اسم ← for."
+}
+}
+],
+"tips": [
+{
+"en": "Arabic «عشان» + verb = to + verb. «عشان» + noun = for + noun. That one rule fixes most mistakes.",
+"ar": "«عشان» + فعل = to + فعل. و «عشان» + اسم = for + اسم. القاعدة دي بتصلح أغلب الأخطاء."
+},
+{
+"en": "in order to is the same as to but more formal — good for reports and emails: We changed the supplier in order to reduce costs.",
+"ar": "in order to زي to بس أرسمي — حلوة في التقارير والإيميلات."
+},
+{
+"en": "Short answer to Why? is very natural: “Why are you saving?” “To buy a flat.”",
+"ar": "الإجابة القصيرة على Why? طبيعية جداً: «To buy a flat»."
+},
+{
+"en": "used for + -ing describes what a thing is for: A knife is used for cutting. (A different pattern — about function, not a person’s purpose.)",
+"ar": "used for + ing بتوصف الحاجة بتستخدم في إيه: A knife is used for cutting. (نمط تاني — عن وظيفة الحاجة)."
+},
+{
+"en": "Level-up trick: list 5 places you went this week and why: I went to the gym to…, to the office to…",
+"ar": "حيلة للمستوى الأعلى: اكتب 5 أماكن رحتها الأسبوع ده وليه: I went to the gym to… و to the office to…"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "I went to the bank ___ money.",
+"options": [
+"for get",
+"to get",
+"for getting to"
+],
+"answer": 1,
+"explain": {
+"en": "Purpose + verb → to + verb.",
+"ar": "غرض + فعل ← to + الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "Why did you call? — ___ say thank you.",
+"options": [
+"For",
+"To",
+"For to"
+],
+"answer": 1,
+"explain": {
+"en": "Purpose → To + verb.",
+"ar": "الغرض ← To + الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "Let’s go out ___ a coffee.",
+"options": [
+"to",
+"for",
+"for to"
+],
+"answer": 1,
+"explain": {
+"en": "Noun → for.",
+"ar": "اسم ← for."
+}
+},
+{
+"type": "gap",
+"q": "She’s saving money ___ buy a car.",
+"accepted": [
+"to",
+"in order to"
+],
+"explain": {
+"en": "to + verb.",
+"ar": "to + الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I came here for study.",
+"I came here to study.",
+"I came here for to study."
+],
+"answer": 1,
+"explain": {
+"en": "to + verb.",
+"ar": "to + الفعل."
+}
+},
+{
+"type": "gap",
+"q": "Speak quietly so as ___ to wake the baby.",
+"accepted": [
+"not"
+],
+"explain": {
+"en": "so as not to = in order not to.",
+"ar": "so as not to = عشان مـ."
+}
+},
+{
+"type": "mcq",
+"q": "We met ___ to discuss the budget. (formal)",
+"options": [
+"in order",
+"so",
+"for"
+],
+"answer": 0,
+"explain": {
+"en": "in order to (formal).",
+"ar": "in order to (رسمي)."
+}
+},
+{
+"type": "mcq",
+"q": "I’ll send it now so ___ you can check it.",
+"options": [
+"that",
+"to",
+"for"
+],
+"answer": 0,
+"explain": {
+"en": "so that + subject + can.",
+"ar": "so that + الفاعل + can."
+}
+},
+{
+"type": "order",
+"tokens": [
+"to",
+"I'm",
+"English",
+"learning",
+"get",
+"a better job"
+],
+"answer": "I'm learning English to get a better job",
+"explain": {
+"en": "Action + to + purpose.",
+"ar": "الفعل + to + الغرض."
+}
+},
+{
+"type": "order",
+"tokens": [
+"went",
+"We",
+"the pharmacy",
+"to buy",
+"to",
+"medicine"
+],
+"answer": "We went to the pharmacy to buy medicine",
+"explain": {
+"en": "Place + to + verb.",
+"ar": "المكان + to + الفعل."
+}
+}
+]
+},
+{
+"id": "g-a2-used-to",
+"level": "A2",
+"title": {
+"en": "used to (I used to live in Egypt)",
+"ar": "used to (كنت بـ… زمان)"
+},
+"summary": {
+"en": "Talk about past habits and situations that are not true now.",
+"ar": "تتكلم عن عادات وأوضاع في الماضي مبقتش موجودة دلوقتي."
+},
+"explain": [
+{
+"en": "used to + verb = something was true or happened regularly in the past, but not now: I used to live in Cairo (now I live in Jeddah). She used to smoke (she stopped).",
+"ar": "used to + الفعل = حاجة كانت بتحصل أو كانت صح زمان ودلوقتي لأ: I used to live in Cairo (دلوقتي في جدة) و She used to smoke (بطلت)."
+},
+{
+"en": "Negative and question use did + use to (no d): I didn’t use to like coffee. Did you use to play football?",
+"ar": "النفي والسؤال بـ did + use to (من غير d): I didn’t use to like coffee و Did you use to play football?"
+},
+{
+"en": "Don’t mix with be used to + -ing (= be accustomed to): I’m used to the heat now. I’m used to working late. Different meaning and form!",
+"ar": "متخلطش مع be used to + ing (= متعود على): I’m used to the heat now و I’m used to working late. معنى وشكل مختلفين!"
+}
+],
+"table": {
+"caption": {
+"en": "Forms",
+"ar": "الأشكال"
+},
+"head": [
+"",
+"Example"
+],
+"rows": [
+[
+"✔",
+"I used to play football every day."
+],
+[
+"✘",
+"I didn’t use to drink coffee."
+],
+[
+"?",
+"Did you use to live in Egypt?"
+],
+[
+"Short answers",
+"Yes, I did. / No, I didn’t."
+],
+[
+"be used to + -ing (متعود)",
+"I’m used to driving in Jeddah now."
+]
+]
+},
+"examples": [
+{
+"en": "I used to work as a site engineer.",
+"ar": "كنت بشتغل مهندس موقع زمان."
+},
+{
+"en": "We used to live near my parents.",
+"ar": "كنا ساكنين جنب أهلي."
+},
+{
+"en": "My son used to be afraid of the dark.",
+"ar": "ابني كان بيخاف من الضلمة."
+},
+{
+"en": "I didn’t use to like vegetables.",
+"ar": "مكنتش بحب الخضار زمان."
+},
+{
+"en": "Did you use to play football at school?",
+"ar": "كنت بتلعب كورة في المدرسة؟"
+},
+{
+"en": "I’m used to the hot weather now.",
+"ar": "اتعودت على الجو الحر دلوقتي."
+}
+],
+"mistakes": [
+{
+"wrong": "I use to live in Cairo.",
+"right": "I used to live in Cairo.",
+"why": {
+"en": "Positive past → used to.",
+"ar": "الماضي المثبت ← used to."
+}
+},
+{
+"wrong": "Did you used to smoke?",
+"right": "Did you use to smoke?",
+"why": {
+"en": "After did → use to (no d).",
+"ar": "بعد did ← use to من غير d."
+}
+},
+{
+"wrong": "I used to living here.",
+"right": "I used to live here.",
+"why": {
+"en": "used to + base verb.",
+"ar": "used to + الفعل في أصله."
+}
+},
+{
+"wrong": "I am used to get up early.",
+"right": "I am used to getting up early.",
+"why": {
+"en": "be used to + -ing.",
+"ar": "be used to + ing."
+}
+}
+],
+"tips": [
+{
+"en": "Arabic «كنت بـ…» for an old habit = used to: كنت بلعب كورة كل يوم = I used to play football every day.",
+"ar": "«كنت بـ…» لعادة قديمة = used to: كنت بلعب كورة كل يوم = I used to play football every day."
+},
+{
+"en": "Pronunciation: used to sounds like /ˈjuːstə/ (“yoosta”) — the d disappears in speech, but write it!",
+"ar": "النطق: used to بتتسمع «يوستا» — الـ d بتختفي في الكلام، بس اكتبها!"
+},
+{
+"en": "For ONE past event, use the past simple, not used to: I went to London in 2019 (not “I used to go to London in 2019”).",
+"ar": "لحدث واحد في الماضي استخدم الماضي البسيط مش used to: I went to London in 2019."
+},
+{
+"en": "Three different ideas: used to do (habit then, not now) · be used to doing (accustomed now) · get used to doing (becoming accustomed): I’m getting used to the new office.",
+"ar": "تلات أفكار مختلفة: used to do (عادة زمان) · be used to doing (متعود دلوقتي) · get used to doing (بتتعود): I’m getting used to the new office."
+},
+{
+"en": "Level-up trick: compare your life 10 years ago and now in 6 sentences: I used to… but now I…",
+"ar": "حيلة للمستوى الأعلى: قارن حياتك من 10 سنين ودلوقتي في 6 جمل: I used to… but now I…"
+}
+],
+"exercises": [
+{
+"type": "gap",
+"q": "I ___ to live in Alexandria. Now I live in Jeddah.",
+"accepted": [
+"used"
+],
+"explain": {
+"en": "Past habit/situation → used to.",
+"ar": "عادة / وضع قديم ← used to."
+}
+},
+{
+"type": "mcq",
+"q": "Did you ___ to play football?",
+"options": [
+"used",
+"use",
+"using"
+],
+"answer": 1,
+"explain": {
+"en": "After did → use to.",
+"ar": "بعد did ← use to."
+}
+},
+{
+"type": "gap",
+"q": "I didn’t ___ to like coffee, but now I love it.",
+"accepted": [
+"use"
+],
+"explain": {
+"en": "didn’t + use to.",
+"ar": "didn’t + use to."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"She use to smoke.",
+"She used to smoke.",
+"She used to smoking."
+],
+"answer": 1,
+"explain": {
+"en": "used to + base verb.",
+"ar": "used to + الفعل في أصله."
+}
+},
+{
+"type": "mcq",
+"q": "I’m used to ___ in traffic now.",
+"options": [
+"drive",
+"driving",
+"drove"
+],
+"answer": 1,
+"explain": {
+"en": "be used to + -ing.",
+"ar": "be used to + ing."
+}
+},
+{
+"type": "mcq",
+"q": "In 2019 I ___ to London for a conference. (one event)",
+"options": [
+"used to go",
+"went",
+"use to go"
+],
+"answer": 1,
+"explain": {
+"en": "One past event → past simple.",
+"ar": "حدث واحد ← ماضي بسيط."
+}
+},
+{
+"type": "gap",
+"q": "“Did you use to have long hair?” “Yes, I ___.”",
+"accepted": [
+"did"
+],
+"explain": {
+"en": "Short answer: Yes, I did.",
+"ar": "الإجابة القصيرة: Yes, I did."
+}
+},
+{
+"type": "mcq",
+"q": "My son ___ be afraid of the dark, but now he isn’t.",
+"options": [
+"used to",
+"is used to",
+"uses to"
+],
+"answer": 0,
+"explain": {
+"en": "Past situation, not now → used to.",
+"ar": "وضع قديم ← used to."
+}
+},
+{
+"type": "order",
+"tokens": [
+"used to",
+"We",
+"near the sea",
+"live"
+],
+"answer": "We used to live near the sea",
+"explain": {
+"en": "subject + used to + verb.",
+"ar": "الفاعل + used to + الفعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"getting",
+"I'm",
+"used to",
+"the new office"
+],
+"answer": "I'm getting used to the new office",
+"explain": {
+"en": "get used to = becoming accustomed.",
+"ar": "get used to = بتتعود."
+}
+}
+]
+},
+{
+"id": "g-a2-relative-clauses",
+"level": "A2",
+"title": {
+"en": "Relative clauses: who, which, that, where",
+"ar": "الجمل الموصولة: who و which و that و where (اللي)"
+},
+"summary": {
+"en": "Join sentences and say which person or thing you mean: the man who called, the car that I bought.",
+"ar": "توصّل الجمل وتحدد تقصد مين أو أنهي حاجة: the man who called و the car that I bought."
+},
+"explain": [
+{
+"en": "who for people, which for things and animals, that for both (very common in speech): the engineer who works with me; the phone which / that I bought.",
+"ar": "who للناس، و which للحاجات والحيوانات، و that للاتنين (شائعة جداً في الكلام): the engineer who works with me و the phone which / that I bought."
+},
+{
+"en": "where for places, whose for possession: the city where I was born; the man whose car was stolen.",
+"ar": "where للأماكن، و whose للملكية: the city where I was born و the man whose car was stolen."
+},
+{
+"en": "Don’t repeat the pronoun: The book that I read it ✗ → The book that I read ✓. When who / which / that is the OBJECT, you can leave it out: the film (that) we watched.",
+"ar": "متكررش الضمير: The book that I read it غلط ← الصح The book that I read. ولما who / which / that تكون مفعول ممكن تشيلها: the film (that) we watched."
+}
+],
+"table": {
+"caption": {
+"en": "Which word?",
+"ar": "أنهي كلمة؟"
+},
+"head": [
+"Word",
+"For",
+"Example"
+],
+"rows": [
+[
+"who",
+"people",
+"The man who called is my boss."
+],
+[
+"which",
+"things, animals",
+"The car which I bought is white."
+],
+[
+"that",
+"people or things",
+"The house that we rented is big."
+],
+[
+"where",
+"places",
+"This is the hospital where my son was born."
+],
+[
+"whose",
+"possession",
+"She’s the teacher whose class I take."
+],
+[
+"(nothing)",
+"object — can be left out",
+"The film (that) we saw was great."
+]
+]
+},
+"examples": [
+{
+"en": "The engineer who manages the project is from Egypt.",
+"ar": "المهندس اللي بيدير المشروع مصري."
+},
+{
+"en": "This is the restaurant where we had our first date.",
+"ar": "ده المطعم اللي اتقابلنا فيه أول مرة."
+},
+{
+"en": "I lost the keys that you gave me.",
+"ar": "ضيعت المفاتيح اللي إنت ادتهالي."
+},
+{
+"en": "Do you know anyone who speaks Japanese?",
+"ar": "تعرف حد بيتكلم ياباني؟"
+},
+{
+"en": "The flat we saw yesterday was too small.",
+"ar": "الشقة اللي شفناها امبارح كانت صغيرة أوي."
+},
+{
+"en": "He’s the colleague whose wife is a doctor.",
+"ar": "ده الزميل اللي مراته دكتورة."
+}
+],
+"mistakes": [
+{
+"wrong": "The man which called you is here.",
+"right": "The man who called you is here.",
+"why": {
+"en": "People → who (or that).",
+"ar": "الناس ← who (أو that)."
+}
+},
+{
+"wrong": "The book that I bought it is good.",
+"right": "The book that I bought is good.",
+"why": {
+"en": "Don’t repeat the object with it / him / her.",
+"ar": "متكررش المفعول بـ it أو him أو her."
+}
+},
+{
+"wrong": "The city which I live is big.",
+"right": "The city where I live is big. / …which I live in…",
+"why": {
+"en": "Place → where (or which … in).",
+"ar": "مكان ← where (أو which … in)."
+}
+},
+{
+"wrong": "The woman who her son is a doctor…",
+"right": "The woman whose son is a doctor…",
+"why": {
+"en": "Possession → whose.",
+"ar": "الملكية ← whose."
+}
+}
+],
+"tips": [
+{
+"en": "Arabic «اللي» = who / which / that. Arabic often adds a pronoun at the end (اللي اشتريتها); English never does: the car that I bought.",
+"ar": "«اللي» = who / which / that. العربي بيزوّد ضمير في الآخر (اللي اشتريتها)، الإنجليزي لأ: the car that I bought."
+},
+{
+"en": "When in doubt in speech, that works for people and things in most sentences.",
+"ar": "لو مش متأكد في الكلام، that بتنفع للناس والحاجات في أغلب الجمل."
+},
+{
+"en": "Leave it out test: if a new subject follows (the film WE saw), you can drop that. If a verb follows (the man WHO CALLED), you can’t.",
+"ar": "اختبار الحذف: لو بعدها فاعل جديد (the film WE saw) تقدر تشيل that. لو بعدها فعل (the man WHO CALLED) متقدرش."
+},
+{
+"en": "Very useful for definitions: A plumber is a person who fixes pipes. A fridge is a machine that keeps food cold.",
+"ar": "مفيدة جداً للتعريفات: A plumber is a person who fixes pipes و A fridge is a machine that keeps food cold."
+},
+{
+"en": "Level-up trick: describe 5 people at work and 5 things at home with who / which / that, without saying their names.",
+"ar": "حيلة للمستوى الأعلى: اوصف 5 أشخاص في الشغل و5 حاجات في البيت بـ who و which و that من غير ما تقول أساميهم."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "The woman ___ lives next door is a nurse.",
+"options": [
+"which",
+"who",
+"where"
+],
+"answer": 1,
+"explain": {
+"en": "Person → who.",
+"ar": "شخص ← who."
+}
+},
+{
+"type": "mcq",
+"q": "The phone ___ I bought is great.",
+"options": [
+"who",
+"that",
+"where"
+],
+"answer": 1,
+"explain": {
+"en": "Thing → that / which.",
+"ar": "حاجة ← that / which."
+}
+},
+{
+"type": "gap",
+"q": "This is the hotel ___ we stayed last year.",
+"accepted": [
+"where"
+],
+"explain": {
+"en": "Place → where.",
+"ar": "مكان ← where."
+}
+},
+{
+"type": "mcq",
+"q": "He’s the man ___ car was stolen.",
+"options": [
+"who",
+"whose",
+"which"
+],
+"answer": 1,
+"explain": {
+"en": "Possession → whose.",
+"ar": "ملكية ← whose."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"The cake that I made it is delicious.",
+"The cake that I made is delicious.",
+"The cake who I made is delicious."
+],
+"answer": 1,
+"explain": {
+"en": "No extra it.",
+"ar": "من غير it زيادة."
+}
+},
+{
+"type": "gap",
+"q": "A dentist is a doctor ___ looks after your teeth.",
+"accepted": [
+"who",
+"that"
+],
+"explain": {
+"en": "Person → who / that.",
+"ar": "شخص ← who / that."
+}
+},
+{
+"type": "mcq",
+"q": "The film ___ we watched was boring. (can be left out)",
+"options": [
+"—",
+"who",
+"where"
+],
+"answer": 0,
+"explain": {
+"en": "Object relative pronoun can be left out.",
+"ar": "ضمير المفعول ممكن يتشال."
+}
+},
+{
+"type": "gap",
+"q": "I have a friend ___ speaks five languages.",
+"accepted": [
+"who",
+"that"
+],
+"explain": {
+"en": "Person + verb → who / that.",
+"ar": "شخص + فعل ← who / that."
+}
+},
+{
+"type": "order",
+"tokens": [
+"who",
+"The engineer",
+"called",
+"is",
+"my colleague"
+],
+"answer": "The engineer who called is my colleague",
+"explain": {
+"en": "noun + who + verb + … + main verb.",
+"ar": "الاسم + who + الفعل + … + الفعل الأساسي."
+}
+},
+{
+"type": "order",
+"tokens": [
+"that",
+"This is",
+"the car",
+"I",
+"bought"
+],
+"answer": "This is the car that I bought",
+"explain": {
+"en": "noun + that + subject + verb.",
+"ar": "الاسم + that + الفاعل + الفعل."
+}
+}
+]
+},
+{
+"id": "g-a2-prepositions-movement",
+"level": "A2",
+"title": {
+"en": "Prepositions of movement (into, out of, across, through…)",
+"ar": "حروف الجر للحركة (into و out of و across و through…)"
+},
+"summary": {
+"en": "Say how something moves: go into the shop, walk across the road, drive through the tunnel.",
+"ar": "تقول الحاجة بتتحرك إزاي: go into the shop و walk across the road و drive through the tunnel."
+},
+"explain": [
+{
+"en": "into / out of = entering / leaving a space: She walked into the room. Get out of the car. onto / off = moving to / from a surface: Jump onto the bed. Get off the bus.",
+"ar": "into و out of = دخول وخروج من مكان: She walked into the room و Get out of the car. و onto و off = حركة على سطح أو من عليه: Jump onto the bed و Get off the bus."
+},
+{
+"en": "across = from one side to the other of a flat area (across the road). through = from one end to the other inside something (through the tunnel, through the forest). along = following a line (along the beach).",
+"ar": "across = من جنب لجنب على سطح (across the road). و through = من أول لآخر جوه حاجة (through the tunnel). و along = ماشي بطول خط (along the beach)."
+},
+{
+"en": "Also: up / down (the stairs), over (the wall), under (the bridge), past (the bank), around (the lake), towards (the door), from … to (from Jeddah to Riyadh).",
+"ar": "وكمان: up و down (السلم)، over (فوق الحيطة)، under (تحت الكوبري)، past (عدّى البنك)، around (حوالين البحيرة)، towards (ناحية الباب)، from … to (من جدة للرياض)."
+}
+],
+"table": {
+"caption": {
+"en": "Movement words",
+"ar": "كلمات الحركة"
+},
+"head": [
+"Preposition",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"into / out of",
+"enter / leave",
+"Go into the shop. Come out of the water."
+],
+[
+"onto / off",
+"to / from a surface",
+"Get on(to) the bus. Get off the train."
+],
+[
+"across",
+"side to side",
+"Walk across the street."
+],
+[
+"through",
+"in one end, out the other",
+"Drive through the tunnel."
+],
+[
+"along",
+"following a line",
+"Walk along the corniche."
+],
+[
+"up / down",
+"higher / lower",
+"Go up the stairs."
+],
+[
+"past",
+"go beyond something",
+"Go past the mosque."
+],
+[
+"towards",
+"in the direction of",
+"Walk towards the exit."
+]
+]
+},
+"examples": [
+{
+"en": "Go straight along this road and turn left.",
+"ar": "امشي على طول الشارع ده ولف شمال."
+},
+{
+"en": "The cat jumped onto the table.",
+"ar": "القطة نطت على الترابيزة."
+},
+{
+"en": "We drove through the tunnel.",
+"ar": "عدّينا النفق بالعربية."
+},
+{
+"en": "Get out of the pool now, please.",
+"ar": "اطلع من البيسين دلوقتي لو سمحت."
+},
+{
+"en": "Walk past the bank and you’ll see the pharmacy.",
+"ar": "عدّي البنك وهتلاقي الصيدلية."
+},
+{
+"en": "The children ran across the park.",
+"ar": "العيال جريوا في الجنينة من ناحية للتانية."
+}
+],
+"mistakes": [
+{
+"wrong": "She went in the room.",
+"right": "She went into the room.",
+"why": {
+"en": "Movement into a space → into.",
+"ar": "حركة لجوه مكان ← into."
+}
+},
+{
+"wrong": "Get out the car.",
+"right": "Get out of the car.",
+"why": {
+"en": "out OF.",
+"ar": "out OF."
+}
+},
+{
+"wrong": "We walked through the street to the other side.",
+"right": "We walked across the street.",
+"why": {
+"en": "Side to side on a surface → across.",
+"ar": "من جنب لجنب على سطح ← across."
+}
+},
+{
+"wrong": "Get down from the bus.",
+"right": "Get off the bus.",
+"why": {
+"en": "Public transport → get on / get off.",
+"ar": "المواصلات العامة ← get on و get off."
+}
+}
+],
+"tips": [
+{
+"en": "Picture test: across = over a flat surface (road, river, bridge); through = inside something 3D (tunnel, forest, door, crowd).",
+"ar": "اختبار الصورة: across = على سطح مسطح (شارع، نهر، كوبري)؛ through = جوه حاجة ليها حجم (نفق، غابة، باب، زحمة)."
+},
+{
+"en": "Transport pairs: get in / get out of a car or taxi; get on / get off a bus, train, plane, bike.",
+"ar": "أزواج المواصلات: get in و get out of للعربية والتاكسي؛ get on و get off للأتوبيس والقطر والطيارة والعجلة."
+},
+{
+"en": "These are great for giving directions: Go along…, turn left, go past…, cross the road, go through the gate.",
+"ar": "ممتازة لوصف الطريق: Go along…، turn left، go past…، cross the road، go through the gate."
+},
+{
+"en": "in vs into: in = position (He’s in the room). into = movement (He went into the room). In speech, people sometimes use in for both, but into is safer when moving.",
+"ar": "in ولا into: in = مكان (He’s in the room)، و into = حركة (He went into the room). في الكلام ساعات بيستخدموا in للاتنين، بس into أضمن مع الحركة."
+},
+{
+"en": "Level-up trick: describe your route from home to work in 6 sentences using 6 movement words.",
+"ar": "حيلة للمستوى الأعلى: اوصف طريقك من البيت للشغل في 6 جمل بـ 6 كلمات حركة."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "She walked ___ the room and sat down.",
+"options": [
+"into",
+"out of",
+"across"
+],
+"answer": 0,
+"explain": {
+"en": "Entering → into.",
+"ar": "دخول ← into."
+}
+},
+{
+"type": "gap",
+"q": "Get out ___ the car, please.",
+"accepted": [
+"of"
+],
+"explain": {
+"en": "out of.",
+"ar": "out of."
+}
+},
+{
+"type": "mcq",
+"q": "We walked ___ the bridge to the other side.",
+"options": [
+"through",
+"across",
+"into"
+],
+"answer": 1,
+"explain": {
+"en": "Side to side on a surface → across.",
+"ar": "من جنب لجنب ← across."
+}
+},
+{
+"type": "mcq",
+"q": "The train went ___ a long tunnel.",
+"options": [
+"across",
+"through",
+"onto"
+],
+"answer": 1,
+"explain": {
+"en": "Inside, from one end to the other → through.",
+"ar": "جوه من أول لآخر ← through."
+}
+},
+{
+"type": "mcq",
+"q": "Get ___ the bus at the next stop.",
+"options": [
+"out of",
+"off",
+"down"
+],
+"answer": 1,
+"explain": {
+"en": "Bus → get off.",
+"ar": "الأتوبيس ← get off."
+}
+},
+{
+"type": "gap",
+"q": "We walked ___ the beach at sunset. (following the line)",
+"accepted": [
+"along"
+],
+"explain": {
+"en": "Following a line → along.",
+"ar": "بطول خط ← along."
+}
+},
+{
+"type": "mcq",
+"q": "Go ___ the mosque and turn right.",
+"options": [
+"past",
+"through",
+"into"
+],
+"answer": 0,
+"explain": {
+"en": "Go beyond → past.",
+"ar": "تعدّي ← past."
+}
+},
+{
+"type": "mcq",
+"q": "The cat jumped ___ the sofa.",
+"options": [
+"onto",
+"into",
+"off of"
+],
+"answer": 0,
+"explain": {
+"en": "To a surface → onto.",
+"ar": "على سطح ← onto."
+}
+},
+{
+"type": "order",
+"tokens": [
+"the stairs",
+"Go",
+"to",
+"up",
+"the second floor"
+],
+"answer": "Go up the stairs to the second floor",
+"explain": {
+"en": "Direction: up + the stairs.",
+"ar": "الاتجاه: up + the stairs."
+}
+},
+{
+"type": "order",
+"tokens": [
+"towards",
+"walked",
+"He",
+"the exit"
+],
+"answer": "He walked towards the exit",
+"explain": {
+"en": "towards = in the direction of.",
+"ar": "towards = ناحية."
+}
+}
+]
+},
+{
+"id": "g-a2-phrasal-verbs",
+"level": "A2",
+"title": {
+"en": "Phrasal verbs: the basics (get up, turn on, look for)",
+"ar": "الأفعال المركبة: الأساسيات (get up و turn on و look for)"
+},
+"summary": {
+"en": "Verb + small word with a new meaning: get up, turn on, look for, give up. Native speakers use them all the time.",
+"ar": "فعل + كلمة صغيرة بمعنى جديد: get up و turn on و look for و give up. أهل اللغة بيستخدموهم طول الوقت."
+},
+"explain": [
+{
+"en": "A phrasal verb = verb + particle (up, down, on, off, out, in, back…). The meaning is often new: look = see, but look for = search, look after = take care of.",
+"ar": "الفعل المركب = فعل + كلمة صغيرة (up و down و on و off و out و in و back…). المعنى غالباً بيتغير: look = يبص، لكن look for = يدوّر و look after = ياخد باله من."
+},
+{
+"en": "Some have no object: get up, wake up, sit down, go out, come back, grow up. Some have an object: turn on the TV, pick up the kids, fill in the form.",
+"ar": "فيه أفعال من غير مفعول: get up و wake up و sit down و go out و come back و grow up. وفيه أفعال ليها مفعول: turn on the TV و pick up the kids و fill in the form."
+},
+{
+"en": "Separable ones can split: turn on the light = turn the light on. With a pronoun you MUST split: turn it on (not “turn on it”). Inseparable ones never split: look for it, look after them.",
+"ar": "اللي بيتفصلوا ممكن يتقسموا: turn on the light = turn the light on. ومع الضمير لازم تقسم: turn it on (مش turn on it). واللي مبيتفصلوش أبداً: look for it و look after them."
+}
+],
+"table": {
+"caption": {
+"en": "Top everyday phrasal verbs",
+"ar": "أشهر الأفعال المركبة اليومية"
+},
+"head": [
+"Phrasal verb",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"get up",
+"leave bed (يقوم)",
+"I get up at 6."
+],
+[
+"turn on / off",
+"start / stop a device (يشغل / يطفي)",
+"Turn off the AC."
+],
+[
+"look for",
+"search (يدوّر على)",
+"I’m looking for my keys."
+],
+[
+"look after",
+"take care of (ياخد باله من)",
+"My mother looks after my son."
+],
+[
+"pick up",
+"lift; collect (يشيل / يجيب)",
+"I pick up the kids at 2."
+],
+[
+"give up",
+"stop trying (يستسلم / يبطّل)",
+"Don’t give up!"
+],
+[
+"find out",
+"discover (يعرف / يكتشف)",
+"I found out the truth."
+],
+[
+"fill in",
+"complete a form (يملا)",
+"Fill in this form."
+]
+]
+},
+"examples": [
+{
+"en": "I wake up at 5 and get up at 5:15.",
+"ar": "بصحى الساعة 5 وبقوم من السرير 5 وربع."
+},
+{
+"en": "Can you turn the TV down? The baby is sleeping.",
+"ar": "ممكن توطي التلفزيون؟ البيبي نايم."
+},
+{
+"en": "We’re looking for a bigger flat.",
+"ar": "بندوّر على شقة أكبر."
+},
+{
+"en": "I gave up smoking two years ago.",
+"ar": "بطلت سجاير من سنتين."
+},
+{
+"en": "Please fill in your details here.",
+"ar": "املا بياناتك هنا لو سمحت."
+},
+{
+"en": "My son grew up in Jeddah.",
+"ar": "ابني اتربى في جدة."
+}
+],
+"mistakes": [
+{
+"wrong": "Turn on it.",
+"right": "Turn it on.",
+"why": {
+"en": "Pronoun → between the verb and the particle.",
+"ar": "الضمير ← بين الفعل والكلمة الصغيرة."
+}
+},
+{
+"wrong": "I’m looking my phone.",
+"right": "I’m looking for my phone.",
+"why": {
+"en": "search = look for.",
+"ar": "يدوّر = look for."
+}
+},
+{
+"wrong": "Look it after.",
+"right": "Look after it.",
+"why": {
+"en": "look after can’t be split.",
+"ar": "look after مبتتقسمش."
+}
+},
+{
+"wrong": "Please open the light.",
+"right": "Please turn on the light.",
+"why": {
+"en": "Devices: turn on / off (not open / close).",
+"ar": "الأجهزة: turn on و off (مش open و close)."
+}
+}
+],
+"tips": [
+{
+"en": "Arabic says «افتح النور / اقفل التكييف» — English says turn on the light / turn off the AC. This is one of the most common mistakes for Arabic speakers.",
+"ar": "العربي بيقول «افتح النور / اقفل التكييف» — الإنجليزي بيقول turn on the light و turn off the AC. دي من أشهر أخطاء المتكلمين بالعربي."
+},
+{
+"en": "Learn them in topics, not alphabetically: morning routine (wake up, get up, get dressed), devices (turn on/off/up/down), searching (look for, find out, look up).",
+"ar": "احفظهم بالمواضيع مش بالأبجدية: روتين الصبح (wake up و get up و get dressed)، الأجهزة (turn on/off/up/down)، التدوير (look for و find out و look up)."
+},
+{
+"en": "Particles have a ‘feeling’: up = complete / increase (eat up, turn up), down = decrease (turn down, slow down), off = stop / leave (turn off, take off), out = from inside / to the end (find out, run out).",
+"ar": "الكلمات الصغيرة ليها «إحساس»: up = خلّص / زوّد، down = قلّل، off = وقّف / امشي، out = من جوه / لحد الآخر."
+},
+{
+"en": "In emails, a formal one-word verb is sometimes better: find out → discover, look into → investigate, put off → postpone.",
+"ar": "في الإيميلات الرسمية أحياناً الفعل الواحد أحسن: find out ← discover، و look into ← investigate، و put off ← postpone."
+},
+{
+"en": "Level-up trick: describe your morning in 8 sentences using 8 phrasal verbs — then teach two of them to your son.",
+"ar": "حيلة للمستوى الأعلى: اوصف صباحك في 8 جمل بـ 8 أفعال مركبة — وبعدين علّم ابنك اتنين منهم."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "It’s dark. Please ___ the light.",
+"options": [
+"open",
+"turn on",
+"turn up"
+],
+"answer": 1,
+"explain": {
+"en": "Devices → turn on.",
+"ar": "الأجهزة ← turn on."
+}
+},
+{
+"type": "mcq",
+"q": "I’m ___ my glasses. Have you seen them?",
+"options": [
+"looking after",
+"looking for",
+"looking at"
+],
+"answer": 1,
+"explain": {
+"en": "search → look for.",
+"ar": "يدوّر ← look for."
+}
+},
+{
+"type": "gap",
+"q": "Don’t give ___! You can do it.",
+"accepted": [
+"up"
+],
+"explain": {
+"en": "give up = stop trying.",
+"ar": "give up = يستسلم."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"Turn off it.",
+"Turn it off.",
+"Turn of it."
+],
+"answer": 1,
+"explain": {
+"en": "Pronoun in the middle.",
+"ar": "الضمير في النص."
+}
+},
+{
+"type": "gap",
+"q": "Please fill ___ this form.",
+"accepted": [
+"in",
+"out"
+],
+"explain": {
+"en": "fill in (UK) / fill out (US).",
+"ar": "fill in أو fill out."
+}
+},
+{
+"type": "mcq",
+"q": "My mother ___ my son when we’re at work.",
+"options": [
+"looks after",
+"looks for",
+"looks up"
+],
+"answer": 0,
+"explain": {
+"en": "take care of → look after.",
+"ar": "ياخد باله ← look after."
+}
+},
+{
+"type": "mcq",
+"q": "I usually ___ at 6 and leave home at 7.",
+"options": [
+"get up",
+"get on",
+"get off"
+],
+"answer": 0,
+"explain": {
+"en": "leave bed → get up.",
+"ar": "يقوم من السرير ← get up."
+}
+},
+{
+"type": "gap",
+"q": "I found ___ the truth yesterday. (discovered)",
+"accepted": [
+"out"
+],
+"explain": {
+"en": "find out = discover.",
+"ar": "find out = يعرف / يكتشف."
+}
+},
+{
+"type": "order",
+"tokens": [
+"it",
+"Turn",
+"down",
+"please"
+],
+"answer": "Turn it down please",
+"explain": {
+"en": "turn + it + down.",
+"ar": "turn + it + down."
+}
+},
+{
+"type": "order",
+"tokens": [
+"up",
+"I",
+"the kids",
+"pick",
+"at 2"
+],
+"answer": "I pick up the kids at 2",
+"explain": {
+"en": "pick up = collect.",
+"ar": "pick up = يجيب / يستلم."
+}
+}
+]
+}
+]
+}

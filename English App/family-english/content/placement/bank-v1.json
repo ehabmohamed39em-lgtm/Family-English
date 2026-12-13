@@ -1,0 +1,487 @@
+{
+ "schema": "family-english-placement",
+ "schemaVersion": 1,
+ "bankId": "placement-v1",
+ "items": [
+  {
+   "id": "a1-v1",
+   "level": "A1",
+   "skill": "vocab",
+   "q": "Which word is a family member?",
+   "options": [
+    "table",
+    "sister",
+    "kitchen",
+    "morning"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a1-v2",
+   "level": "A1",
+   "skill": "vocab",
+   "q": "I drink ___ every morning.",
+   "options": [
+    "bread",
+    "coffee",
+    "chair",
+    "bus"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a1-g1",
+   "level": "A1",
+   "skill": "grammar",
+   "q": "She ___ a teacher.",
+   "options": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a1-g2",
+   "level": "A1",
+   "skill": "grammar",
+   "q": "___ you like football?",
+   "options": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a1-r1",
+   "level": "A1",
+   "skill": "reading",
+   "q": "How does Lina go to school?",
+   "options": [
+    "by car",
+    "by bus",
+    "on foot",
+    "by train"
+   ],
+   "answer": 1,
+   "passage": "Hi, I'm Lina. I live in Cairo with my mother and my two brothers. I go to school by bus."
+  },
+  {
+   "id": "a1-l1",
+   "level": "A1",
+   "skill": "listening",
+   "q": "How old is Tom?",
+   "options": [
+    "two",
+    "ten",
+    "twelve",
+    "twenty"
+   ],
+   "answer": 1,
+   "audio": "My name is Tom. I am ten years old."
+  },
+  {
+   "id": "a2-v1",
+   "level": "A2",
+   "skill": "vocab",
+   "q": "The opposite of “cheap” is …",
+   "options": [
+    "expensive",
+    "empty",
+    "easy",
+    "early"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a2-v2",
+   "level": "A2",
+   "skill": "vocab",
+   "q": "Can you ___ me the salt, please?",
+   "options": [
+    "pass",
+    "take",
+    "bring up",
+    "carry on"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a2-g1",
+   "level": "A2",
+   "skill": "grammar",
+   "q": "Yesterday we ___ to the beach.",
+   "options": [
+    "go",
+    "goes",
+    "went",
+    "have gone"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "a2-g2",
+   "level": "A2",
+   "skill": "grammar",
+   "q": "This bag is ___ than that one.",
+   "options": [
+    "heavy",
+    "heavier",
+    "heaviest",
+    "more heavy"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a2-r1",
+   "level": "A2",
+   "skill": "reading",
+   "q": "When can you NOT visit the museum?",
+   "options": [
+    "on Sunday",
+    "on Monday",
+    "on Tuesday",
+    "on Saturday"
+   ],
+   "answer": 1,
+   "passage": "The museum opens at 9 a.m. from Tuesday to Sunday. It is closed on Mondays. Tickets are free for children under 12."
+  },
+  {
+   "id": "a2-l1",
+   "level": "A2",
+   "skill": "listening",
+   "q": "What does the speaker suggest?",
+   "options": [
+    "dinner on Friday",
+    "working late on Saturday",
+    "dinner on Saturday",
+    "cancelling dinner"
+   ],
+   "answer": 2,
+   "audio": "I'm sorry, I can't come to dinner on Friday. I have to work late. How about Saturday?"
+  },
+  {
+   "id": "b1-v1",
+   "level": "B1",
+   "skill": "vocab",
+   "q": "I need to ___ my English before the interview.",
+   "options": [
+    "improve",
+    "increase",
+    "grow",
+    "raise"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-v2",
+   "level": "B1",
+   "skill": "vocab",
+   "q": "She was ___ when she heard the good news.",
+   "options": [
+    "delighted",
+    "disappointed",
+    "bored",
+    "confused"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-g1",
+   "level": "B1",
+   "skill": "grammar",
+   "q": "If it rains tomorrow, we ___ at home.",
+   "options": [
+    "stay",
+    "will stay",
+    "would stay",
+    "stayed"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-g2",
+   "level": "B1",
+   "skill": "grammar",
+   "q": "I ___ in this city since 2019.",
+   "options": [
+    "live",
+    "am living",
+    "have lived",
+    "lived"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-r1",
+   "level": "B1",
+   "skill": "reading",
+   "q": "According to the text, why do some people work longer hours at home?",
+   "options": [
+    "Their computers are slower.",
+    "It is harder to separate work from free time.",
+    "Their managers ask them to.",
+    "They enjoy their jobs more."
+   ],
+   "answer": 1,
+   "passage": "Many people think working from home saves time. However, a recent survey found that some workers actually work longer hours at home, because it is harder to separate work from free time."
+  },
+  {
+   "id": "b1-l1",
+   "level": "B1",
+   "skill": "listening",
+   "q": "What has changed?",
+   "options": [
+    "the flight time",
+    "the destination",
+    "the gate",
+    "the airline"
+   ],
+   "answer": 2,
+   "audio": "Passengers for flight E K two five four to Dubai, please note that the departure gate has changed from gate twelve to gate eighteen. Boarding will start in twenty minutes."
+  },
+  {
+   "id": "b2-v1",
+   "level": "B2",
+   "skill": "vocab",
+   "q": "The company decided to ___ the meeting until next week.",
+   "options": [
+    "put off",
+    "put up",
+    "put out",
+    "put on"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-v2",
+   "level": "B2",
+   "skill": "vocab",
+   "q": "His explanation was so ___ that nobody understood what he meant.",
+   "options": [
+    "vague",
+    "precise",
+    "brief",
+    "accurate"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-g1",
+   "level": "B2",
+   "skill": "grammar",
+   "q": "By the time we arrived, the film ___.",
+   "options": [
+    "already started",
+    "had already started",
+    "has already started",
+    "was already starting"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-g2",
+   "level": "B2",
+   "skill": "grammar",
+   "q": "I wish I ___ more time to travel.",
+   "options": [
+    "have",
+    "had",
+    "would have",
+    "will have"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-r1",
+   "level": "B2",
+   "skill": "reading",
+   "q": "What is the critics' main point?",
+   "options": [
+    "Electric cars are too expensive.",
+    "Electric cars are never cleaner than petrol cars.",
+    "The environmental benefit depends on how electricity and batteries are produced.",
+    "Batteries cannot be recycled."
+   ],
+   "answer": 2,
+   "passage": "Although electric cars produce no exhaust emissions, critics point out that their overall environmental impact depends heavily on how the electricity is generated and how the batteries are produced and recycled."
+  },
+  {
+   "id": "b2-l1",
+   "level": "B2",
+   "skill": "listening",
+   "q": "What is the speaker's attitude?",
+   "options": [
+    "enthusiastic and ready to invest",
+    "cautious and wants more evidence",
+    "angry about the figures",
+    "not interested in the product"
+   ],
+   "answer": 1,
+   "audio": "Well, I see your point, but I'm not entirely convinced. The figures look promising, yet we haven't tested the product with real customers, so I'd rather wait before we commit any more money."
+  },
+  {
+   "id": "c1-v1",
+   "level": "C1",
+   "skill": "vocab",
+   "q": "The new policy was met with ___ criticism from both sides.",
+   "options": [
+    "scathing",
+    "scenic",
+    "scarce",
+    "sparse"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c1-v2",
+   "level": "C1",
+   "skill": "vocab",
+   "q": "She has a real ___ for languages; she picked up Turkish in a few months.",
+   "options": [
+    "flair",
+    "flare",
+    "flaw",
+    "fluke"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c1-g1",
+   "level": "C1",
+   "skill": "grammar",
+   "q": "___ had I sat down than the phone rang.",
+   "options": [
+    "Hardly",
+    "No sooner",
+    "Barely",
+    "Scarcely"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "c1-g2",
+   "level": "C1",
+   "skill": "grammar",
+   "q": "It's high time we ___ a decision.",
+   "options": [
+    "make",
+    "made",
+    "will make",
+    "are making"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "c1-r1",
+   "level": "C1",
+   "skill": "reading",
+   "q": "What is the author's view of the regeneration?",
+   "options": [
+    "It has benefited everyone equally.",
+    "It looks impressive but has failed many long-term residents.",
+    "It has made housing cheaper.",
+    "It has not changed the city's appearance."
+   ],
+   "answer": 1,
+   "passage": "The author contends that the city's regeneration, while undeniably improving the skyline, has done little to address the needs of long-term residents, many of whom have been priced out of the very neighbourhoods they helped to sustain."
+  },
+  {
+   "id": "c1-l1",
+   "level": "C1",
+   "skill": "listening",
+   "q": "What impressed the speaker most?",
+   "options": [
+    "the size of the project",
+    "the low cost",
+    "how the team kept the community involved",
+    "the speed of construction"
+   ],
+   "answer": 2,
+   "audio": "What struck me most wasn't the scale of the project, impressive as it was, but the way the team managed to keep the local community on board throughout. That, frankly, is far rarer."
+  },
+  {
+   "id": "c2-v1",
+   "level": "C2",
+   "skill": "vocab",
+   "q": "His argument, though superficially persuasive, was ultimately ___.",
+   "options": [
+    "specious",
+    "spacious",
+    "gracious",
+    "auspicious"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c2-v2",
+   "level": "C2",
+   "skill": "vocab",
+   "q": "The minister's remarks were deliberately ___, leaving room for several interpretations.",
+   "options": [
+    "equivocal",
+    "unequivocal",
+    "emphatic",
+    "explicit"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c2-g1",
+   "level": "C2",
+   "skill": "grammar",
+   "q": "Not until the final chapter ___ the narrator's true identity.",
+   "options": [
+    "we discover",
+    "do we discover",
+    "we did discover",
+    "discover we"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "c2-g2",
+   "level": "C2",
+   "skill": "grammar",
+   "q": "Choose the most natural sentence.",
+   "options": [
+    "Should you need any help, do not hesitate to ask.",
+    "If you should needed help, don't hesitate to ask.",
+    "Should you needing help, do not hesitate asking.",
+    "Would you need help, not hesitate to ask."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c2-r1",
+   "level": "C2",
+   "skill": "reading",
+   "q": "What does the writer suggest about the novel?",
+   "options": [
+    "It is simple entertainment and nothing more.",
+    "It openly attacks romance novels.",
+    "It looks conventional but quietly criticises society.",
+    "Its heroine rejects society from the start."
+   ],
+   "answer": 2,
+   "passage": "To dismiss the novel as mere escapism is to overlook its quiet subversiveness: beneath the conventions of the romance lies a pointed critique of the very social order its heroine appears, on the surface, to embrace."
+  },
+  {
+   "id": "c2-l1",
+   "level": "C2",
+   "skill": "listening",
+   "q": "What does the speaker imply?",
+   "options": [
+    "The result was a clear success.",
+    "The improvement hides a weaker position.",
+    "Prices should be cut further.",
+    "The numbers went down."
+   ],
+   "answer": 1,
+   "audio": "I'd hardly call it a resounding success. Granted, the numbers went up, but only because we slashed prices, which, if anything, has left us in a more precarious position than before."
+  }
+ ]
+}

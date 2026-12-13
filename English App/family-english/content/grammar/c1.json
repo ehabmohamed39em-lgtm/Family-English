@@ -1,0 +1,3133 @@
+{
+"schema": "family-english-grammar",
+"schemaVersion": 1,
+"level": "C1",
+"topics": [
+{
+"id": "g-c1-inversion",
+"level": "C1",
+"title": {
+"en": "Inversion for emphasis (Never have I seen…)",
+"ar": "القلب للتوكيد (عمري ما شفت…)"
+},
+"summary": {
+"en": "Put a negative or limiting word first and invert the subject and auxiliary for strong, formal emphasis: Never have I seen such a mess. Not only did he arrive late, but he also forgot the file.",
+"ar": "حط كلمة نفي أو تقييد في الأول واقلب الفاعل مع الفعل المساعد عشان تأكيد قوي ورسمي: Never have I seen such a mess و Not only did he arrive late, but he also forgot the file."
+},
+"explain": [
+{
+"en": "After negative or limiting adverbials at the START of a sentence, use question word order (auxiliary + subject): Never have I seen… Rarely do we get… Seldom does she… Under no circumstances should you… At no time did they…",
+"ar": "بعد كلمات النفي أو التقييد في أول الجملة، استخدم ترتيب السؤال (الفعل المساعد + الفاعل): Never have I seen… و Rarely do we get… و Under no circumstances should you… و At no time did they…"
+},
+{
+"en": "Time patterns: No sooner had I sat down than the phone rang. Hardly / Scarcely had we started when it began to rain. Not until I read the contract did I understand the risk. Only then / Only after… did I realise…",
+"ar": "أنماط الوقت: No sooner had I sat down than the phone rang. و Hardly had we started when it began to rain. و Not until I read the contract did I understand the risk. و Only then did I realise…"
+},
+{
+"en": "Not only + inversion…, but (also)…: Not only is it cheaper, but it is also faster. If there is no auxiliary, add do / does / did: Rarely does he complain. Little did they know…",
+"ar": "Not only + قلب…، but also…: Not only is it cheaper, but it is also faster. ولو مفيش فعل مساعد، زوّد do أو does أو did: Rarely does he complain و Little did they know…"
+}
+],
+"table": {
+"caption": {
+"en": "Normal → inverted",
+"ar": "العادي ← المقلوب"
+},
+"head": [
+"Normal",
+"Inverted (emphatic)"
+],
+"rows": [
+[
+"I have never seen such a mess.",
+"Never have I seen such a mess."
+],
+[
+"We rarely get complaints.",
+"Rarely do we get complaints."
+],
+[
+"You should not touch it in any circumstances.",
+"Under no circumstances should you touch it."
+],
+[
+"As soon as I sat down, the phone rang.",
+"No sooner had I sat down than the phone rang."
+],
+[
+"I understood only when I read it.",
+"Only when I read it did I understand."
+],
+[
+"It is cheaper and it is faster.",
+"Not only is it cheaper, but it is also faster."
+]
+]
+},
+"examples": [
+{
+"en": "Never have I seen such a well-organized site.",
+"ar": "عمري ما شفت موقع منظم كده."
+},
+{
+"en": "Under no circumstances should the scaffolding be removed.",
+"ar": "تحت أي ظرف ممنوع تتشال السقالات."
+},
+{
+"en": "Not only did the contractor finish early, but he also saved money.",
+"ar": "المقاول مش بس خلص بدري، ده كمان وفّر فلوس."
+},
+{
+"en": "No sooner had we poured the concrete than it started to rain.",
+"ar": "لسه صابين الخرسانة، المطر نزل."
+},
+{
+"en": "Only after reading the contract did I see the penalty clause.",
+"ar": "مخدتش بالي من بند الغرامة غير بعد ما قريت العقد."
+},
+{
+"en": "Little did I know that this job would change my life.",
+"ar": "مكنتش أعرف خالص إن الشغلانة دي هتغير حياتي."
+}
+],
+"mistakes": [
+{
+"wrong": "Never I have seen such a mess.",
+"right": "Never have I seen such a mess.",
+"why": {
+"en": "Invert: auxiliary before subject.",
+"ar": "اقلب: الفعل المساعد قبل الفاعل."
+}
+},
+{
+"wrong": "Rarely he complains.",
+"right": "Rarely does he complain.",
+"why": {
+"en": "No auxiliary → add does.",
+"ar": "مفيش مساعد ← زوّد does."
+}
+},
+{
+"wrong": "No sooner had I arrived when it rained.",
+"right": "No sooner had I arrived than it rained.",
+"why": {
+"en": "No sooner … than (Hardly … when).",
+"ar": "No sooner … than (و Hardly … when)."
+}
+},
+{
+"wrong": "Not only it is cheaper, but also faster.",
+"right": "Not only is it cheaper, but it is also faster.",
+"why": {
+"en": "Invert after Not only.",
+"ar": "اقلب بعد Not only."
+}
+}
+],
+"tips": [
+{
+"en": "Inversion is formal and dramatic — use it in speeches, formal reports and writing, not in everyday chat.",
+"ar": "القلب رسمي وفيه دراما — استخدمه في الخطب والتقارير الرسمية والكتابة، مش في الكلام العادي."
+},
+{
+"en": "It’s the same order as a question — if you can make a question, you can make inversion: Have I ever seen…? → Never have I seen…",
+"ar": "نفس ترتيب السؤال — لو بتعرف تعمل سؤال، بتعرف تعمل قلب: Have I ever seen…? ← Never have I seen…"
+},
+{
+"en": "Safety signs and method statements love “Under no circumstances…” and “At no time…”.",
+"ar": "لافتات السلامة وخطط تنفيذ الأعمال بتحب «Under no circumstances…» و «At no time…»."
+},
+{
+"en": "Egyptian «عمري ما…» = Never have I…; «مش بس… ده كمان…» = Not only…, but also…; «لسه… لقيت…» = No sooner… than…",
+"ar": "«عمري ما…» = Never have I…؛ و«مش بس… ده كمان…» = Not only…, but also…؛ و«لسه… لقيت…» = No sooner… than…"
+},
+{
+"en": "Level-up trick: rewrite 5 sentences from a formal email with inversion, then choose the one or two that really need the emphasis.",
+"ar": "حيلة للمستوى الأعلى: اكتب 5 جمل من إيميل رسمي بالقلب، وبعدين اختار جملة أو اتنين بس هما اللي محتاجين التأكيد ده فعلاً."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "Never ___ such a mess.",
+"options": [
+"I have seen",
+"have I seen",
+"I saw"
+],
+"answer": 1,
+"explain": {
+"en": "Never + auxiliary + subject.",
+"ar": "Never + الفعل المساعد + الفاعل."
+}
+},
+{
+"type": "mcq",
+"q": "Rarely ___ complain.",
+"options": [
+"he does",
+"does he",
+"he"
+],
+"answer": 1,
+"explain": {
+"en": "No auxiliary → does + subject.",
+"ar": "مفيش مساعد ← does + الفاعل."
+}
+},
+{
+"type": "gap",
+"q": "No sooner had I sat down ___ the phone rang.",
+"accepted": [
+"than"
+],
+"explain": {
+"en": "No sooner … than.",
+"ar": "No sooner … than."
+}
+},
+{
+"type": "gap",
+"q": "Hardly had we started ___ it began to rain.",
+"accepted": [
+"when"
+],
+"explain": {
+"en": "Hardly … when.",
+"ar": "Hardly … when."
+}
+},
+{
+"type": "mcq",
+"q": "Under no circumstances ___ the door.",
+"options": [
+"you should open",
+"should you open",
+"you open"
+],
+"answer": 1,
+"explain": {
+"en": "Invert after Under no circumstances.",
+"ar": "اقلب بعد Under no circumstances."
+}
+},
+{
+"type": "mcq",
+"q": "Not only ___ cheaper, but it is also faster.",
+"options": [
+"it is",
+"is it",
+"it"
+],
+"answer": 1,
+"explain": {
+"en": "Not only + inversion.",
+"ar": "Not only + قلب."
+}
+},
+{
+"type": "mcq",
+"q": "Only after reading the contract ___ the risk.",
+"options": [
+"I understood",
+"did I understand",
+"I did understand"
+],
+"answer": 1,
+"explain": {
+"en": "Only after… + inversion in the main clause.",
+"ar": "Only after… + قلب في الجملة الأساسية."
+}
+},
+{
+"type": "gap",
+"q": "Little ___ they know what was coming. (past)",
+"accepted": [
+"did"
+],
+"explain": {
+"en": "Little + did + subject + verb.",
+"ar": "Little + did + الفاعل + الفعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"have",
+"Never",
+"I",
+"seen",
+"such a mess"
+],
+"answer": "Never have I seen such a mess",
+"explain": {
+"en": "Never + have + I + 3rd form.",
+"ar": "Never + have + I + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"did",
+"Not until",
+"I read the contract",
+"I",
+"understand"
+],
+"answer": "Not until I read the contract did I understand",
+"explain": {
+"en": "Not until … + did + subject + verb.",
+"ar": "Not until … + did + الفاعل + الفعل."
+}
+}
+]
+},
+{
+"id": "g-c1-cleft",
+"level": "C1",
+"title": {
+"en": "Cleft sentences (It was Ali who… / What I need is…)",
+"ar": "الجمل المشقوقة للتوكيد (اللي… هو…)"
+},
+"summary": {
+"en": "Split a sentence to focus on one part: It was the client who changed the design. What I need is more time. All I want is a holiday.",
+"ar": "قسّم الجملة عشان تركز على جزء واحد: It was the client who changed the design و What I need is more time و All I want is a holiday."
+},
+"explain": [
+{
+"en": "It-cleft: It is / was + focus + who / that + rest. Normal: The client changed the design. → It was the client who changed the design (not us). → It was the design that the client changed (not the budget). → It was in May that…",
+"ar": "جملة It: It is / was + الجزء المهم + who / that + الباقي. العادي: The client changed the design. ← It was the client who changed the design (مش إحنا). ← It was in May that…"
+},
+{
+"en": "What-cleft: What + subject + verb + is / was + focus. What I need is more time. What surprised me was the price. What we should do is call them now. (For actions, use do: What he did was resign.)",
+"ar": "جملة What: What + فاعل + فعل + is / was + الجزء المهم. What I need is more time و What surprised me was the price و What we should do is call them now. (وللأفعال استخدم do: What he did was resign)."
+},
+{
+"en": "Other focus starters: All I want is… (= the only thing). The thing / The reason / The person / The place… : The reason (why) I called is the invoice. The person who helped me most was my wife. The last thing we need is another delay.",
+"ar": "بدايات تانية للتوكيد: All I want is… (الحاجة الوحيدة). و The reason why I called is the invoice. و The person who helped me most was my wife. و The last thing we need is another delay."
+}
+],
+"table": {
+"caption": {
+"en": "Same idea, different focus",
+"ar": "نفس الفكرة، تركيز مختلف"
+},
+"head": [
+"Type",
+"Example"
+],
+"rows": [
+[
+"normal",
+"Ali sent the invoice yesterday."
+],
+[
+"focus on the person",
+"It was Ali who sent the invoice yesterday."
+],
+[
+"focus on the time",
+"It was yesterday that Ali sent the invoice."
+],
+[
+"what-cleft (thing)",
+"What Ali sent yesterday was the invoice."
+],
+[
+"what-cleft (action)",
+"What Ali did was send the invoice."
+],
+[
+"all / the thing / the reason",
+"All I need is the invoice. The reason I’m calling is the invoice."
+]
+]
+},
+"examples": [
+{
+"en": "It was my wife who encouraged me to learn English.",
+"ar": "مراتي هي اللي شجعتني أتعلم إنجليزي."
+},
+{
+"en": "What I need is a clear scope of work.",
+"ar": "اللي أنا محتاجه هو نطاق شغل واضح."
+},
+{
+"en": "It’s the delay that worries me, not the cost.",
+"ar": "اللي قلقني هو التأخير، مش التكلفة."
+},
+{
+"en": "All I want is a quiet weekend.",
+"ar": "كل اللي عايزه ويك إند هادي."
+},
+{
+"en": "What happened was that the pump failed.",
+"ar": "اللي حصل إن الطلمبة عطلت."
+},
+{
+"en": "The last thing we need is another variation.",
+"ar": "آخر حاجة إحنا محتاجينها تعديل كمان."
+}
+],
+"mistakes": [
+{
+"wrong": "It was the client which changed it.",
+"right": "It was the client who / that changed it.",
+"why": {
+"en": "Person → who / that.",
+"ar": "شخص ← who أو that."
+}
+},
+{
+"wrong": "What I need it is more time.",
+"right": "What I need is more time.",
+"why": {
+"en": "No extra “it”.",
+"ar": "مفيش it زيادة."
+}
+},
+{
+"wrong": "What he did was he resigned.",
+"right": "What he did was resign.",
+"why": {
+"en": "After “What… did was” → bare verb.",
+"ar": "بعد What… did was ← الفعل المجرد."
+}
+},
+{
+"wrong": "All what I want is peace.",
+"right": "All I want is peace.",
+"why": {
+"en": "All (that) — never all what.",
+"ar": "All (that) — مش all what أبداً."
+}
+}
+],
+"tips": [
+{
+"en": "Egyptian «اللي… هو…» maps perfectly onto cleft sentences: اللي عايزه هو… = What I want is…; هو اللي… = It was he who…",
+"ar": "«اللي… هو…» بيتنقل بالظبط للجمل المشقوقة: اللي عايزه هو… = What I want is…؛ و«هو اللي…» = It was he who…"
+},
+{
+"en": "Clefts are perfect for correcting someone politely: “Actually, it was the consultant who requested the change.”",
+"ar": "الجمل دي ممتازة تصحح بيها حد بأدب: «Actually, it was the consultant who requested the change.»"
+},
+{
+"en": "In speech, stress the focus word: It was the CLIENT who changed it.",
+"ar": "في الكلام، اضغط على الكلمة المهمة: It was the CLIENT who changed it."
+},
+{
+"en": "Start presentations with a what-cleft: “What I’d like to show you today is…” — it sounds confident and clear.",
+"ar": "ابدأ العروض بجملة What: «What I’d like to show you today is…» — بتبان واثق وواضح."
+},
+{
+"en": "Level-up trick: take one normal sentence and write it 5 ways, focusing on a different part each time.",
+"ar": "حيلة للمستوى الأعلى: خد جملة عادية واكتبها 5 مرات، كل مرة ركّز على جزء مختلف."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "It was the client ___ changed the design.",
+"options": [
+"which",
+"who",
+"what"
+],
+"answer": 1,
+"explain": {
+"en": "Person → who.",
+"ar": "شخص ← who."
+}
+},
+{
+"type": "mcq",
+"q": "___ I need is more time.",
+"options": [
+"That",
+"What",
+"Which"
+],
+"answer": 1,
+"explain": {
+"en": "What-cleft.",
+"ar": "جملة What."
+}
+},
+{
+"type": "gap",
+"q": "All I ___ is a quiet weekend. (verb: want)",
+"accepted": [
+"want"
+],
+"explain": {
+"en": "All I want is…",
+"ar": "All I want is…"
+}
+},
+{
+"type": "mcq",
+"q": "What he did ___ resign.",
+"options": [
+"was",
+"is to",
+"did"
+],
+"answer": 0,
+"explain": {
+"en": "What + subject + did + was + verb.",
+"ar": "What + فاعل + did + was + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "It was in May ___ we signed the contract.",
+"options": [
+"that",
+"when that",
+"which"
+],
+"answer": 0,
+"explain": {
+"en": "It was + time + that.",
+"ar": "It was + وقت + that."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"All what I want is peace.",
+"All I want is peace.",
+"All that what I want is peace."
+],
+"answer": 1,
+"explain": {
+"en": "All (that) I want…",
+"ar": "All (that) I want…"
+}
+},
+{
+"type": "gap",
+"q": "The reason ___ I’m calling is the invoice.",
+"accepted": [
+"why",
+"that"
+],
+"explain": {
+"en": "The reason why / that…",
+"ar": "The reason why أو that…"
+}
+},
+{
+"type": "mcq",
+"q": "___ happened was that the pump failed.",
+"options": [
+"It",
+"What",
+"That"
+],
+"answer": 1,
+"explain": {
+"en": "What happened was…",
+"ar": "What happened was…"
+}
+},
+{
+"type": "order",
+"tokens": [
+"who",
+"It was",
+"my wife",
+"encouraged me"
+],
+"answer": "It was my wife who encouraged me",
+"explain": {
+"en": "It was + person + who…",
+"ar": "It was + الشخص + who…"
+}
+},
+{
+"type": "order",
+"tokens": [
+"is",
+"What I need",
+"a clear scope"
+],
+"answer": "What I need is a clear scope",
+"explain": {
+"en": "What + clause + is + focus.",
+"ar": "What + جملة + is + الجزء المهم."
+}
+}
+]
+},
+{
+"id": "g-c1-it-is-said",
+"level": "C1",
+"title": {
+"en": "It is said that… / He is thought to… (impersonal passive)",
+"ar": "المبني للمجهول مع أفعال القول (بيقولوا إن…)"
+},
+"summary": {
+"en": "Report opinions and rumours formally without saying who: It is said that the project will be cancelled. The company is believed to have lost money.",
+"ar": "انقل الآراء والإشاعات بشكل رسمي من غير ما تقول مين: It is said that the project will be cancelled و The company is believed to have lost money."
+},
+"explain": [
+{
+"en": "Pattern 1: It + is / was + said / thought / believed / reported / expected / known + that + clause. It is said that the market will recover. It was reported that two workers were injured.",
+"ar": "النمط الأول: It + is / was + said أو thought أو believed أو reported أو expected أو known + that + جملة. It is said that the market will recover و It was reported that two workers were injured."
+},
+{
+"en": "Pattern 2: Subject + is / was + said / thought / believed… + to + verb. He is said to be very rich. The project is expected to finish in 2028. For the same time use to + verb; for an earlier time use to have + 3rd form: She is believed to have left the country.",
+"ar": "النمط التاني: الفاعل + is / was + said أو thought… + to + فعل. He is said to be very rich و The project is expected to finish in 2028. لنفس الوقت to + فعل، ولوقت أقدم to have + التصريف التالت: She is believed to have left the country."
+},
+{
+"en": "For something in progress use to be + -ing: The government is thought to be planning new taxes. Also: There is said to be a problem with the design.",
+"ar": "لحاجة بتحصل دلوقتي استخدم to be + ing: The government is thought to be planning new taxes. وكمان: There is said to be a problem with the design."
+}
+],
+"table": {
+"caption": {
+"en": "Two ways to say it",
+"ar": "طريقتين للقول"
+},
+"head": [
+"People say / think…",
+"It-pattern",
+"Subject-pattern"
+],
+"rows": [
+[
+"He is rich.",
+"It is said that he is rich.",
+"He is said to be rich."
+],
+[
+"He was rich.",
+"It is said that he was rich.",
+"He is said to have been rich."
+],
+[
+"They are building a mall.",
+"It is reported that they are building a mall.",
+"They are reported to be building a mall."
+],
+[
+"The project will finish in 2028.",
+"It is expected that it will finish in 2028.",
+"It is expected to finish in 2028."
+],
+[
+"The fire started in the kitchen.",
+"It is thought that the fire started in the kitchen.",
+"The fire is thought to have started in the kitchen."
+],
+[
+"There is a problem.",
+"It is said that there is a problem.",
+"There is said to be a problem."
+]
+]
+},
+"examples": [
+{
+"en": "It is said that the new metro line will open next year.",
+"ar": "بيقولوا إن خط المترو الجديد هيفتح السنة الجاية."
+},
+{
+"en": "The company is believed to have lost millions.",
+"ar": "بيعتقدوا إن الشركة خسرت ملايين."
+},
+{
+"en": "The project is expected to be completed by 2028.",
+"ar": "متوقع إن المشروع يخلص قبل 2028."
+},
+{
+"en": "It was reported that two workers were slightly injured.",
+"ar": "اتقال في التقارير إن اتنين عمال اتعوروا إصابات بسيطة."
+},
+{
+"en": "The fire is thought to have started in the kitchen.",
+"ar": "بيعتقدوا إن الحريقة بدأت من المطبخ."
+},
+{
+"en": "There are said to be over 5,000 workers on the site.",
+"ar": "بيقولوا إن فيه أكتر من 5,000 عامل في الموقع."
+}
+],
+"mistakes": [
+{
+"wrong": "He is said that he is rich.",
+"right": "He is said to be rich. / It is said that he is rich.",
+"why": {
+"en": "Don’t mix the two patterns.",
+"ar": "متخلطش النمطين."
+}
+},
+{
+"wrong": "She is believed to leave the country last year.",
+"right": "She is believed to have left the country last year.",
+"why": {
+"en": "Earlier time → to have + 3rd form.",
+"ar": "وقت أقدم ← to have + التصريف التالت."
+}
+},
+{
+"wrong": "It says that the project is delayed. (people say)",
+"right": "It is said that the project is delayed.",
+"why": {
+"en": "Passive: It is said…",
+"ar": "مبني للمجهول: It is said…"
+}
+},
+{
+"wrong": "They are thought building a mall.",
+"right": "They are thought to be building a mall.",
+"why": {
+"en": "In progress → to be + -ing.",
+"ar": "بيحصل دلوقتي ← to be + ing."
+}
+}
+],
+"tips": [
+{
+"en": "These patterns are typical of news, reports and formal writing — they show distance: you are reporting, not claiming it’s true.",
+"ar": "الأنماط دي منتشرة في الأخبار والتقارير والكتابة الرسمية — بتوضح إنك بتنقل الكلام، مش بتأكد إنه صح."
+},
+{
+"en": "Egyptian «بيقولوا إن…» = It is said that… / X is said to…; «متوقع إن…» = X is expected to…",
+"ar": "«بيقولوا إن…» = It is said that… أو X is said to…؛ و«متوقع إن…» = X is expected to…"
+},
+{
+"en": "Very useful in risk and progress reports: “The steel price is expected to rise by 10%.” “The delay is thought to be caused by late approvals.”",
+"ar": "مفيدة جداً في تقارير المخاطر والتقدم: «The steel price is expected to rise by 10%.» و «The delay is thought to be caused by late approvals.»"
+},
+{
+"en": "The subject pattern sounds more natural and is more common than It… that… in modern English.",
+"ar": "نمط الفاعل أطبع وأشهر من It… that… في الإنجليزي الحديث."
+},
+{
+"en": "Level-up trick: read one English news article and find every “is said / is thought / is expected” — then make your own about your project.",
+"ar": "حيلة للمستوى الأعلى: اقرا خبر إنجليزي وطلّع كل «is said» و «is thought» و «is expected» — وبعدين اعمل جمل زيهم عن مشروعك."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "He is said ___ very rich.",
+"options": [
+"that he is",
+"to be",
+"being"
+],
+"answer": 1,
+"explain": {
+"en": "Subject + is said + to + verb.",
+"ar": "الفاعل + is said + to + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "It is said ___ the market will recover.",
+"options": [
+"to",
+"that",
+"what"
+],
+"answer": 1,
+"explain": {
+"en": "It is said + that + clause.",
+"ar": "It is said + that + جملة."
+}
+},
+{
+"type": "mcq",
+"q": "The fire is thought ___ in the kitchen. (earlier)",
+"options": [
+"to start",
+"to have started",
+"starting"
+],
+"answer": 1,
+"explain": {
+"en": "Earlier → to have + 3rd form.",
+"ar": "وقت أقدم ← to have + التصريف التالت."
+}
+},
+{
+"type": "gap",
+"q": "The project is expected ___ finish in 2028.",
+"accepted": [
+"to"
+],
+"explain": {
+"en": "be expected + to + verb.",
+"ar": "be expected + to + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "They are reported ___ a new mall.",
+"options": [
+"to be building",
+"to building",
+"building"
+],
+"answer": 0,
+"explain": {
+"en": "In progress → to be + -ing.",
+"ar": "بيحصل دلوقتي ← to be + ing."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"He is said that he is rich.",
+"He is said to be rich.",
+"It is said him to be rich."
+],
+"answer": 1,
+"explain": {
+"en": "Don’t mix the patterns.",
+"ar": "متخلطش الأنماط."
+}
+},
+{
+"type": "gap",
+"q": "There ___ said to be a problem with the design.",
+"accepted": [
+"is"
+],
+"explain": {
+"en": "There is said to be…",
+"ar": "There is said to be…"
+}
+},
+{
+"type": "mcq",
+"q": "She is believed ___ the country last year.",
+"options": [
+"to leave",
+"to have left",
+"leaving"
+],
+"answer": 1,
+"explain": {
+"en": "Past → to have + 3rd form.",
+"ar": "الماضي ← to have + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"said",
+"It is",
+"that",
+"the project",
+"will be cancelled"
+],
+"answer": "It is said that the project will be cancelled",
+"explain": {
+"en": "It is said + that + clause.",
+"ar": "It is said + that + جملة."
+}
+},
+{
+"type": "order",
+"tokens": [
+"expected",
+"The project",
+"is",
+"to finish",
+"in 2028"
+],
+"answer": "The project is expected to finish in 2028",
+"explain": {
+"en": "Subject + is expected + to + verb.",
+"ar": "الفاعل + is expected + to + فعل."
+}
+}
+]
+},
+{
+"id": "g-c1-subjunctive",
+"level": "C1",
+"title": {
+"en": "The subjunctive (I suggest that he be…, It’s vital that she attend)",
+"ar": "صيغة الطلب والافتراض (subjunctive)"
+},
+"summary": {
+"en": "Use the base form after verbs and adjectives of demand, advice and importance, and were in unreal situations: The client insists that the work be completed by June. If I were you…",
+"ar": "استخدم الفعل في صورته الأصلية بعد أفعال وصفات الطلب والنصيحة والأهمية، و were في المواقف الخيالية: The client insists that the work be completed by June و If I were you…"
+},
+"explain": [
+{
+"en": "After verbs like suggest, recommend, insist, demand, request, propose, require + that, formal English uses the base form for every subject — no -s, no did: I suggest that he call the client. The engineer requested that the test be repeated.",
+"ar": "بعد أفعال زي suggest و recommend و insist و demand و request و propose و require + that، الإنجليزي الرسمي بيستخدم الفعل في صورته الأصلية مع كل الضماير — من غير s ومن غير did: I suggest that he call the client و The engineer requested that the test be repeated."
+},
+{
+"en": "The same after adjectives of importance: It is essential / vital / important / necessary / crucial / imperative that… It is essential that every worker wear a helmet. Negative: that he not be late (not “doesn’t”).",
+"ar": "ونفس الكلام بعد صفات الأهمية: It is essential / vital / important / necessary / crucial / imperative that… It is essential that every worker wear a helmet. والنفي: that he not be late (مش doesn’t)."
+},
+{
+"en": "The past subjunctive “were” for unreal situations: If I were you, I’d accept. I wish it were Friday. As if he were the boss. Fixed phrases: God bless you, Long live the King, Be that as it may, So be it. British English often uses should instead: I suggest that he should call.",
+"ar": "were للمواقف الخيالية: If I were you, I’d accept و I wish it were Friday و As if he were the boss. وتعبيرات ثابتة: God bless you و Be that as it may و So be it. والبريطاني بيستخدم should كتير بدلها: I suggest that he should call."
+}
+],
+"table": {
+"caption": {
+"en": "Normal vs subjunctive",
+"ar": "العادي والـ subjunctive"
+},
+"head": [
+"Trigger",
+"Form",
+"Example"
+],
+"rows": [
+[
+"suggest / recommend that",
+"base form",
+"I recommend that she apply."
+],
+[
+"insist / demand / request that",
+"base form (be + 3rd for passive)",
+"They insisted that it be fixed."
+],
+[
+"essential / vital that",
+"base form",
+"It’s vital that he attend."
+],
+[
+"negative",
+"not + base form",
+"We ask that you not smoke."
+],
+[
+"unreal (if / wish / as if)",
+"were (all persons)",
+"If I were you…"
+],
+[
+"British alternative",
+"should + verb",
+"I suggest that he should call."
+]
+]
+},
+"examples": [
+{
+"en": "The consultant recommended that the slab be re-tested.",
+"ar": "الاستشاري أوصى إن البلاطة تتختبر تاني."
+},
+{
+"en": "It is essential that every visitor wear a helmet on site.",
+"ar": "ضروري جداً إن كل زائر يلبس خوذة في الموقع."
+},
+{
+"en": "The client insists that the project be finished before Ramadan.",
+"ar": "العميل مصمم إن المشروع يخلص قبل رمضان."
+},
+{
+"en": "I suggest that he call the supplier today.",
+"ar": "أقترح إنه يكلم المورد النهارده."
+},
+{
+"en": "We request that you not park in front of the gate.",
+"ar": "نرجو عدم الركن قدام البوابة."
+},
+{
+"en": "If I were you, I would take the job.",
+"ar": "لو كنت مكانك، كنت أخدت الشغلانة."
+}
+],
+"mistakes": [
+{
+"wrong": "I suggest that he calls the client.",
+"right": "I suggest that he call the client.",
+"why": {
+"en": "Subjunctive → base form (no -s).",
+"ar": "الـ subjunctive ← الفعل الأصلي من غير s."
+}
+},
+{
+"wrong": "It’s essential that she doesn’t miss it.",
+"right": "It’s essential that she not miss it.",
+"why": {
+"en": "Negative → not + base form.",
+"ar": "النفي ← not + الفعل الأصلي."
+}
+},
+{
+"wrong": "They insisted that it is repaired.",
+"right": "They insisted that it be repaired.",
+"why": {
+"en": "Passive subjunctive → be + 3rd form.",
+"ar": "المجهول ← be + التصريف التالت."
+}
+},
+{
+"wrong": "I suggest him to call.",
+"right": "I suggest that he call. / I suggest calling.",
+"why": {
+"en": "suggest never takes person + to.",
+"ar": "suggest مش بتاخد شخص + to."
+}
+}
+],
+"tips": [
+{
+"en": "The subjunctive sounds formal — perfect for contracts, specifications, method statements and official letters.",
+"ar": "الـ subjunctive رسمي — ممتاز للعقود والمواصفات وخطط التنفيذ والجوابات الرسمية."
+},
+{
+"en": "You only notice it with he / she / it (no -s) and with be. I suggest that they call looks normal — that’s fine.",
+"ar": "بتاخد بالك منه بس مع he و she و it (من غير s) ومع be. و I suggest that they call شكلها عادي — وده صح."
+},
+{
+"en": "Specification language: “It is imperative that the contractor submit samples before procurement.”",
+"ar": "لغة المواصفات: «It is imperative that the contractor submit samples before procurement.»"
+},
+{
+"en": "If you’re unsure, the British should-version is always correct: It is important that he should attend.",
+"ar": "لو مش متأكد، النسخة البريطانية بـ should دايماً صح: It is important that he should attend."
+},
+{
+"en": "Level-up trick: rewrite 5 site instructions in subjunctive style: “It is essential that…”, “We require that…”.",
+"ar": "حيلة للمستوى الأعلى: اكتب 5 تعليمات موقع بأسلوب الـ subjunctive: «It is essential that…» و «We require that…»."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "I suggest that he ___ the client today.",
+"options": [
+"calls",
+"call",
+"called"
+],
+"answer": 1,
+"explain": {
+"en": "Subjunctive → base form.",
+"ar": "subjunctive ← الفعل الأصلي."
+}
+},
+{
+"type": "mcq",
+"q": "It is essential that every worker ___ a helmet.",
+"options": [
+"wears",
+"wear",
+"wore"
+],
+"answer": 1,
+"explain": {
+"en": "essential that + base form.",
+"ar": "essential that + الفعل الأصلي."
+}
+},
+{
+"type": "mcq",
+"q": "The client insisted that the work ___ by June.",
+"options": [
+"is finished",
+"be finished",
+"finished"
+],
+"answer": 1,
+"explain": {
+"en": "Passive subjunctive → be + 3rd form.",
+"ar": "المجهول ← be + التصريف التالت."
+}
+},
+{
+"type": "gap",
+"q": "We request that you ___ smoke here. (negative, one word)",
+"accepted": [
+"not"
+],
+"explain": {
+"en": "not + base form.",
+"ar": "not + الفعل الأصلي."
+}
+},
+{
+"type": "mcq",
+"q": "If I ___ you, I’d accept the offer.",
+"options": [
+"was",
+"were",
+"am"
+],
+"answer": 1,
+"explain": {
+"en": "Unreal → were.",
+"ar": "خيالي ← were."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I recommend that she applies.",
+"I recommend that she apply.",
+"I recommend her to apply now."
+],
+"answer": 1,
+"explain": {
+"en": "recommend that + base form.",
+"ar": "recommend that + الفعل الأصلي."
+}
+},
+{
+"type": "gap",
+"q": "It is vital that he ___ (attend) the meeting.",
+"accepted": [
+"attend"
+],
+"explain": {
+"en": "vital that + base form.",
+"ar": "vital that + الفعل الأصلي."
+}
+},
+{
+"type": "mcq",
+"q": "British alternative: I suggest that he ___ call.",
+"options": [
+"should",
+"would",
+"must to"
+],
+"answer": 0,
+"explain": {
+"en": "should + verb.",
+"ar": "should + فعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"be",
+"The client",
+"insists that",
+"the work",
+"finished by June"
+],
+"answer": "The client insists that the work be finished by June",
+"explain": {
+"en": "insist that + subject + be + 3rd form.",
+"ar": "insist that + الفاعل + be + التصريف التالت."
+}
+},
+{
+"type": "order",
+"tokens": [
+"wear",
+"It is essential that",
+"every visitor",
+"a helmet"
+],
+"answer": "It is essential that every visitor wear a helmet",
+"explain": {
+"en": "essential that + subject + base form.",
+"ar": "essential that + الفاعل + الفعل الأصلي."
+}
+}
+]
+},
+{
+"id": "g-c1-ellipsis",
+"level": "C1",
+"title": {
+"en": "Ellipsis and substitution (I hope so, I’d love to, one / ones)",
+"ar": "الحذف والاستبدال (I hope so و I’d love to)"
+},
+"summary": {
+"en": "Sound natural by not repeating words: “Is it ready?” “I think so.” “Will you come?” “I’d love to.” I lost my pen, so I bought a new one.",
+"ar": "اتكلم طبيعي من غير ما تكرر الكلام: «Is it ready?» «I think so.» و «Will you come?» «I’d love to.» و I lost my pen, so I bought a new one."
+},
+"explain": [
+{
+"en": "Substitution with so / not after think, hope, expect, suppose, believe, be afraid: “Will it rain?” “I hope not.” “Is he coming?” “I think so.” (Negative: I don’t think so / I’m afraid not.)",
+"ar": "الاستبدال بـ so و not بعد think و hope و expect و suppose و believe و be afraid: «Will it rain?» «I hope not.» و «Is he coming?» «I think so.» (والنفي: I don’t think so و I’m afraid not)."
+},
+{
+"en": "Substitute nouns with one / ones and verb phrases with do / do so: I prefer the blue one. These shoes are nicer than the old ones. He said he’d finish it, and he did. If you want to leave early, you may do so.",
+"ar": "استبدل الأسماء بـ one و ones، والأفعال بـ do و do so: I prefer the blue one و These shoes are nicer than the old ones و He said he’d finish it, and he did."
+},
+{
+"en": "Ellipsis = leave words out after an auxiliary or to: “Can you swim?” “Yes, I can.” I wanted to go, but I couldn’t. “Would you like to come?” “I’d love to.” And in replies: “Where?” “Not sure.” Also: Ali likes tea and his wife coffee.",
+"ar": "الحذف = تشيل كلام بعد الفعل المساعد أو بعد to: «Can you swim?» «Yes, I can.» و I wanted to go, but I couldn’t. و «Would you like to come?» «I’d love to.» وفي الردود القصيرة: «Where?» «Not sure.»"
+}
+],
+"table": {
+"caption": {
+"en": "Don’t repeat — replace or drop",
+"ar": "متكررش — استبدل أو احذف"
+},
+"head": [
+"Instead of repeating…",
+"Say",
+"Example"
+],
+"rows": [
+[
+"a whole clause (opinion)",
+"so / not",
+"I think so. I hope not. I’m afraid not."
+],
+[
+"a countable noun",
+"one / ones",
+"the red one, the new ones"
+],
+[
+"a verb phrase",
+"do / did / do so",
+"She said she’d call, and she did."
+],
+[
+"after an auxiliary",
+"stop after it",
+"“Have you finished?” “Yes, I have.”"
+],
+[
+"after to",
+"stop after to",
+"I’d love to. I don’t want to."
+],
+[
+"in quick replies",
+"drop the subject / verb",
+"“Coffee?” “Yes, please.” “Ready?” “Almost.”"
+]
+]
+},
+"examples": [
+{
+"en": "“Will the steel arrive tomorrow?” “I hope so.”",
+"ar": "«الحديد هيوصل بكرة؟» «يا رب.»"
+},
+{
+"en": "“Is the meeting cancelled?” “I don’t think so.”",
+"ar": "«الاجتماع اتلغى؟» «مظنش.»"
+},
+{
+"en": "I don’t like this tile. Show me the grey one.",
+"ar": "مش عاجبني البلاط ده. وريني الرمادي."
+},
+{
+"en": "“Would you like to join us for dinner?” “I’d love to.”",
+"ar": "«تحب تتعشى معانا؟» «يا ريت.»"
+},
+{
+"en": "I wanted to call you, but I didn’t have time to.",
+"ar": "كان نفسي أكلمك، بس ملحقتش."
+},
+{
+"en": "“Have you sent the invoice?” “Yes, I have.”",
+"ar": "«بعت الفاتورة؟» «أيوه، بعتها.»"
+}
+],
+"mistakes": [
+{
+"wrong": "“Is it ready?” “I think yes.”",
+"right": "“Is it ready?” “I think so.”",
+"why": {
+"en": "think + so (not yes).",
+"ar": "think + so مش yes."
+}
+},
+{
+"wrong": "“Will it rain?” “I don’t hope so.”",
+"right": "“Will it rain?” “I hope not.”",
+"why": {
+"en": "hope / be afraid + not.",
+"ar": "hope و be afraid + not."
+}
+},
+{
+"wrong": "I like the red car and the blue car.",
+"right": "I like the red car and the blue one.",
+"why": {
+"en": "Don’t repeat the noun → one.",
+"ar": "متكررش الاسم ← one."
+}
+},
+{
+"wrong": "“Would you like to come?” “I’d love.”",
+"right": "“I’d love to.”",
+"why": {
+"en": "Keep “to” after love / like / want.",
+"ar": "خلّي to بعد love و like و want."
+}
+}
+],
+"tips": [
+{
+"en": "Native speakers rarely repeat — short answers with so / not / to / one make you sound fluent and natural.",
+"ar": "أهل اللغة نادراً ما بيكرروا — الردود القصيرة بـ so و not و to و one بتخليك تبان طليق وطبيعي."
+},
+{
+"en": "Egyptian «يا رب» = I hope so; «مظنش» = I don’t think so; «للأسف لأ» = I’m afraid not; «يا ريت» = I’d love to.",
+"ar": "«يا رب» = I hope so؛ «مظنش» = I don’t think so؛ «للأسف لأ» = I’m afraid not؛ «يا ريت» = I’d love to."
+},
+{
+"en": "Polite refusal: “I’m afraid not.” is softer than “No.”",
+"ar": "رفض بأدب: «I’m afraid not.» أنعم من «No.»"
+},
+{
+"en": "Don’t use one / ones for uncountable nouns: I prefer hot water to cold (not “to the cold one”).",
+"ar": "متستخدمش one و ones مع الأسماء غير المعدودة: I prefer hot water to cold (مش to the cold one)."
+},
+{
+"en": "Level-up trick: in your next conversation, try to answer 5 questions with I think so / I hope not / I’d love to / Yes, I have.",
+"ar": "حيلة للمستوى الأعلى: في أول كلام جاي، حاول ترد على 5 أسئلة بـ I think so و I hope not و I’d love to و Yes, I have."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "“Is the client happy?” “I think ___.”",
+"options": [
+"yes",
+"so",
+"it"
+],
+"answer": 1,
+"explain": {
+"en": "think + so.",
+"ar": "think + so."
+}
+},
+{
+"type": "mcq",
+"q": "“Will it rain tomorrow?” “I hope ___.”",
+"options": [
+"not",
+"no",
+"don’t"
+],
+"answer": 0,
+"explain": {
+"en": "hope + not.",
+"ar": "hope + not."
+}
+},
+{
+"type": "mcq",
+"q": "I don’t like this tile. Show me the grey ___.",
+"options": [
+"it",
+"one",
+"ones"
+],
+"answer": 1,
+"explain": {
+"en": "Singular noun → one.",
+"ar": "اسم مفرد ← one."
+}
+},
+{
+"type": "gap",
+"q": "“Would you like to join us?” “I’d love ___.”",
+"accepted": [
+"to"
+],
+"explain": {
+"en": "Keep to.",
+"ar": "خلّي to."
+}
+},
+{
+"type": "mcq",
+"q": "“Have you sent the email?” “Yes, I ___.”",
+"options": [
+"did",
+"have",
+"sent"
+],
+"answer": 1,
+"explain": {
+"en": "Repeat the auxiliary (have).",
+"ar": "كرر الفعل المساعد (have)."
+}
+},
+{
+"type": "gap",
+"q": "These shoes are nicer than the old ___.",
+"accepted": [
+"ones"
+],
+"explain": {
+"en": "Plural → ones.",
+"ar": "جمع ← ones."
+}
+},
+{
+"type": "mcq",
+"q": "“Is it cancelled?” “I’m afraid ___.”",
+"options": [
+"no",
+"not",
+"so not"
+],
+"answer": 1,
+"explain": {
+"en": "be afraid + not.",
+"ar": "be afraid + not."
+}
+},
+{
+"type": "mcq",
+"q": "She said she would call, and she ___.",
+"options": [
+"did",
+"called it",
+"does"
+],
+"answer": 0,
+"explain": {
+"en": "Substitute the verb with did.",
+"ar": "استبدل الفعل بـ did."
+}
+},
+{
+"type": "order",
+"tokens": [
+"don't",
+"I",
+"think",
+"so"
+],
+"answer": "I don't think so",
+"explain": {
+"en": "Negative opinion → I don’t think so.",
+"ar": "رأي منفي ← I don’t think so."
+}
+},
+{
+"type": "order",
+"tokens": [
+"wanted to,",
+"I",
+"but",
+"I couldn't"
+],
+"answer": "I wanted to, but I couldn't",
+"explain": {
+"en": "Ellipsis after to / could.",
+"ar": "حذف بعد to و could."
+}
+}
+]
+},
+{
+"id": "g-c1-nominalisation",
+"level": "C1",
+"title": {
+"en": "Nominalisation (decide → the decision)",
+"ar": "تحويل الأفعال لأسماء (decide بتبقى decision)"
+},
+"summary": {
+"en": "Turn verbs and adjectives into nouns to write formally and concisely: The project was delayed because the approvals came late → The delay was caused by the late approval.",
+"ar": "حوّل الأفعال والصفات لأسماء عشان تكتب بشكل رسمي ومختصر: The project was delayed because the approvals came late بتبقى The delay was caused by the late approval."
+},
+"explain": [
+{
+"en": "Nominalisation = using a noun instead of a verb or adjective: decide → decision, delay → delay, approve → approval, fail → failure, available → availability, important → importance. Academic and business English uses it a lot.",
+"ar": "تحويل الأفعال لأسماء = تستخدم اسم بدل فعل أو صفة: decide بتبقى decision، و approve بتبقى approval، و fail بتبقى failure، و available بتبقى availability. الإنجليزي الأكاديمي والبيزنس بيستخدمه كتير."
+},
+{
+"en": "It makes writing more impersonal and compact: “We analysed the costs and found that…” → “Analysis of the costs showed that…”. “Because the client changed the design…” → “Due to the client’s design change…”.",
+"ar": "بيخلي الكتابة موضوعية ومختصرة: «We analysed the costs and found that…» بتبقى «Analysis of the costs showed that…». و «Because the client changed the design…» بتبقى «Due to the client’s design change…»."
+},
+{
+"en": "Common suffixes: -tion / -sion (complete → completion), -ment (pay → payment), -al (approve → approval), -ance / -ence (perform → performance), -ity (flexible → flexibility), -ness (aware → awareness), -ure (fail → failure). Don’t overuse it — too many nouns make text heavy.",
+"ar": "اللواحق المشهورة: -tion و -sion (complete بتبقى completion)، و -ment (pay بتبقى payment)، و -al (approve بتبقى approval)، و -ance و -ence، و -ity، و -ness، و -ure. متكترش منه — الأسماء الكتير بتتقل الكلام."
+}
+],
+"table": {
+"caption": {
+"en": "Verb / adjective → noun",
+"ar": "فعل أو صفة ← اسم"
+},
+"head": [
+"Spoken style",
+"Written (nominalised) style"
+],
+"rows": [
+[
+"We decided to postpone.",
+"The decision was made to postpone."
+],
+[
+"The client approved it quickly.",
+"The client’s quick approval…"
+],
+[
+"Prices increased sharply.",
+"There was a sharp increase in prices."
+],
+[
+"Because the materials arrived late…",
+"Due to the late arrival of materials…"
+],
+[
+"If we don’t pay on time…",
+"Failure to pay on time…"
+],
+[
+"People are not aware of the risks.",
+"There is a lack of awareness of the risks."
+]
+]
+},
+"examples": [
+{
+"en": "The late approval of the drawings caused a two-week delay.",
+"ar": "تأخر اعتماد الرسومات سبب تأخير أسبوعين."
+},
+{
+"en": "Completion of the structure is expected in March.",
+"ar": "متوقع خلاص الهيكل في مارس."
+},
+{
+"en": "Failure to submit the documents will result in rejection.",
+"ar": "عدم تقديم المستندات هيؤدي للرفض."
+},
+{
+"en": "There has been a significant improvement in safety.",
+"ar": "حصل تحسن كبير في السلامة."
+},
+{
+"en": "The availability of skilled labour is limited.",
+"ar": "توفر العمالة الماهرة محدود."
+},
+{
+"en": "Payment will be made upon receipt of the invoice.",
+"ar": "الدفع هيتم عند استلام الفاتورة."
+}
+],
+"mistakes": [
+{
+"wrong": "The approve of the drawings was late.",
+"right": "The approval of the drawings was late.",
+"why": {
+"en": "Use the noun form (approval).",
+"ar": "استخدم الاسم (approval)."
+}
+},
+{
+"wrong": "Due to the materials arrived late…",
+"right": "Due to the late arrival of the materials…",
+"why": {
+"en": "due to + noun phrase, not a clause.",
+"ar": "due to + اسم مش جملة."
+}
+},
+{
+"wrong": "There was an increase of prices.",
+"right": "There was an increase in prices.",
+"why": {
+"en": "increase / decrease / rise IN.",
+"ar": "increase و decrease و rise بياخدوا IN."
+}
+},
+{
+"wrong": "The failing to pay caused problems.",
+"right": "The failure to pay caused problems.",
+"why": {
+"en": "fail → failure.",
+"ar": "fail بتبقى failure."
+}
+}
+],
+"tips": [
+{
+"en": "Cost reports love nominalisation: “An increase in steel prices has led to a revision of the budget.”",
+"ar": "تقارير التكاليف بتحب ده: «An increase in steel prices has led to a revision of the budget.»"
+},
+{
+"en": "The preposition after the noun matters: increase in, reduction in, demand for, approval of, delay in / to, impact on, reason for.",
+"ar": "حرف الجر بعد الاسم مهم: increase in و reduction in و demand for و approval of و delay in و impact on و reason for."
+},
+{
+"en": "Speaking? Use verbs. Writing a report? Use more nouns. Mix both so the text doesn’t become heavy.",
+"ar": "بتتكلم؟ استخدم أفعال. بتكتب تقرير؟ استخدم أسماء أكتر. واخلط الاتنين عشان الكلام ميتقلش."
+},
+{
+"en": "Use the dictionary word-family box: decide → decision, available → availability — it shows you the noun forms.",
+"ar": "استخدم صندوق عيلة الكلمة في القاموس: decide و decision، و available و availability — بيوريك صيغ الأسماء."
+},
+{
+"en": "Level-up trick: take 5 spoken sentences about your project and rewrite them in report style with nouns.",
+"ar": "حيلة للمستوى الأعلى: خد 5 جمل عادية عن مشروعك واكتبهم بأسلوب التقارير بالأسماء."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "approve → the ___ of the drawings",
+"options": [
+"approve",
+"approval",
+"approving"
+],
+"answer": 1,
+"explain": {
+"en": "approve → approval.",
+"ar": "approve بتبقى approval."
+}
+},
+{
+"type": "gap",
+"q": "complete → The ___ of the project is expected in March.",
+"accepted": [
+"completion"
+],
+"explain": {
+"en": "complete → completion.",
+"ar": "complete بتبقى completion."
+}
+},
+{
+"type": "mcq",
+"q": "Due to the late ___ of materials, work stopped.",
+"options": [
+"arrive",
+"arrival",
+"arrived"
+],
+"answer": 1,
+"explain": {
+"en": "due to + noun.",
+"ar": "due to + اسم."
+}
+},
+{
+"type": "mcq",
+"q": "There was a sharp increase ___ prices.",
+"options": [
+"of",
+"in",
+"on"
+],
+"answer": 1,
+"explain": {
+"en": "increase in.",
+"ar": "increase in."
+}
+},
+{
+"type": "gap",
+"q": "fail → ___ to pay will result in penalties.",
+"accepted": [
+"Failure"
+],
+"explain": {
+"en": "fail → failure.",
+"ar": "fail بتبقى failure."
+}
+},
+{
+"type": "mcq",
+"q": "available → the ___ of skilled labour",
+"options": [
+"available",
+"availability",
+"availableness"
+],
+"answer": 1,
+"explain": {
+"en": "available → availability.",
+"ar": "available بتبقى availability."
+}
+},
+{
+"type": "mcq",
+"q": "Which is the most formal?",
+"options": [
+"We decided to stop.",
+"The decision was made to stop.",
+"We said stop."
+],
+"answer": 1,
+"explain": {
+"en": "Nominalised → decision.",
+"ar": "بالاسم ← decision."
+}
+},
+{
+"type": "gap",
+"q": "aware → There is a lack of ___ of the risks.",
+"accepted": [
+"awareness"
+],
+"explain": {
+"en": "aware → awareness.",
+"ar": "aware بتبقى awareness."
+}
+},
+{
+"type": "order",
+"tokens": [
+"caused",
+"The late approval",
+"a two-week delay"
+],
+"answer": "The late approval caused a two-week delay",
+"explain": {
+"en": "Noun phrase + verb + noun phrase.",
+"ar": "اسم + فعل + اسم."
+}
+},
+{
+"type": "order",
+"tokens": [
+"will be made",
+"Payment",
+"upon receipt",
+"of the invoice"
+],
+"answer": "Payment will be made upon receipt of the invoice",
+"explain": {
+"en": "Nominalised formal style.",
+"ar": "أسلوب رسمي بالأسماء."
+}
+}
+]
+},
+{
+"id": "g-c1-advanced-conditionals",
+"level": "C1",
+"title": {
+"en": "Advanced conditionals (Had I known…, But for…, Otherwise…)",
+"ar": "الشرط المتقدم (Had I known و But for و Otherwise)"
+},
+"summary": {
+"en": "Go beyond “if”: inverted conditionals (Should you need help…, Had I known…), but for, otherwise, provided that, unless, in case, supposing.",
+"ar": "اتعدى «if»: الشرط المقلوب (Should you need help… و Had I known…)، و but for، و otherwise، و provided that، و unless، و in case، و supposing."
+},
+"explain": [
+{
+"en": "Inverted conditionals (formal, no if): Should you need help, call me (= If you should need…). Were I in your position, I’d accept (= If I were…). Had I known, I would have come (= If I had known…). Negative: Had I not seen it…",
+"ar": "الشرط المقلوب (رسمي، من غير if): Should you need help, call me (يعني If you should need). و Were I in your position, I’d accept (يعني If I were). و Had I known, I would have come (يعني If I had known). والنفي: Had I not seen it…"
+},
+{
+"en": "But for + noun = if it weren’t / hadn’t been for: But for your help, we would have failed. Otherwise = if not: Hurry, otherwise we’ll miss the flight. Without + noun works the same: Without the bonus, I couldn’t afford it.",
+"ar": "But for + اسم = لولا: But for your help, we would have failed. و Otherwise = وإلا: Hurry, otherwise we’ll miss the flight. و Without + اسم نفس الفكرة: Without the bonus, I couldn’t afford it."
+},
+{
+"en": "Other conditions: unless = if not (Unless you pay, we stop). provided / providing that, as long as, on condition that = only if (You can go, provided that you finish). in case = as a precaution (Take an umbrella in case it rains). supposing / suppose / what if = imagine.",
+"ar": "شروط تانية: unless = إلا لو (Unless you pay, we stop). و provided that و as long as و on condition that = بشرط (You can go, provided that you finish). و in case = احتياطي (Take an umbrella in case it rains). و supposing و what if = افترض."
+}
+],
+"table": {
+"caption": {
+"en": "Beyond “if”",
+"ar": "أبعد من if"
+},
+"head": [
+"Form",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"Should + subject + verb",
+"formal 1st conditional",
+"Should you have questions, contact us."
+],
+[
+"Were + subject + to / adj",
+"formal 2nd conditional",
+"Were I rich, I’d travel."
+],
+[
+"Had + subject + 3rd form",
+"formal 3rd conditional",
+"Had we known, we’d have acted."
+],
+[
+"But for + noun",
+"if it weren’t for",
+"But for the rain, we’d have finished."
+],
+[
+"unless / provided that",
+"if not / only if",
+"Provided that it’s approved, we start."
+],
+[
+"in case / otherwise",
+"precaution / if not",
+"Save it, otherwise you’ll lose it."
+]
+]
+},
+"examples": [
+{
+"en": "Should you have any questions, please do not hesitate to contact me.",
+"ar": "لو عندك أي استفسار، متترددش تكلمني."
+},
+{
+"en": "Had we ordered the steel earlier, we would have saved 10%.",
+"ar": "لو كنا طلبنا الحديد بدري، كنا وفرنا 10%."
+},
+{
+"en": "But for the consultant’s delay, we would have finished on time.",
+"ar": "لولا تأخير الاستشاري، كنا خلصنا في الميعاد."
+},
+{
+"en": "We will start on Sunday, provided that the permit is issued.",
+"ar": "هنبدأ يوم الحد، بشرط التصريح يطلع."
+},
+{
+"en": "Back up your progress, otherwise you could lose it.",
+"ar": "خد نسخة احتياطية من تقدمك، وإلا ممكن يضيع."
+},
+{
+"en": "Take a jacket in case the office is cold.",
+"ar": "خد جاكت احتياطي لو المكتب ساقع."
+}
+],
+"mistakes": [
+{
+"wrong": "If I had known, I would come.",
+"right": "Had I known, I would have come.",
+"why": {
+"en": "3rd conditional → would have + 3rd form.",
+"ar": "التالتة ← would have + التصريف التالت."
+}
+},
+{
+"wrong": "Should you will need help, call me.",
+"right": "Should you need help, call me.",
+"why": {
+"en": "Should + base form.",
+"ar": "Should + الفعل الأصلي."
+}
+},
+{
+"wrong": "Unless you don’t pay, we stop.",
+"right": "Unless you pay, we stop.",
+"why": {
+"en": "unless already means if not — no double negative.",
+"ar": "unless معناها إلا لو — متضيفش نفي."
+}
+},
+{
+"wrong": "Take an umbrella if it rains. (as a precaution)",
+"right": "Take an umbrella in case it rains.",
+"why": {
+"en": "Precaution → in case.",
+"ar": "احتياطي ← in case."
+}
+}
+],
+"tips": [
+{
+"en": "Email gold: “Should you require any further information, please let me know.” — very professional.",
+"ar": "جملة ذهبية في الإيميل: «Should you require any further information, please let me know.» — محترفة جداً."
+},
+{
+"en": "Egyptian «لولا» = but for / if it weren’t for; «وإلا» = otherwise; «بشرط» = provided that; «احتياطي لو» = in case.",
+"ar": "«لولا» = but for أو if it weren’t for؛ «وإلا» = otherwise؛ «بشرط» = provided that؛ «احتياطي لو» = in case."
+},
+{
+"en": "Contracts use these constantly: “provided that”, “unless otherwise agreed”, “save as otherwise stated”.",
+"ar": "العقود بتستخدمهم على طول: «provided that» و «unless otherwise agreed» و «save as otherwise stated»."
+},
+{
+"en": "in case ≠ if: Take an umbrella in case it rains (take it now anyway). Take an umbrella if it rains (only when it rains).",
+"ar": "in case مش زي if: Take an umbrella in case it rains (خدها دلوقتي على أي حال). و Take an umbrella if it rains (لو نزل مطر بس)."
+},
+{
+"en": "Level-up trick: rewrite three “if” sentences from your emails using Should…, Had…, and provided that.",
+"ar": "حيلة للمستوى الأعلى: اكتب تلات جمل if من إيميلاتك تاني بـ Should… و Had… و provided that."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "___ you need help, call me.",
+"options": [
+"Should",
+"Had",
+"Were"
+],
+"answer": 0,
+"explain": {
+"en": "Formal 1st conditional → Should.",
+"ar": "الأولى الرسمية ← Should."
+}
+},
+{
+"type": "mcq",
+"q": "___ I known, I would have come.",
+"options": [
+"Should",
+"Had",
+"Were"
+],
+"answer": 1,
+"explain": {
+"en": "Formal 3rd conditional → Had.",
+"ar": "التالتة الرسمية ← Had."
+}
+},
+{
+"type": "mcq",
+"q": "___ I in your position, I’d accept.",
+"options": [
+"Were",
+"Had",
+"Should"
+],
+"answer": 0,
+"explain": {
+"en": "Formal 2nd conditional → Were.",
+"ar": "التانية الرسمية ← Were."
+}
+},
+{
+"type": "gap",
+"q": "But ___ your help, we would have failed.",
+"accepted": [
+"for"
+],
+"explain": {
+"en": "But for + noun.",
+"ar": "But for + اسم."
+}
+},
+{
+"type": "mcq",
+"q": "Hurry, ___ we’ll miss the flight.",
+"options": [
+"otherwise",
+"unless",
+"provided"
+],
+"answer": 0,
+"explain": {
+"en": "if not → otherwise.",
+"ar": "وإلا ← otherwise."
+}
+},
+{
+"type": "mcq",
+"q": "We’ll start, ___ that the permit is issued.",
+"options": [
+"unless",
+"provided",
+"in case"
+],
+"answer": 1,
+"explain": {
+"en": "only if → provided that.",
+"ar": "بشرط ← provided that."
+}
+},
+{
+"type": "mcq",
+"q": "Take an umbrella ___ it rains.",
+"options": [
+"in case",
+"unless",
+"otherwise"
+],
+"answer": 0,
+"explain": {
+"en": "Precaution → in case.",
+"ar": "احتياطي ← in case."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"Unless you don’t pay, we stop.",
+"Unless you pay, we stop.",
+"Unless you will pay, we stop."
+],
+"answer": 1,
+"explain": {
+"en": "No double negative.",
+"ar": "من غير نفي مزدوج."
+}
+},
+{
+"type": "order",
+"tokens": [
+"Had",
+"we",
+"ordered earlier,",
+"we would have saved money"
+],
+"answer": "Had we ordered earlier, we would have saved money",
+"explain": {
+"en": "Had + subject + 3rd form, would have…",
+"ar": "Had + الفاعل + التصريف التالت، would have…"
+}
+},
+{
+"type": "order",
+"tokens": [
+"Should",
+"you",
+"have any questions,",
+"please contact me"
+],
+"answer": "Should you have any questions, please contact me",
+"explain": {
+"en": "Should + subject + verb, imperative.",
+"ar": "Should + الفاعل + الفعل، أمر."
+}
+}
+]
+},
+{
+"id": "g-c1-discourse-hedging",
+"level": "C1",
+"title": {
+"en": "Discourse markers and hedging (Actually, To be honest, It seems that…)",
+"ar": "أدوات الخطاب والتحفّظ (Actually و It seems that)"
+},
+"summary": {
+"en": "Organise what you say and soften strong claims: Actually…, Anyway…, As I was saying… / It seems that…, This may suggest…, To some extent…",
+"ar": "نظّم كلامك وخفف الأحكام القوية: Actually… و Anyway… و As I was saying… و It seems that… و This may suggest… و To some extent…"
+},
+"explain": [
+{
+"en": "Discourse markers guide the listener: correcting (Actually, In fact), changing topic (Anyway, By the way), returning (As I was saying), giving opinion (To be honest, Frankly, Personally), adding (What’s more, Besides), conceding (Admittedly, Mind you), summarising (All in all, In short).",
+"ar": "أدوات الخطاب بتوجّه اللي بيسمعك: تصحيح (Actually و In fact)، تغيير الموضوع (Anyway و By the way)، الرجوع (As I was saying)، الرأي (To be honest و Frankly و Personally)، الإضافة (What’s more و Besides)، الاعتراف (Admittedly و Mind you)، التلخيص (All in all و In short)."
+},
+{
+"en": "Hedging = making a claim less absolute, which sounds careful and professional: It seems / appears that… This may / might / could indicate… It is likely / possible that… To some extent… Tends to… Arguably… Approximately…",
+"ar": "التحفّظ = تخلي الكلام أقل قطعية، وده بيبان دقيق ومحترف: It seems / appears that… و This may / might / could indicate… و It is likely / possible that… و To some extent… و tends to… و Arguably…"
+},
+{
+"en": "Compare: “The contractor caused the delay.” (strong) vs “It appears that the delay was largely caused by the contractor.” (hedged). Hedging protects you when you are not 100% sure — useful in claims and reports.",
+"ar": "قارن: «The contractor caused the delay» (قاطعة) و «It appears that the delay was largely caused by the contractor» (متحفظة). التحفّظ بيحميك لما متكونش متأكد 100% — مفيد في المطالبات والتقارير."
+}
+],
+"table": {
+"caption": {
+"en": "Markers and hedges",
+"ar": "أدوات الخطاب والتحفّظ"
+},
+"head": [
+"Job",
+"Expressions"
+],
+"rows": [
+[
+"correct / contrast",
+"Actually, In fact, As a matter of fact"
+],
+[
+"change / return to topic",
+"Anyway, By the way, As I was saying"
+],
+[
+"give opinion",
+"To be honest, Frankly, Personally, If you ask me"
+],
+[
+"concede",
+"Admittedly, Mind you, Granted"
+],
+[
+"hedge (verbs)",
+"seems, appears, tends to, may, might, could, suggest, indicate"
+],
+[
+"hedge (adverbs / phrases)",
+"likely, possibly, arguably, to some extent, approximately, largely"
+]
+]
+},
+"examples": [
+{
+"en": "Actually, the meeting is on Tuesday, not Monday.",
+"ar": "في الحقيقة الاجتماع يوم التلات مش الاتنين."
+},
+{
+"en": "Anyway, let’s get back to the budget.",
+"ar": "المهم، خلينا نرجع للميزانية."
+},
+{
+"en": "To be honest, I don’t think the price is fair.",
+"ar": "بصراحة مش شايف إن السعر عادل."
+},
+{
+"en": "It appears that the delay was caused by late approvals.",
+"ar": "يبدو إن التأخير كان بسبب تأخر الاعتمادات."
+},
+{
+"en": "These figures may suggest a slight overrun.",
+"ar": "الأرقام دي ممكن تدل على تجاوز بسيط."
+},
+{
+"en": "Admittedly, we made mistakes, but the result was good.",
+"ar": "معترفين إننا غلطنا، بس النتيجة كانت كويسة."
+}
+],
+"mistakes": [
+{
+"wrong": "Actually, I agree with you completely. (no contrast)",
+"right": "I agree with you completely. / In fact, I’d go further.",
+"why": {
+"en": "Actually signals correction / surprise, not just “really”.",
+"ar": "Actually معناها تصحيح أو مفاجأة، مش «بجد» بس."
+}
+},
+{
+"wrong": "It seems that the delay maybe caused by…",
+"right": "It seems that the delay may have been caused by…",
+"why": {
+"en": "may (verb) vs maybe (adverb).",
+"ar": "may فعل و maybe ظرف."
+}
+},
+{
+"wrong": "The contractor is 100% responsible. (not proven)",
+"right": "The contractor appears to be largely responsible.",
+"why": {
+"en": "Hedge claims you can’t fully prove.",
+"ar": "اتحفّظ في الكلام اللي مش قادر تثبته كامل."
+}
+},
+{
+"wrong": "By the way, as I was saying, anyway…",
+"right": "Anyway, as I was saying…",
+"why": {
+"en": "Use one marker at a time.",
+"ar": "استخدم أداة واحدة في المرة."
+}
+}
+],
+"tips": [
+{
+"en": "“Actually” is a false friend for Arabic speakers — it means «في الحقيقة / بالعكس», not «حالياً» (that’s currently).",
+"ar": "«Actually» صديق كداب — معناها «في الحقيقة» أو «بالعكس»، مش «حالياً» (دي currently)."
+},
+{
+"en": "In claims and disputes, hedging is your friend: “It would appear that…”, “On the basis of the information available…”.",
+"ar": "في المطالبات والنزاعات، التحفّظ صاحبك: «It would appear that…» و «On the basis of the information available…»."
+},
+{
+"en": "Don’t over-hedge: “It may possibly perhaps seem…” sounds weak. One hedge per claim is enough.",
+"ar": "متكترش تحفّظ: «It may possibly perhaps seem…» بتبان ضعيفة. تحفّظ واحد لكل جملة كفاية."
+},
+{
+"en": "In speech, markers buy you thinking time: “Well…”, “Let me think…”, “The thing is…”.",
+"ar": "في الكلام، الأدوات دي بتديك وقت تفكر: «Well…» و «Let me think…» و «The thing is…»."
+},
+{
+"en": "Level-up trick: take a strong sentence from a report and write three hedged versions — then pick the one that matches your evidence.",
+"ar": "حيلة للمستوى الأعلى: خد جملة قاطعة من تقرير واكتبها بتلات طرق متحفظة، واختار اللي على قد الدليل اللي معاك."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "___, the meeting is on Tuesday, not Monday. (correction)",
+"options": [
+"Actually",
+"Anyway",
+"Besides"
+],
+"answer": 0,
+"explain": {
+"en": "Correction → Actually.",
+"ar": "تصحيح ← Actually."
+}
+},
+{
+"type": "mcq",
+"q": "___, let’s get back to the budget. (change topic)",
+"options": [
+"Admittedly",
+"Anyway",
+"Frankly"
+],
+"answer": 1,
+"explain": {
+"en": "Return / change topic → Anyway.",
+"ar": "رجوع للموضوع ← Anyway."
+}
+},
+{
+"type": "mcq",
+"q": "Which is hedged?",
+"options": [
+"The contractor caused the delay.",
+"It appears that the contractor caused the delay.",
+"The contractor definitely caused it."
+],
+"answer": 1,
+"explain": {
+"en": "It appears that… = hedging.",
+"ar": "It appears that… = تحفّظ."
+}
+},
+{
+"type": "gap",
+"q": "These figures ___ suggest an overrun. (modal, possibility)",
+"accepted": [
+"may",
+"might",
+"could"
+],
+"explain": {
+"en": "Hedge with may / might / could.",
+"ar": "تحفّظ بـ may أو might أو could."
+}
+},
+{
+"type": "mcq",
+"q": "“Actually” means…",
+"options": [
+"currently",
+"in fact / in reality",
+"usually"
+],
+"answer": 1,
+"explain": {
+"en": "Actually = in fact (not currently).",
+"ar": "Actually = في الحقيقة مش حالياً."
+}
+},
+{
+"type": "mcq",
+"q": "___, we made mistakes, but the result was good. (conceding)",
+"options": [
+"Admittedly",
+"Anyway",
+"By the way"
+],
+"answer": 0,
+"explain": {
+"en": "Conceding → Admittedly.",
+"ar": "اعتراف ← Admittedly."
+}
+},
+{
+"type": "gap",
+"q": "To some ___, I agree with you.",
+"accepted": [
+"extent"
+],
+"explain": {
+"en": "To some extent = partly.",
+"ar": "To some extent = لحد ما."
+}
+},
+{
+"type": "mcq",
+"q": "Prices ___ to rise in summer. (general pattern, hedged)",
+"options": [
+"tend",
+"must",
+"are sure"
+],
+"answer": 0,
+"explain": {
+"en": "tend to = usually, hedged.",
+"ar": "tend to = غالباً."
+}
+},
+{
+"type": "order",
+"tokens": [
+"that",
+"It appears",
+"the delay",
+"was caused by",
+"late approvals"
+],
+"answer": "It appears that the delay was caused by late approvals",
+"explain": {
+"en": "Hedge + that + clause.",
+"ar": "تحفّظ + that + جملة."
+}
+},
+{
+"type": "order",
+"tokens": [
+"To be honest,",
+"I",
+"don't think",
+"the price is fair"
+],
+"answer": "To be honest, I don't think the price is fair",
+"explain": {
+"en": "Opinion marker + clause.",
+"ar": "أداة رأي + جملة."
+}
+}
+]
+},
+{
+"id": "g-c1-future-in-past",
+"level": "C1",
+"title": {
+"en": "Future in the past (I knew it would…, We were going to…)",
+"ar": "المستقبل في الماضي (كنت عارف إنه هيـ…)"
+},
+"summary": {
+"en": "Talk about the future as it was seen from a past moment: I knew it would rain. We were going to call you, but… The meeting was to start at 10. He was about to leave when…",
+"ar": "تتكلم عن المستقبل زي ما كان باين من لحظة في الماضي: I knew it would rain و We were going to call you, but… و The meeting was to start at 10 و He was about to leave when…"
+},
+"explain": [
+{
+"en": "would = will seen from the past: I thought you would like it. She promised she would help. Reported speech uses this a lot: He said the steel would arrive on Monday.",
+"ar": "would = will من وجهة نظر الماضي: I thought you would like it و She promised she would help. والكلام المنقول بيستخدمها كتير: He said the steel would arrive on Monday."
+},
+{
+"en": "was / were going to = a past plan or prediction, often one that didn’t happen: We were going to visit you, but the car broke down. I knew it was going to be a long day.",
+"ar": "was / were going to = خطة أو توقع في الماضي، غالباً محصلش: We were going to visit you, but the car broke down و I knew it was going to be a long day."
+},
+{
+"en": "Also: was / were about to = very soon (I was about to call you when you rang). was / were to + verb = a formal arrangement or destiny (The meeting was to start at 10. He was to become the CEO years later.). Past continuous for arrangements: We were leaving the next day.",
+"ar": "وكمان: was / were about to = خلاص كان هيحصل (I was about to call you when you rang). و was / were to + فعل = ترتيب رسمي أو قدر (The meeting was to start at 10 و He was to become the CEO years later). والماضي المستمر للمواعيد: We were leaving the next day."
+}
+],
+"table": {
+"caption": {
+"en": "Future seen from the past",
+"ar": "المستقبل من الماضي"
+},
+"head": [
+"Now",
+"From the past",
+"Meaning"
+],
+"rows": [
+[
+"It will rain.",
+"I knew it would rain.",
+"prediction"
+],
+[
+"We’re going to call.",
+"We were going to call (but…).",
+"plan (often failed)"
+],
+[
+"I’m about to leave.",
+"I was about to leave when…",
+"very near future"
+],
+[
+"The meeting is to start at 10.",
+"The meeting was to start at 10.",
+"formal arrangement"
+],
+[
+"We’re leaving tomorrow.",
+"We were leaving the next day.",
+"arrangement"
+],
+[
+"He will become CEO.",
+"He was to become CEO.",
+"destiny (it happened)"
+]
+]
+},
+"examples": [
+{
+"en": "I knew the project would be a success.",
+"ar": "كنت عارف إن المشروع هينجح."
+},
+{
+"en": "We were going to visit you, but our flight was cancelled.",
+"ar": "كنا ناويين نزوركم، بس الطيارة اتلغت."
+},
+{
+"en": "I was about to call you when your message arrived.",
+"ar": "كنت لسه هكلمك لما رسالتك وصلت."
+},
+{
+"en": "The handover was to take place in June.",
+"ar": "كان المفروض التسليم يتم في يونيو."
+},
+{
+"en": "Little did he know that he was to become a famous engineer.",
+"ar": "مكانش يعرف إنه هيبقى مهندس مشهور."
+},
+{
+"en": "She said she would send the invoice the next day.",
+"ar": "قالت إنها هتبعت الفاتورة تاني يوم."
+}
+],
+"mistakes": [
+{
+"wrong": "I knew it will rain.",
+"right": "I knew it would rain.",
+"why": {
+"en": "Past view → would.",
+"ar": "من الماضي ← would."
+}
+},
+{
+"wrong": "We were going to call you, and we called. (plan happened)",
+"right": "We called you, as planned.",
+"why": {
+"en": "was going to usually means the plan didn’t happen.",
+"ar": "was going to غالباً معناها الخطة محصلتش."
+}
+},
+{
+"wrong": "I was about calling you.",
+"right": "I was about to call you.",
+"why": {
+"en": "be about + to + verb.",
+"ar": "be about + to + فعل."
+}
+},
+{
+"wrong": "He said the steel arrives on Monday. (reported, past)",
+"right": "He said the steel would arrive on Monday.",
+"why": {
+"en": "Reported future → would.",
+"ar": "مستقبل منقول ← would."
+}
+}
+],
+"tips": [
+{
+"en": "Egyptian «كنت ناوي…» = I was going to…; «كنت لسه هـ…» = I was about to…; «كنت عارف إنه هيـ…» = I knew it would…",
+"ar": "«كنت ناوي…» = I was going to…؛ «كنت لسه هـ…» = I was about to…؛ «كنت عارف إنه هيـ…» = I knew it would…"
+},
+{
+"en": "“I was going to…, but…” is a polite way to explain a change of plan: “I was going to send it today, but I’m waiting for the final figures.”",
+"ar": "«I was going to…, but…» طريقة مؤدبة تشرح بيها تغيير الخطة: «I was going to send it today, but I’m waiting for the final figures.»"
+},
+{
+"en": "was to + verb is literary and formal — common in biographies and history: “He was to remain in Egypt for 20 years.”",
+"ar": "was to + فعل أدبي ورسمي — منتشر في السير الذاتية والتاريخ: «He was to remain in Egypt for 20 years.»"
+},
+{
+"en": "Delay analysis uses it: “The works were to be completed by March, but…”.",
+"ar": "تحليل التأخير بيستخدمه: «The works were to be completed by March, but…»."
+},
+{
+"en": "Level-up trick: tell the story of a plan that changed (a trip, a job) using was going to, was about to, and would.",
+"ar": "حيلة للمستوى الأعلى: احكي قصة خطة اتغيرت (سفرية أو شغلانة) بـ was going to و was about to و would."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "I knew it ___ rain.",
+"options": [
+"will",
+"would",
+"is going"
+],
+"answer": 1,
+"explain": {
+"en": "Future from the past → would.",
+"ar": "مستقبل من الماضي ← would."
+}
+},
+{
+"type": "mcq",
+"q": "We ___ visit you, but our flight was cancelled.",
+"options": [
+"were going to",
+"will",
+"are about to"
+],
+"answer": 0,
+"explain": {
+"en": "Failed past plan → were going to.",
+"ar": "خطة محصلتش ← were going to."
+}
+},
+{
+"type": "gap",
+"q": "I was about ___ call you when you rang.",
+"accepted": [
+"to"
+],
+"explain": {
+"en": "be about + to + verb.",
+"ar": "be about + to + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "The handover ___ take place in June. (formal arrangement)",
+"options": [
+"was to",
+"would to",
+"was going"
+],
+"answer": 0,
+"explain": {
+"en": "Formal → was to + verb.",
+"ar": "رسمي ← was to + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "She said she ___ send it the next day.",
+"options": [
+"will",
+"would",
+"is going to"
+],
+"answer": 1,
+"explain": {
+"en": "Reported future → would.",
+"ar": "مستقبل منقول ← would."
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"I was about calling you.",
+"I was about to call you.",
+"I was about call you."
+],
+"answer": 1,
+"explain": {
+"en": "be about to + verb.",
+"ar": "be about to + فعل."
+}
+},
+{
+"type": "gap",
+"q": "I thought you ___ like it. (future from the past)",
+"accepted": [
+"would"
+],
+"explain": {
+"en": "would.",
+"ar": "would."
+}
+},
+{
+"type": "mcq",
+"q": "He ___ become CEO years later. (destiny)",
+"options": [
+"was to",
+"was going",
+"would to"
+],
+"answer": 0,
+"explain": {
+"en": "Destiny → was to + verb.",
+"ar": "قدر ← was to + فعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"was going to",
+"I",
+"send it today,",
+"but I'm waiting"
+],
+"answer": "I was going to send it today, but I'm waiting",
+"explain": {
+"en": "was going to + verb, but…",
+"ar": "was going to + فعل، but…"
+}
+},
+{
+"type": "order",
+"tokens": [
+"would",
+"I knew",
+"the project",
+"be a success"
+],
+"answer": "I knew the project would be a success",
+"explain": {
+"en": "I knew + subject + would + verb.",
+"ar": "I knew + الفاعل + would + فعل."
+}
+}
+]
+},
+{
+"id": "g-c1-rather-better",
+"level": "C1",
+"title": {
+"en": "needn’t have, would rather, had better",
+"ar": "needn’t have و would rather و had better"
+},
+"summary": {
+"en": "Three small structures with big meaning: You needn’t have come (but you did). I’d rather stay home. You’d better leave now.",
+"ar": "تلات تراكيب صغيرة معناها كبير: You needn’t have come (بس إنت جيت) و I’d rather stay home و You’d better leave now."
+},
+"explain": [
+{
+"en": "needn’t have + 3rd form = you did it, but it wasn’t necessary: You needn’t have bought a gift. Compare didn’t need to + verb = it wasn’t necessary (and usually you didn’t do it): I didn’t need to wait, so I left.",
+"ar": "needn’t have + التصريف التالت = عملتها بس مكانش ليها لازمة: You needn’t have bought a gift. قارن بـ didn’t need to + فعل = مكانش ضروري (وغالباً معملتهاش): I didn’t need to wait, so I left."
+},
+{
+"en": "would rather (’d rather) = prefer. Same subject: would rather + verb (I’d rather walk. I’d rather not say.). Different subject: would rather + subject + past (I’d rather you didn’t smoke here.). Compare: I’d rather tea than coffee.",
+"ar": "would rather (’d rather) = أفضّل. لنفس الشخص: would rather + فعل (I’d rather walk و I’d rather not say). لشخص تاني: would rather + فاعل + ماضي (I’d rather you didn’t smoke here)."
+},
+{
+"en": "had better (’d better) + verb = strong advice or a warning about now / the near future: You’d better leave now or you’ll miss the flight. Negative: You’d better not be late. It’s stronger than should — it suggests a bad result.",
+"ar": "had better (’d better) + فعل = نصيحة قوية أو تحذير للحاضر أو المستقبل القريب: You’d better leave now or you’ll miss the flight. والنفي: You’d better not be late. أقوى من should — بيلمّح لنتيجة وحشة."
+}
+],
+"table": {
+"caption": {
+"en": "Forms",
+"ar": "الأشكال"
+},
+"head": [
+"Structure",
+"Meaning",
+"Example"
+],
+"rows": [
+[
+"needn’t have + 3rd form",
+"done, but unnecessary",
+"You needn’t have waited."
+],
+[
+"didn’t need to + verb",
+"not necessary (often not done)",
+"I didn’t need to pay."
+],
+[
+"would rather + verb",
+"prefer (same subject)",
+"I’d rather stay home."
+],
+[
+"would rather + subject + past",
+"prefer someone else did",
+"I’d rather you called first."
+],
+[
+"had better + verb",
+"strong advice / warning",
+"You’d better hurry."
+],
+[
+"had better not + verb",
+"warning: don’t",
+"You’d better not forget."
+]
+]
+},
+"examples": [
+{
+"en": "You needn’t have brought food — we ordered pizza.",
+"ar": "مكانش له لازمة تجيب أكل — إحنا طلبنا بيتزا."
+},
+{
+"en": "I didn’t need to go to the office, so I worked from home.",
+"ar": "مكانش ضروري أروح المكتب، فاشتغلت من البيت."
+},
+{
+"en": "I’d rather take the metro than drive.",
+"ar": "أفضّل آخد المترو بدل ما أسوق."
+},
+{
+"en": "I’d rather you didn’t share this report yet.",
+"ar": "أفضّل متبعتش التقرير ده دلوقتي."
+},
+{
+"en": "You’d better submit the claim before the deadline.",
+"ar": "أحسنلك تقدم المطالبة قبل الميعاد."
+},
+{
+"en": "We’d better not tell him until it’s confirmed.",
+"ar": "الأحسن منقولوش لحد ما يتأكد."
+}
+],
+"mistakes": [
+{
+"wrong": "You needn’t have to come.",
+"right": "You needn’t have come.",
+"why": {
+"en": "needn’t have + 3rd form (no to).",
+"ar": "needn’t have + التصريف التالت من غير to."
+}
+},
+{
+"wrong": "I’d rather to stay home.",
+"right": "I’d rather stay home.",
+"why": {
+"en": "would rather + base verb (no to).",
+"ar": "would rather + الفعل من غير to."
+}
+},
+{
+"wrong": "I’d rather you don’t smoke here.",
+"right": "I’d rather you didn’t smoke here.",
+"why": {
+"en": "Different subject → past form.",
+"ar": "شخص تاني ← صيغة الماضي."
+}
+},
+{
+"wrong": "You had better to go.",
+"right": "You had better go.",
+"why": {
+"en": "had better + base verb (no to).",
+"ar": "had better + الفعل من غير to."
+}
+}
+],
+"tips": [
+{
+"en": "Egyptian «مكانش له لازمة» (بعد ما حصل) = needn’t have; «أفضّل» = I’d rather; «أحسنلك» = You’d better.",
+"ar": "«مكانش له لازمة» بعد ما الحاجة حصلت = needn’t have؛ «أفضّل» = I’d rather؛ «أحسنلك» = You’d better."
+},
+{
+"en": "’d can be had or would: I’d better = I had better; I’d rather = I would rather. The verb after both is bare.",
+"ar": "’d ممكن تكون had أو would: I’d better = I had better و I’d rather = I would rather. والفعل بعدهم الاتنين من غير to."
+},
+{
+"en": "had better sounds strong — with your manager use “It might be better to…” or “I’d suggest…” instead.",
+"ar": "had better قوية — مع مديرك استخدم «It might be better to…» أو «I’d suggest…» بدلها."
+},
+{
+"en": "Polite refusal: “I’d rather not, if you don’t mind.” is soft and natural.",
+"ar": "رفض بأدب: «I’d rather not, if you don’t mind.» لطيفة وطبيعية."
+},
+{
+"en": "Level-up trick: make 3 sentences about your weekend with I’d rather, 3 warnings for your son with You’d better, and 2 with needn’t have.",
+"ar": "حيلة للمستوى الأعلى: اعمل 3 جمل عن الويك إند بـ I’d rather، و3 تحذيرات لابنك بـ You’d better، وجملتين بـ needn’t have."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "You ___ brought a gift, but thank you!",
+"options": [
+"needn’t have",
+"didn’t need",
+"hadn’t better"
+],
+"answer": 0,
+"explain": {
+"en": "Done but unnecessary → needn’t have.",
+"ar": "اتعملت ومكانش ليها لازمة ← needn’t have."
+}
+},
+{
+"type": "mcq",
+"q": "I ___ to wait, so I left early.",
+"options": [
+"needn’t have",
+"didn’t need",
+"would rather"
+],
+"answer": 1,
+"explain": {
+"en": "Not necessary, not done → didn’t need to.",
+"ar": "مكانش ضروري ومتعملتش ← didn’t need to."
+}
+},
+{
+"type": "mcq",
+"q": "I’d rather ___ home tonight.",
+"options": [
+"stay",
+"to stay",
+"staying"
+],
+"answer": 0,
+"explain": {
+"en": "would rather + base verb.",
+"ar": "would rather + الفعل."
+}
+},
+{
+"type": "mcq",
+"q": "I’d rather you ___ smoke here.",
+"options": [
+"don’t",
+"didn’t",
+"not"
+],
+"answer": 1,
+"explain": {
+"en": "Different subject → past.",
+"ar": "شخص تاني ← ماضي."
+}
+},
+{
+"type": "gap",
+"q": "You’d ___ hurry or you’ll miss the flight.",
+"accepted": [
+"better"
+],
+"explain": {
+"en": "had better + verb.",
+"ar": "had better + فعل."
+}
+},
+{
+"type": "mcq",
+"q": "You had better ___ late again.",
+"options": [
+"not be",
+"not to be",
+"don’t be"
+],
+"answer": 0,
+"explain": {
+"en": "had better not + base verb.",
+"ar": "had better not + الفعل."
+}
+},
+{
+"type": "gap",
+"q": "I’d ___ not say, if you don’t mind.",
+"accepted": [
+"rather"
+],
+"explain": {
+"en": "I’d rather not…",
+"ar": "I’d rather not…"
+}
+},
+{
+"type": "mcq",
+"q": "Which is correct?",
+"options": [
+"You had better to go.",
+"You had better go.",
+"You had better going."
+],
+"answer": 1,
+"explain": {
+"en": "had better + base verb.",
+"ar": "had better + الفعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"rather",
+"I'd",
+"take the metro",
+"than drive"
+],
+"answer": "I'd rather take the metro than drive",
+"explain": {
+"en": "would rather + verb + than + verb.",
+"ar": "would rather + فعل + than + فعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"better",
+"You'd",
+"submit it",
+"before the deadline"
+],
+"answer": "You'd better submit it before the deadline",
+"explain": {
+"en": "had better + verb.",
+"ar": "had better + فعل."
+}
+}
+]
+},
+{
+"id": "g-c1-fronting",
+"level": "C1",
+"title": {
+"en": "Fronting and complex noun phrases",
+"ar": "التقديم وأشباه الجمل الاسمية المعقدة"
+},
+"summary": {
+"en": "Move information to the front for emphasis or flow (This I don’t understand. Standing at the gate was the inspector.) and pack information into noun phrases (a newly built, fully air-conditioned site office).",
+"ar": "قدّم المعلومة لأول الجملة للتأكيد أو لربط الكلام (This I don’t understand و Standing at the gate was the inspector)، واختصر المعلومات في أشباه جمل اسمية (a newly built, fully air-conditioned site office)."
+},
+"explain": [
+{
+"en": "Fronting = putting something other than the subject first to emphasise it or link it to what came before: This report I wrote myself. What he said I can’t repeat. Strange as it may seem, the cheapest option was the best. Much as I like him, I can’t agree.",
+"ar": "التقديم = تحط حاجة غير الفاعل في الأول عشان تأكدها أو تربطها باللي قبلها: This report I wrote myself و Strange as it may seem, the cheapest option was the best و Much as I like him, I can’t agree."
+},
+{
+"en": "Fronting a place or participle often inverts subject and verb (formal, written): On the table lay a letter. Standing at the gate was the inspector. Attached is the invoice. Enclosed are the drawings.",
+"ar": "تقديم المكان أو اسم الفاعل بيقلب الفاعل والفعل غالباً (رسمي ومكتوب): On the table lay a letter و Standing at the gate was the inspector و Attached is the invoice و Enclosed are the drawings."
+},
+{
+"en": "Complex noun phrases pack information before and after the noun: determiner + adverb + adjective + noun modifier + NOUN + prepositional phrase / participle / relative clause: the recently approved variation order for the east car park submitted by the contractor last month.",
+"ar": "أشباه الجمل الاسمية المعقدة بتجمع معلومات قبل الاسم وبعده: أداة + ظرف + صفة + اسم واصف + الاسم + حرف جر أو اسم فاعل أو جملة موصولة: the recently approved variation order for the east car park submitted by the contractor last month."
+}
+],
+"table": {
+"caption": {
+"en": "Patterns",
+"ar": "الأنماط"
+},
+"head": [
+"Pattern",
+"Example"
+],
+"rows": [
+[
+"object fronted",
+"This point I strongly disagree with."
+],
+[
+"adjective + as + subject + verb",
+"Tired as she was, she kept working."
+],
+[
+"place + verb + subject",
+"Behind the site office stands the batching plant."
+],
+[
+"participle + be + subject",
+"Attached is the revised schedule."
+],
+[
+"pre-modification",
+"a newly built, fully air-conditioned office"
+],
+[
+"post-modification",
+"the delay caused by the late approval of the drawings"
+]
+]
+},
+"examples": [
+{
+"en": "Attached is the updated cost report for November.",
+"ar": "مرفق تقرير التكاليف المحدّث لشهر نوفمبر."
+},
+{
+"en": "Tired as he was, he finished the presentation.",
+"ar": "مع إنه كان تعبان، خلّص العرض."
+},
+{
+"en": "This part of the claim we accept; the rest we reject.",
+"ar": "الجزء ده من المطالبة بنقبله؛ والباقي بنرفضه."
+},
+{
+"en": "Next to the main gate is the security cabin.",
+"ar": "جنب البوابة الرئيسية كابينة الأمن."
+},
+{
+"en": "The recently completed stadium has 60,000 seats.",
+"ar": "الاستاد اللي خلص قريب فيه 60,000 كرسي."
+},
+{
+"en": "The main reason for the delay was the late approval of the shop drawings.",
+"ar": "السبب الرئيسي للتأخير كان تأخر اعتماد الرسومات التنفيذية."
+}
+],
+"mistakes": [
+{
+"wrong": "Attached the invoice is.",
+"right": "Attached is the invoice.",
+"why": {
+"en": "Participle + be + subject.",
+"ar": "اسم المفعول + be + الفاعل."
+}
+},
+{
+"wrong": "Tired as was he, he finished.",
+"right": "Tired as he was, he finished.",
+"why": {
+"en": "adjective + as + subject + verb (no inversion).",
+"ar": "صفة + as + فاعل + فعل (من غير قلب)."
+}
+},
+{
+"wrong": "the approved recently variation",
+"right": "the recently approved variation",
+"why": {
+"en": "Adverb before the adjective.",
+"ar": "الظرف قبل الصفة."
+}
+},
+{
+"wrong": "Much as I like him, but I can’t agree.",
+"right": "Much as I like him, I can’t agree.",
+"why": {
+"en": "Much as = although — don’t add but.",
+"ar": "Much as = رغم إن — متضيفش but."
+}
+}
+],
+"tips": [
+{
+"en": "Email openings: “Attached is…”, “Enclosed please find…”, “Further to our meeting, …” — fronting makes them crisp.",
+"ar": "بدايات الإيميل: «Attached is…» و «Enclosed please find…» و «Further to our meeting, …» — التقديم بيخليها مختصرة وواضحة."
+},
+{
+"en": "Arabic often starts with the object or place naturally (المرفق هو… / جنب البوابة…) — English needs a special pattern for that, so learn these few.",
+"ar": "العربي كتير بيبدأ بالمفعول أو المكان طبيعي (المرفق هو… أو جنب البوابة…) — الإنجليزي محتاج نمط مخصوص لده، فاحفظ الأنماط دي."
+},
+{
+"en": "Long noun phrases are normal in reports but tiring in speech — when speaking, split them into two short sentences.",
+"ar": "أشباه الجمل الاسمية الطويلة عادية في التقارير بس متعبة في الكلام — وإنت بتتكلم قسّمها لجملتين قصيرين."
+},
+{
+"en": "Order before a noun: opinion → size → age → shape → colour → origin → material → purpose + NOUN: a lovely small old round wooden dining table.",
+"ar": "ترتيب الصفات قبل الاسم: رأي ← حجم ← عمر ← شكل ← لون ← أصل ← خامة ← غرض + الاسم: a lovely small old round wooden dining table."
+},
+{
+"en": "Level-up trick: take the first paragraph of your last report and rewrite it with one fronted sentence and two richer noun phrases.",
+"ar": "حيلة للمستوى الأعلى: خد أول فقرة من آخر تقرير واكتبها تاني بجملة مقدَّمة واحدة واتنين أشباه جمل اسمية أغنى."
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"q": "___ is the revised schedule.",
+"options": [
+"Attached",
+"Attaching",
+"Attach"
+],
+"answer": 0,
+"explain": {
+"en": "Participle + be + subject.",
+"ar": "اسم المفعول + be + الفاعل."
+}
+},
+{
+"type": "mcq",
+"q": "Tired as ___, he finished the job.",
+"options": [
+"was he",
+"he was",
+"he is being"
+],
+"answer": 1,
+"explain": {
+"en": "adjective + as + subject + verb.",
+"ar": "صفة + as + فاعل + فعل."
+}
+},
+{
+"type": "gap",
+"q": "Much ___ I like him, I can’t agree.",
+"accepted": [
+"as"
+],
+"explain": {
+"en": "Much as = although.",
+"ar": "Much as = رغم إن."
+}
+},
+{
+"type": "mcq",
+"q": "Next to the gate ___ the security cabin.",
+"options": [
+"is",
+"are",
+"it is"
+],
+"answer": 0,
+"explain": {
+"en": "Place + verb + subject (singular).",
+"ar": "مكان + فعل + فاعل (مفرد)."
+}
+},
+{
+"type": "mcq",
+"q": "Which noun phrase is correct?",
+"options": [
+"the approved recently variation",
+"the recently approved variation",
+"the variation recently approved it"
+],
+"answer": 1,
+"explain": {
+"en": "Adverb + adjective + noun.",
+"ar": "ظرف + صفة + اسم."
+}
+},
+{
+"type": "mcq",
+"q": "Which shows fronting for emphasis?",
+"options": [
+"I don’t understand this.",
+"This I don’t understand.",
+"I this don’t understand."
+],
+"answer": 1,
+"explain": {
+"en": "Object moved to the front.",
+"ar": "المفعول اتقدم للأول."
+}
+},
+{
+"type": "gap",
+"q": "The delay ___ (cause) by the late approval cost us two weeks.",
+"accepted": [
+"caused"
+],
+"explain": {
+"en": "Post-modifying participle → 3rd form.",
+"ar": "اسم مفعول بعد الاسم ← التصريف التالت."
+}
+},
+{
+"type": "mcq",
+"q": "Strange ___ it may seem, the cheapest option was best.",
+"options": [
+"as",
+"that",
+"like"
+],
+"answer": 0,
+"explain": {
+"en": "adjective + as + subject + may…",
+"ar": "صفة + as + فاعل + may…"
+}
+},
+{
+"type": "order",
+"tokens": [
+"is",
+"Attached",
+"the updated",
+"cost report"
+],
+"answer": "Attached is the updated cost report",
+"explain": {
+"en": "Participle + be + subject.",
+"ar": "اسم المفعول + be + الفاعل."
+}
+},
+{
+"type": "order",
+"tokens": [
+"as",
+"Tired",
+"he was,",
+"he finished"
+],
+"answer": "Tired as he was, he finished",
+"explain": {
+"en": "adjective + as + subject + verb, main clause.",
+"ar": "صفة + as + فاعل + فعل، الجملة الأساسية."
+}
+}
+]
+}
+]
+}

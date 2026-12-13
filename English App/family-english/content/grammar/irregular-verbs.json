@@ -1,0 +1,2652 @@
+{
+"schema": "family-english-verbs",
+"schemaVersion": 1,
+"intro": {
+"en": "English has about 200 common irregular verbs. You don’t need to memorise a random list: most of them follow a few sound patterns. Learn one group at a time, say the three forms aloud in rhythm, then practise.",
+"ar": "الإنجليزي فيه حوالي 200 فعل شاذ مستخدم. مش محتاج تحفظ لستة عشوائية: معظمهم ماشيين على أنماط صوت قليلة. اتعلم مجموعة مجموعة، وقول التلات تصريفات بصوت عالي بإيقاع، وبعدين اتدرب."
+},
+"usage": {
+"en": "Form 1 (base): I go. Form 2 (past simple): I went yesterday. Form 3 (past participle): I have gone · It was written (perfect tenses and passive).",
+"ar": "التصريف الأول (المصدر): I go. التاني (الماضي البسيط): I went yesterday. التالت (اسم المفعول): I have gone · It was written (الأزمنة التامة والمبني للمجهول)."
+},
+"groups": [
+{
+"id": "same",
+"title": {
+"en": "Same, same, same",
+"ar": "نفس الشكل في التلاتة"
+},
+"tip": {
+"en": "Many short verbs ending in -t or -d never change: cut–cut–cut, put–put–put. Say them in a rhythm: “cut, cut, cut”.",
+"ar": "أفعال قصيرة كتير بتخلص بـ t أو d مش بتتغير خالص: cut–cut–cut و put–put–put. قولها بإيقاع: «cut, cut, cut»."
+}
+},
+{
+"id": "ought",
+"title": {
+"en": "-ought / -aught",
+"ar": "مجموعة -ought / -aught"
+},
+"tip": {
+"en": "Seven verbs share the same sound /ɔt/: bought, brought, thought, fought, sought (-ought) and caught, taught (-aught). Learn them as one family.",
+"ar": "سبع أفعال ليهم نفس الصوت /ɔt/: bought و brought و thought و fought و sought، و caught و taught. احفظهم كعيلة واحدة."
+}
+},
+{
+"id": "i-a-u",
+"title": {
+"en": "i → a → u",
+"ar": "i ← a ← u"
+},
+"tip": {
+"en": "Vowel moves i → a → u: sing–sang–sung, drink–drank–drunk, swim–swam–swum. Past has a, participle has u.",
+"ar": "الحرف المتحرك بيمشي i ثم a ثم u: sing–sang–sung. الماضي فيه a والتصريف التالت فيه u."
+}
+},
+{
+"id": "i-u-u",
+"title": {
+"en": "i → u → u",
+"ar": "i ← u ← u"
+},
+"tip": {
+"en": "Like the last group, but past and participle are both u: win–won–won, dig–dug–dug, hang–hung–hung.",
+"ar": "زي المجموعة اللي قبلها، بس الماضي والتالت الاتنين u: win–won–won و dig–dug–dug."
+}
+},
+{
+"id": "ew-own",
+"title": {
+"en": "-ew / -own",
+"ar": "مجموعة -ew / -own"
+},
+"tip": {
+"en": "Past ends in -ew, participle in -own/-awn: know–knew–known, grow–grew–grown, fly–flew–flown, draw–drew–drawn.",
+"ar": "الماضي بيخلص بـ ew والتالت بـ own أو awn: know–knew–known و fly–flew–flown."
+}
+},
+{
+"id": "ear-ore-orn",
+"title": {
+"en": "-ear / -ore / -orn",
+"ar": "مجموعة -ear / -ore / -orn"
+},
+"tip": {
+"en": "wear–wore–worn, tear–tore–torn, swear–swore–sworn. Just swap the vowel sound: ear → ore → orn.",
+"ar": "wear–wore–worn و tear–tore–torn: غيّر الصوت بس ear ثم ore ثم orn."
+}
+},
+{
+"id": "i-o-en",
+"title": {
+"en": "i → o → i + en",
+"ar": "i ← o ← en"
+},
+"tip": {
+"en": "write–wrote–written, drive–drove–driven, ride–rode–ridden. Participle: short i + double consonant + -en.",
+"ar": "write–wrote–written و drive–drove–driven. التصريف التالت: i قصيرة + حرف مكرر أحياناً + en."
+}
+},
+{
+"id": "i-a-en",
+"title": {
+"en": "i → a → i + en",
+"ar": "i ← a ← en"
+},
+"tip": {
+"en": "give–gave–given, forgive–forgave–forgiven, hide–hid–hidden, bite–bit–bitten.",
+"ar": "give–gave–given و hide–hid–hidden و bite–bit–bitten."
+}
+},
+{
+"id": "o-oken",
+"title": {
+"en": "→ o → o + en",
+"ar": "o ← oken"
+},
+"tip": {
+"en": "Past with o, participle with o + -en: speak–spoke–spoken, break–broke–broken, choose–chose–chosen, steal–stole–stolen.",
+"ar": "الماضي فيه o والتالت o + en: speak–spoke–spoken و break–broke–broken."
+}
+},
+{
+"id": "ook-aken",
+"title": {
+"en": "-ake / -ook / -aken",
+"ar": "مجموعة -ake / -ook / -aken"
+},
+"tip": {
+"en": "take–took–taken, shake–shook–shaken, mistake–mistook–mistaken.",
+"ar": "take–took–taken و shake–shook–shaken."
+}
+},
+{
+"id": "short-t",
+"title": {
+"en": "Long vowel → short + t",
+"ar": "الصوت يقصر + t"
+},
+"tip": {
+"en": "The long vowel becomes short and you add -t: sleep–slept, keep–kept, feel–felt, mean–meant, leave–left.",
+"ar": "الصوت الطويل بيقصر ونزود t: sleep–slept و keep–kept و feel–felt و leave–left."
+}
+},
+{
+"id": "short-d",
+"title": {
+"en": "Long vowel → short (+ d)",
+"ar": "الصوت يقصر (+ d)"
+},
+"tip": {
+"en": "meet–met, feed–fed, lead–led, bleed–bled: double-e verbs often lose one e.",
+"ar": "meet–met و feed–fed و lead–led: الأفعال اللي فيها ee غالباً بتفقد e واحدة."
+}
+},
+{
+"id": "end-ent",
+"title": {
+"en": "-end → -ent / -ild → -ilt",
+"ar": "-end ← -ent"
+},
+"tip": {
+"en": "Final -d becomes -t: send–sent, spend–spent, lend–lent, bend–bent, build–built.",
+"ar": "الـ d في الآخر بتبقى t: send–sent و spend–spent و build–built."
+}
+},
+{
+"id": "ay-aid",
+"title": {
+"en": "-ay → -aid",
+"ar": "-ay ← -aid"
+},
+"tip": {
+"en": "say–said, pay–paid, lay–laid. Careful: said is pronounced /sɛd/, not /seɪd/.",
+"ar": "say–said و pay–paid و lay–laid. خلي بالك: said بتتنطق /sɛd/ مش «سيد»."
+}
+},
+{
+"id": "ind-ound",
+"title": {
+"en": "-ind → -ound",
+"ar": "-ind ← -ound"
+},
+"tip": {
+"en": "find–found, bind–bound, wind–wound, grind–ground.",
+"ar": "find–found و bind–bound و grind–ground."
+}
+},
+{
+"id": "ell-old",
+"title": {
+"en": "-ell → -old",
+"ar": "-ell ← -old"
+},
+"tip": {
+"en": "tell–told, sell–sold. Only two, but very common.",
+"ar": "tell–told و sell–sold. اتنين بس، بس مستخدمين جداً."
+}
+},
+{
+"id": "aba",
+"title": {
+"en": "Back to the start",
+"ar": "التالت زي الأول"
+},
+"tip": {
+"en": "The third form is the same as the first: come–came–come, become–became–become, run–ran–run.",
+"ar": "التصريف التالت زي الأول بالظبط: come–came–come و run–ran–run."
+}
+},
+{
+"id": "o-o",
+"title": {
+"en": "get / forget",
+"ar": "get / forget"
+},
+"tip": {
+"en": "get–got–got (US gotten), forget–forgot–forgotten.",
+"ar": "get–got–got (الأمريكي gotten) و forget–forgot–forgotten."
+}
+},
+{
+"id": "abb",
+"title": {
+"en": "Past = participle (others)",
+"ar": "الماضي = التالت (أفعال تانية)"
+},
+"tip": {
+"en": "Past and participle are the same: have–had–had, make–made–made, hear–heard–heard, sit–sat–sat, lose–lost–lost.",
+"ar": "الماضي والتالت زي بعض: have–had–had و make–made–made و hear–heard–heard."
+}
+},
+{
+"id": "both",
+"title": {
+"en": "Regular or irregular",
+"ar": "ينفع منتظم أو شاذ"
+},
+"tip": {
+"en": "British English often uses -t (learnt, burnt, dreamt); American English prefers -ed (learned, burned, dreamed). Both are correct.",
+"ar": "البريطاني بيستخدم غالباً t (learnt) والأمريكي ed (learned). الاتنين صح."
+}
+},
+{
+"id": "special",
+"title": {
+"en": "One of a kind",
+"ar": "لوحده"
+},
+"tip": {
+"en": "Learn these by heart — they are the most frequent: be–was/were–been, go–went–gone, do–did–done, see–saw–seen, eat–ate–eaten.",
+"ar": "دول احفظهم صم — وهما الأكتر استخداماً: be–was/were–been و go–went–gone و do–did–done."
+}
+},
+{
+"id": "regular",
+"title": {
+"en": "Trap: regular meaning",
+"ar": "فخ: معنى منتظم"
+},
+"tip": {
+"en": "Same spelling, different verb: lie (be flat) → lay, lain; lie (say false things) → lied, lied. hang (a picture) → hung; hang (a person) → hanged.",
+"ar": "نفس الكتابة بس فعل مختلف: lie (يتمدد) ← lay, lain لكن lie (يكذب) ← lied, lied. و hang (يعلّق) ← hung لكن (يعدم) ← hanged."
+}
+}
+],
+"verbs": [
+{
+"id": "v-be",
+"base": "be",
+"past": "was / were",
+"pp": "been",
+"ar": "يكون",
+"group": "special",
+"level": "A1",
+"ipa": [
+"bi",
+"wɑz / wɝ",
+"bɪn"
+]
+},
+{
+"id": "v-have",
+"base": "have",
+"past": "had",
+"pp": "had",
+"ar": "عنده / يمتلك",
+"group": "abb",
+"level": "A1",
+"ipa": [
+"hæv",
+"hæd",
+"hæd"
+]
+},
+{
+"id": "v-do",
+"base": "do",
+"past": "did",
+"pp": "done",
+"ar": "يعمل",
+"group": "special",
+"level": "A1",
+"ipa": [
+"du",
+"dɪd",
+"dʌn"
+]
+},
+{
+"id": "v-go",
+"base": "go",
+"past": "went",
+"pp": "gone",
+"ar": "يروح",
+"group": "special",
+"level": "A1",
+"ipa": [
+"ɡoʊ",
+"wɛnt",
+"ɡɔn"
+]
+},
+{
+"id": "v-say",
+"base": "say",
+"past": "said",
+"pp": "said",
+"ar": "يقول",
+"group": "ay-aid",
+"level": "A1",
+"ipa": [
+"seɪ",
+"sɛd",
+"sɛd"
+]
+},
+{
+"id": "v-get",
+"base": "get",
+"past": "got",
+"pp": "got (US: gotten)",
+"ar": "ياخد / يجيب",
+"group": "o-o",
+"level": "A1",
+"ipa": [
+"ɡɛt",
+"ɡɑt",
+"ɡɑt"
+]
+},
+{
+"id": "v-make",
+"base": "make",
+"past": "made",
+"pp": "made",
+"ar": "يعمل / يصنع",
+"group": "abb",
+"level": "A1",
+"ipa": [
+"meɪk",
+"meɪd",
+"meɪd"
+]
+},
+{
+"id": "v-know",
+"base": "know",
+"past": "knew",
+"pp": "known",
+"ar": "يعرف",
+"group": "ew-own",
+"level": "A1",
+"ipa": [
+"noʊ",
+"nu",
+"noʊn"
+]
+},
+{
+"id": "v-think",
+"base": "think",
+"past": "thought",
+"pp": "thought",
+"ar": "يفكر",
+"group": "ought",
+"level": "A1",
+"ipa": [
+"θɪŋk",
+"θɔt",
+"θɔt"
+]
+},
+{
+"id": "v-take",
+"base": "take",
+"past": "took",
+"pp": "taken",
+"ar": "ياخد",
+"group": "ook-aken",
+"level": "A1",
+"ipa": [
+"teɪk",
+"tʊk",
+"ˈteɪkən"
+]
+},
+{
+"id": "v-see",
+"base": "see",
+"past": "saw",
+"pp": "seen",
+"ar": "يشوف",
+"group": "special",
+"level": "A1",
+"ipa": [
+"si",
+"sɔ",
+"sin"
+]
+},
+{
+"id": "v-come",
+"base": "come",
+"past": "came",
+"pp": "come",
+"ar": "ييجي",
+"group": "aba",
+"level": "A1",
+"ipa": [
+"kʌm",
+"keɪm",
+"kʌm"
+]
+},
+{
+"id": "v-give",
+"base": "give",
+"past": "gave",
+"pp": "given",
+"ar": "يدي",
+"group": "i-a-en",
+"level": "A1",
+"ipa": [
+"ɡɪv",
+"ɡeɪv",
+"ˈɡɪvən"
+]
+},
+{
+"id": "v-find",
+"base": "find",
+"past": "found",
+"pp": "found",
+"ar": "يلاقي",
+"group": "ind-ound",
+"level": "A1",
+"ipa": [
+"faɪnd",
+"faʊnd",
+"faʊnd"
+]
+},
+{
+"id": "v-tell",
+"base": "tell",
+"past": "told",
+"pp": "told",
+"ar": "يقول لـ",
+"group": "ell-old",
+"level": "A1",
+"ipa": [
+"tɛl",
+"toʊld",
+"toʊld"
+]
+},
+{
+"id": "v-become",
+"base": "become",
+"past": "became",
+"pp": "become",
+"ar": "يبقى / يصبح",
+"group": "aba",
+"level": "A2",
+"ipa": [
+"bɪˈkʌm",
+"bɪˈkeɪm",
+"bɪˈkʌm"
+]
+},
+{
+"id": "v-leave",
+"base": "leave",
+"past": "left",
+"pp": "left",
+"ar": "يمشي / يسيب",
+"group": "short-t",
+"level": "A2",
+"ipa": [
+"liv",
+"lɛft",
+"lɛft"
+]
+},
+{
+"id": "v-feel",
+"base": "feel",
+"past": "felt",
+"pp": "felt",
+"ar": "يحس",
+"group": "short-t",
+"level": "A1",
+"ipa": [
+"fil",
+"fɛlt",
+"fɛlt"
+]
+},
+{
+"id": "v-put",
+"base": "put",
+"past": "put",
+"pp": "put",
+"ar": "يحط",
+"group": "same",
+"level": "A1",
+"ipa": [
+"pʊt",
+"pʊt",
+"pʊt"
+]
+},
+{
+"id": "v-bring",
+"base": "bring",
+"past": "brought",
+"pp": "brought",
+"ar": "يجيب",
+"group": "ought",
+"level": "A1",
+"ipa": [
+"brɪŋ",
+"brɔt",
+"brɔt"
+]
+},
+{
+"id": "v-begin",
+"base": "begin",
+"past": "began",
+"pp": "begun",
+"ar": "يبدأ",
+"group": "i-a-u",
+"level": "A1",
+"ipa": [
+"bɪˈɡɪn",
+"bɪˈɡæn",
+"bɪˈɡʌn"
+]
+},
+{
+"id": "v-keep",
+"base": "keep",
+"past": "kept",
+"pp": "kept",
+"ar": "يحتفظ",
+"group": "short-t",
+"level": "A2",
+"ipa": [
+"kip",
+"kɛpt",
+"kɛpt"
+]
+},
+{
+"id": "v-hold",
+"base": "hold",
+"past": "held",
+"pp": "held",
+"ar": "يمسك",
+"group": "abb",
+"level": "A2",
+"ipa": [
+"hoʊld",
+"hɛld",
+"hɛld"
+]
+},
+{
+"id": "v-write",
+"base": "write",
+"past": "wrote",
+"pp": "written",
+"ar": "يكتب",
+"group": "i-o-en",
+"level": "A1",
+"ipa": [
+"raɪt",
+"roʊt",
+"ˈrɪtən"
+]
+},
+{
+"id": "v-stand",
+"base": "stand",
+"past": "stood",
+"pp": "stood",
+"ar": "يقف",
+"group": "abb",
+"level": "A2",
+"ipa": [
+"stænd",
+"stʊd",
+"stʊd"
+]
+},
+{
+"id": "v-hear",
+"base": "hear",
+"past": "heard",
+"pp": "heard",
+"ar": "يسمع",
+"group": "abb",
+"level": "A1",
+"ipa": [
+"hir",
+"hɝd",
+"hɝd"
+]
+},
+{
+"id": "v-let",
+"base": "let",
+"past": "let",
+"pp": "let",
+"ar": "يسيب / يخلّي",
+"group": "same",
+"level": "A2",
+"ipa": [
+"lɛt",
+"lɛt",
+"lɛt"
+]
+},
+{
+"id": "v-mean",
+"base": "mean",
+"past": "meant",
+"pp": "meant",
+"ar": "يقصد / يعني",
+"group": "short-t",
+"level": "A2",
+"ipa": [
+"min",
+"mɛnt",
+"mɛnt"
+]
+},
+{
+"id": "v-set",
+"base": "set",
+"past": "set",
+"pp": "set",
+"ar": "يضبط / يحدد",
+"group": "same",
+"level": "B1",
+"ipa": [
+"sɛt",
+"sɛt",
+"sɛt"
+]
+},
+{
+"id": "v-meet",
+"base": "meet",
+"past": "met",
+"pp": "met",
+"ar": "يقابل",
+"group": "short-d",
+"level": "A1",
+"ipa": [
+"mit",
+"mɛt",
+"mɛt"
+]
+},
+{
+"id": "v-run",
+"base": "run",
+"past": "ran",
+"pp": "run",
+"ar": "يجري",
+"group": "aba",
+"level": "A1",
+"ipa": [
+"rʌn",
+"ræn",
+"rʌn"
+]
+},
+{
+"id": "v-pay",
+"base": "pay",
+"past": "paid",
+"pp": "paid",
+"ar": "يدفع",
+"group": "ay-aid",
+"level": "A1",
+"ipa": [
+"peɪ",
+"peɪd",
+"peɪd"
+]
+},
+{
+"id": "v-sit",
+"base": "sit",
+"past": "sat",
+"pp": "sat",
+"ar": "يقعد",
+"group": "abb",
+"level": "A1",
+"ipa": [
+"sɪt",
+"sæt",
+"sæt"
+]
+},
+{
+"id": "v-speak",
+"base": "speak",
+"past": "spoke",
+"pp": "spoken",
+"ar": "يتكلم",
+"group": "o-oken",
+"level": "A1",
+"ipa": [
+"spik",
+"spoʊk",
+"ˈspoʊkən"
+]
+},
+{
+"id": "v-lie-rest",
+"base": "lie (rest)",
+"past": "lay",
+"pp": "lain",
+"ar": "يرقد / يتمدد",
+"group": "special",
+"level": "B2",
+"ipa": [
+"laɪ",
+"leɪ",
+"leɪn"
+]
+},
+{
+"id": "v-lead",
+"base": "lead",
+"past": "led",
+"pp": "led",
+"ar": "يقود",
+"group": "short-d",
+"level": "B1",
+"ipa": [
+"lɛd",
+"lɛd",
+"lɛd"
+]
+},
+{
+"id": "v-read",
+"base": "read",
+"past": "read",
+"pp": "read",
+"ar": "يقرا",
+"group": "same",
+"level": "A1",
+"ipa": [
+"rɛd",
+"rɛd",
+"rɛd"
+]
+},
+{
+"id": "v-grow",
+"base": "grow",
+"past": "grew",
+"pp": "grown",
+"ar": "يكبر / يزرع",
+"group": "ew-own",
+"level": "A2",
+"ipa": [
+"ɡroʊ",
+"ɡru",
+"ɡroʊn"
+]
+},
+{
+"id": "v-lose",
+"base": "lose",
+"past": "lost",
+"pp": "lost",
+"ar": "يضيّع / يخسر",
+"group": "abb",
+"level": "A2",
+"ipa": [
+"luz",
+"lɔst",
+"lɔst"
+]
+},
+{
+"id": "v-fall",
+"base": "fall",
+"past": "fell",
+"pp": "fallen",
+"ar": "يقع",
+"group": "special",
+"level": "A2",
+"ipa": [
+"fɔl",
+"fɛl",
+"ˈfɑlən"
+]
+},
+{
+"id": "v-send",
+"base": "send",
+"past": "sent",
+"pp": "sent",
+"ar": "يبعت",
+"group": "end-ent",
+"level": "A1",
+"ipa": [
+"sɛnd",
+"sɛnt",
+"sɛnt"
+]
+},
+{
+"id": "v-build",
+"base": "build",
+"past": "built",
+"pp": "built",
+"ar": "يبني",
+"group": "end-ent",
+"level": "A2",
+"ipa": [
+"bɪld",
+"bɪlt",
+"bɪlt"
+]
+},
+{
+"id": "v-understand",
+"base": "understand",
+"past": "understood",
+"pp": "understood",
+"ar": "يفهم",
+"group": "abb",
+"level": "A1",
+"ipa": [
+"ˌʌndɚˈstænd",
+"ˌʌndɚˈstʊd",
+"ˌʌndɚˈstʊd"
+]
+},
+{
+"id": "v-draw",
+"base": "draw",
+"past": "drew",
+"pp": "drawn",
+"ar": "يرسم",
+"group": "ew-own",
+"level": "A1",
+"ipa": [
+"drɔ",
+"dru",
+"drɔn"
+]
+},
+{
+"id": "v-break",
+"base": "break",
+"past": "broke",
+"pp": "broken",
+"ar": "يكسر",
+"group": "o-oken",
+"level": "A2",
+"ipa": [
+"breɪk",
+"broʊk",
+"ˈbroʊkən"
+]
+},
+{
+"id": "v-spend",
+"base": "spend",
+"past": "spent",
+"pp": "spent",
+"ar": "يصرف / يقضي",
+"group": "end-ent",
+"level": "A2",
+"ipa": [
+"spɛnd",
+"spɛnt",
+"spɛnt"
+]
+},
+{
+"id": "v-cut",
+"base": "cut",
+"past": "cut",
+"pp": "cut",
+"ar": "يقطع",
+"group": "same",
+"level": "A2",
+"ipa": [
+"kʌt",
+"kʌt",
+"kʌt"
+]
+},
+{
+"id": "v-rise",
+"base": "rise",
+"past": "rose",
+"pp": "risen",
+"ar": "يطلع / يرتفع",
+"group": "i-o-en",
+"level": "B1",
+"ipa": [
+"raɪz",
+"roʊz",
+"ˈrɪzən"
+]
+},
+{
+"id": "v-drive",
+"base": "drive",
+"past": "drove",
+"pp": "driven",
+"ar": "يسوق",
+"group": "i-o-en",
+"level": "A1",
+"ipa": [
+"draɪv",
+"droʊv",
+"ˈdrɪvən"
+]
+},
+{
+"id": "v-buy",
+"base": "buy",
+"past": "bought",
+"pp": "bought",
+"ar": "يشتري",
+"group": "ought",
+"level": "A1",
+"ipa": [
+"baɪ",
+"bɑt",
+"bɑt"
+]
+},
+{
+"id": "v-wear",
+"base": "wear",
+"past": "wore",
+"pp": "worn",
+"ar": "يلبس",
+"group": "ear-ore-orn",
+"level": "A1",
+"ipa": [
+"wɛr",
+"wɔr",
+"wɔrn"
+]
+},
+{
+"id": "v-choose",
+"base": "choose",
+"past": "chose",
+"pp": "chosen",
+"ar": "يختار",
+"group": "o-oken",
+"level": "A2",
+"ipa": [
+"tʃuz",
+"tʃoʊz",
+"ˈtʃoʊzən"
+]
+},
+{
+"id": "v-seek",
+"base": "seek",
+"past": "sought",
+"pp": "sought",
+"ar": "يدوّر على / يسعى",
+"group": "ought",
+"level": "C1",
+"ipa": [
+"sik",
+"sɔt",
+"sɔt"
+]
+},
+{
+"id": "v-throw",
+"base": "throw",
+"past": "threw",
+"pp": "thrown",
+"ar": "يرمي",
+"group": "ew-own",
+"level": "A2",
+"ipa": [
+"θroʊ",
+"θru",
+"θroʊn"
+]
+},
+{
+"id": "v-catch",
+"base": "catch",
+"past": "caught",
+"pp": "caught",
+"ar": "يمسك / يلحق",
+"group": "ought",
+"level": "A2",
+"ipa": [
+"kætʃ",
+"kɑt",
+"kɑt"
+]
+},
+{
+"id": "v-deal",
+"base": "deal",
+"past": "dealt",
+"pp": "dealt",
+"ar": "يتعامل",
+"group": "short-t",
+"level": "B1",
+"ipa": [
+"dil",
+"dɛlt",
+"dɛlt"
+]
+},
+{
+"id": "v-win",
+"base": "win",
+"past": "won",
+"pp": "won",
+"ar": "يكسب",
+"group": "i-u-u",
+"level": "A2",
+"ipa": [
+"wɪn",
+"wʌn",
+"wʌn"
+]
+},
+{
+"id": "v-forget",
+"base": "forget",
+"past": "forgot",
+"pp": "forgotten",
+"ar": "ينسى",
+"group": "o-o",
+"level": "A1",
+"ipa": [
+"fɚˈɡɛt",
+"fɚˈɡɑt",
+"fɚˈɡɑtən"
+]
+},
+{
+"id": "v-lay",
+"base": "lay",
+"past": "laid",
+"pp": "laid",
+"ar": "يحط / يفرش",
+"group": "ay-aid",
+"level": "B2",
+"ipa": [
+"leɪ",
+"leɪd",
+"leɪd"
+]
+},
+{
+"id": "v-sell",
+"base": "sell",
+"past": "sold",
+"pp": "sold",
+"ar": "يبيع",
+"group": "ell-old",
+"level": "A1",
+"ipa": [
+"sɛl",
+"soʊld",
+"soʊld"
+]
+},
+{
+"id": "v-fight",
+"base": "fight",
+"past": "fought",
+"pp": "fought",
+"ar": "يحارب / يتخانق",
+"group": "ought",
+"level": "B1",
+"ipa": [
+"faɪt",
+"fɔt",
+"fɔt"
+]
+},
+{
+"id": "v-eat",
+"base": "eat",
+"past": "ate",
+"pp": "eaten",
+"ar": "ياكل",
+"group": "special",
+"level": "A1",
+"ipa": [
+"it",
+"eɪt",
+"ˈitən"
+]
+},
+{
+"id": "v-teach",
+"base": "teach",
+"past": "taught",
+"pp": "taught",
+"ar": "يعلّم",
+"group": "ought",
+"level": "A1",
+"ipa": [
+"titʃ",
+"tɔt",
+"tɔt"
+]
+},
+{
+"id": "v-hit",
+"base": "hit",
+"past": "hit",
+"pp": "hit",
+"ar": "يضرب / يخبط",
+"group": "same",
+"level": "B1",
+"ipa": [
+"hɪt",
+"hɪt",
+"hɪt"
+]
+},
+{
+"id": "v-fly",
+"base": "fly",
+"past": "flew",
+"pp": "flown",
+"ar": "يطير",
+"group": "ew-own",
+"level": "A2",
+"ipa": [
+"flaɪ",
+"flu",
+"floʊn"
+]
+},
+{
+"id": "v-sleep",
+"base": "sleep",
+"past": "slept",
+"pp": "slept",
+"ar": "ينام",
+"group": "short-t",
+"level": "A1",
+"ipa": [
+"slip",
+"slɛpt",
+"slɛpt"
+]
+},
+{
+"id": "v-shoot",
+"base": "shoot",
+"past": "shot",
+"pp": "shot",
+"ar": "يضرب نار / يصوّر",
+"group": "abb",
+"level": "B1",
+"ipa": [
+"ʃut",
+"ʃɑt",
+"ʃɑt"
+]
+},
+{
+"id": "v-drink",
+"base": "drink",
+"past": "drank",
+"pp": "drunk",
+"ar": "يشرب",
+"group": "i-a-u",
+"level": "A1",
+"ipa": [
+"drɪŋk",
+"dræŋk",
+"drʌŋk"
+]
+},
+{
+"id": "v-sing",
+"base": "sing",
+"past": "sang",
+"pp": "sung",
+"ar": "يغني",
+"group": "i-a-u",
+"level": "A1",
+"ipa": [
+"sɪŋ",
+"sæŋ",
+"sʌŋ"
+]
+},
+{
+"id": "v-swim",
+"base": "swim",
+"past": "swam",
+"pp": "swum",
+"ar": "يعوم",
+"group": "i-a-u",
+"level": "A1",
+"ipa": [
+"swɪm",
+"swæm",
+"swʌm"
+]
+},
+{
+"id": "v-ring",
+"base": "ring",
+"past": "rang",
+"pp": "rung",
+"ar": "يرن",
+"group": "i-a-u",
+"level": "A2",
+"ipa": [
+"rɪŋ",
+"ræŋ",
+"rʌŋ"
+]
+},
+{
+"id": "v-sink",
+"base": "sink",
+"past": "sank",
+"pp": "sunk",
+"ar": "يغرق",
+"group": "i-a-u",
+"level": "B2",
+"ipa": [
+"sɪŋk",
+"sæŋk",
+"sʌŋk"
+]
+},
+{
+"id": "v-shrink",
+"base": "shrink",
+"past": "shrank",
+"pp": "shrunk",
+"ar": "ينكمش",
+"group": "i-a-u",
+"level": "C1",
+"ipa": [
+"ʃrɪŋk",
+"ʃræŋk",
+"ʃrʌŋk"
+]
+},
+{
+"id": "v-spring",
+"base": "spring",
+"past": "sprang",
+"pp": "sprung",
+"ar": "ينط فجأة",
+"group": "i-a-u",
+"level": "C1",
+"ipa": [
+"sprɪŋ",
+"spræŋ",
+"sprʌŋ"
+]
+},
+{
+"id": "v-stink",
+"base": "stink",
+"past": "stank",
+"pp": "stunk",
+"ar": "ريحته وحشة",
+"group": "i-a-u",
+"level": "C1",
+"ipa": [
+"stɪŋk",
+"stæŋk",
+"stʌŋk"
+]
+},
+{
+"id": "v-hang",
+"base": "hang",
+"past": "hung",
+"pp": "hung",
+"ar": "يعلّق",
+"group": "i-u-u",
+"level": "B1",
+"ipa": [
+"hæŋ",
+"hʌŋ",
+"hʌŋ"
+]
+},
+{
+"id": "v-dig",
+"base": "dig",
+"past": "dug",
+"pp": "dug",
+"ar": "يحفر",
+"group": "i-u-u",
+"level": "B1",
+"ipa": [
+"dɪɡ",
+"dʌɡ",
+"dʌɡ"
+]
+},
+{
+"id": "v-stick",
+"base": "stick",
+"past": "stuck",
+"pp": "stuck",
+"ar": "يلزق",
+"group": "i-u-u",
+"level": "B1",
+"ipa": [
+"stɪk",
+"stʌk",
+"stʌk"
+]
+},
+{
+"id": "v-sting",
+"base": "sting",
+"past": "stung",
+"pp": "stung",
+"ar": "يلسع",
+"group": "i-u-u",
+"level": "B2",
+"ipa": [
+"stɪŋ",
+"stʌŋ",
+"stʌŋ"
+]
+},
+{
+"id": "v-swing",
+"base": "swing",
+"past": "swung",
+"pp": "swung",
+"ar": "يتمرجح",
+"group": "i-u-u",
+"level": "B2",
+"ipa": [
+"swɪŋ",
+"swʌŋ",
+"swʌŋ"
+]
+},
+{
+"id": "v-spin",
+"base": "spin",
+"past": "spun",
+"pp": "spun",
+"ar": "يلف بسرعة",
+"group": "i-u-u",
+"level": "B2",
+"ipa": [
+"spɪn",
+"spʌn",
+"spʌn"
+]
+},
+{
+"id": "v-strike",
+"base": "strike",
+"past": "struck",
+"pp": "struck",
+"ar": "يضرب / يضرِب (عن العمل)",
+"group": "i-u-u",
+"level": "B2",
+"ipa": [
+"straɪk",
+"strʌk",
+"strʌk"
+]
+},
+{
+"id": "v-cling",
+"base": "cling",
+"past": "clung",
+"pp": "clung",
+"ar": "يتشعبط / يتمسك",
+"group": "i-u-u",
+"level": "C1",
+"ipa": [
+"klɪŋ",
+"klʌŋ",
+"klʌŋ"
+]
+},
+{
+"id": "v-fling",
+"base": "fling",
+"past": "flung",
+"pp": "flung",
+"ar": "يرمي بعنف",
+"group": "i-u-u",
+"level": "C2",
+"ipa": [
+"flɪŋ",
+"flʌŋ",
+"flʌŋ"
+]
+},
+{
+"id": "v-wring",
+"base": "wring",
+"past": "wrung",
+"pp": "wrung",
+"ar": "يعصر",
+"group": "i-u-u",
+"level": "C2",
+"ipa": [
+"rɪŋ",
+"rʌŋ",
+"rʌŋ"
+]
+},
+{
+"id": "v-blow",
+"base": "blow",
+"past": "blew",
+"pp": "blown",
+"ar": "ينفخ / تهب (الريح)",
+"group": "ew-own",
+"level": "A2",
+"ipa": [
+"bloʊ",
+"blu",
+"bloʊn"
+]
+},
+{
+"id": "v-withdraw",
+"base": "withdraw",
+"past": "withdrew",
+"pp": "withdrawn",
+"ar": "يسحب",
+"group": "ew-own",
+"level": "B2",
+"ipa": [
+"wɪðˈdrɔ",
+"wɪθˈdru",
+"wɪθˈdrɔn"
+]
+},
+{
+"id": "v-tear",
+"base": "tear",
+"past": "tore",
+"pp": "torn",
+"ar": "يقطّع / يشق",
+"group": "ear-ore-orn",
+"level": "B1",
+"ipa": [
+"tɛr",
+"tɔr",
+"tɔrn"
+]
+},
+{
+"id": "v-swear",
+"base": "swear",
+"past": "swore",
+"pp": "sworn",
+"ar": "يحلف / يشتم",
+"group": "ear-ore-orn",
+"level": "B2",
+"ipa": [
+"swɛr",
+"swɔr",
+"swɔrn"
+]
+},
+{
+"id": "v-bear",
+"base": "bear",
+"past": "bore",
+"pp": "born / borne",
+"ar": "يتحمل / يولد",
+"group": "ear-ore-orn",
+"level": "C1",
+"ipa": [
+"bɛr",
+"bɔr",
+"bɔrn / bɔrn"
+]
+},
+{
+"id": "v-ride",
+"base": "ride",
+"past": "rode",
+"pp": "ridden",
+"ar": "يركب",
+"group": "i-o-en",
+"level": "A1",
+"ipa": [
+"raɪd",
+"roʊd",
+"ˈrɪdən"
+]
+},
+{
+"id": "v-hide",
+"base": "hide",
+"past": "hid",
+"pp": "hidden",
+"ar": "يستخبى / يخبّي",
+"group": "i-a-en",
+"level": "A2",
+"ipa": [
+"haɪd",
+"hɪd",
+"ˈhɪdən"
+]
+},
+{
+"id": "v-bite",
+"base": "bite",
+"past": "bit",
+"pp": "bitten",
+"ar": "يعض",
+"group": "i-a-en",
+"level": "B1",
+"ipa": [
+"baɪt",
+"bɪt",
+"ˈbɪtən"
+]
+},
+{
+"id": "v-forgive",
+"base": "forgive",
+"past": "forgave",
+"pp": "forgiven",
+"ar": "يسامح",
+"group": "i-a-en",
+"level": "B1",
+"ipa": [
+"fɚˈɡɪv",
+"fɚˈɡeɪv",
+"fɚˈɡɪvən"
+]
+},
+{
+"id": "v-shake",
+"base": "shake",
+"past": "shook",
+"pp": "shaken",
+"ar": "يهز",
+"group": "ook-aken",
+"level": "B1",
+"ipa": [
+"ʃeɪk",
+"ʃʊk",
+"ˈʃeɪkən"
+]
+},
+{
+"id": "v-mistake",
+"base": "mistake",
+"past": "mistook",
+"pp": "mistaken",
+"ar": "يخلط بين / يغلط في",
+"group": "ook-aken",
+"level": "B2",
+"ipa": [
+"mɪˈsteɪk",
+"mɪˈstʊk",
+"mɪˈsteɪkən"
+]
+},
+{
+"id": "v-wake",
+"base": "wake",
+"past": "woke",
+"pp": "woken",
+"ar": "يصحى",
+"group": "o-oken",
+"level": "A1",
+"ipa": [
+"weɪk",
+"woʊk",
+"ˈwoʊkən"
+]
+},
+{
+"id": "v-steal",
+"base": "steal",
+"past": "stole",
+"pp": "stolen",
+"ar": "يسرق",
+"group": "o-oken",
+"level": "B1",
+"ipa": [
+"stil",
+"stoʊl",
+"ˈstoʊlən"
+]
+},
+{
+"id": "v-freeze",
+"base": "freeze",
+"past": "froze",
+"pp": "frozen",
+"ar": "يتجمد",
+"group": "o-oken",
+"level": "B1",
+"ipa": [
+"friz",
+"froʊz",
+"ˈfroʊzən"
+]
+},
+{
+"id": "v-weave",
+"base": "weave",
+"past": "wove",
+"pp": "woven",
+"ar": "ينسج",
+"group": "o-oken",
+"level": "C1",
+"ipa": [
+"wiv",
+"woʊv",
+"ˈwoʊvən"
+]
+},
+{
+"id": "v-show",
+"base": "show",
+"past": "showed",
+"pp": "shown",
+"ar": "يوري",
+"group": "special",
+"level": "A2",
+"ipa": [
+"ʃoʊ",
+"ʃoʊd",
+"ʃoʊn"
+]
+},
+{
+"id": "v-beat",
+"base": "beat",
+"past": "beat",
+"pp": "beaten",
+"ar": "يغلب / يضرب",
+"group": "special",
+"level": "B1",
+"ipa": [
+"bit",
+"bit",
+"ˈbitən"
+]
+},
+{
+"id": "v-forbid",
+"base": "forbid",
+"past": "forbade",
+"pp": "forbidden",
+"ar": "يمنع",
+"group": "special",
+"level": "C1",
+"ipa": [
+"fɚˈbɪd",
+"fɚˈbeɪd",
+"ˈfɔrbɪdən"
+]
+},
+{
+"id": "v-lend",
+"base": "lend",
+"past": "lent",
+"pp": "lent",
+"ar": "يسلّف",
+"group": "end-ent",
+"level": "A2",
+"ipa": [
+"lɛnd",
+"lɛnt",
+"lɛnt"
+]
+},
+{
+"id": "v-bend",
+"base": "bend",
+"past": "bent",
+"pp": "bent",
+"ar": "يحني / يطوي",
+"group": "end-ent",
+"level": "B1",
+"ipa": [
+"bɛnd",
+"bɛnt",
+"bɛnt"
+]
+},
+{
+"id": "v-burn",
+"base": "burn",
+"past": "burnt / burned",
+"pp": "burnt / burned",
+"ar": "يحرق",
+"group": "both",
+"level": "A2",
+"ipa": [
+"bɝn",
+"bɝnt / bɝnd",
+"bɝnt / bɝnd"
+]
+},
+{
+"id": "v-learn",
+"base": "learn",
+"past": "learnt / learned",
+"pp": "learnt / learned",
+"ar": "يتعلم",
+"group": "both",
+"level": "A1",
+"ipa": [
+"lɝn",
+"lɝnt / lɝnd",
+"lɝnt / lɝnd"
+]
+},
+{
+"id": "v-dream",
+"base": "dream",
+"past": "dreamt / dreamed",
+"pp": "dreamt / dreamed",
+"ar": "يحلم",
+"group": "both",
+"level": "A2",
+"ipa": [
+"drim",
+"drɛmt / drimd",
+"drɛmt / drimd"
+]
+},
+{
+"id": "v-smell",
+"base": "smell",
+"past": "smelt / smelled",
+"pp": "smelt / smelled",
+"ar": "يشم / ريحته",
+"group": "both",
+"level": "A2",
+"ipa": [
+"smɛl",
+"smɛlt / smɛld",
+"smɛlt / smɛld"
+]
+},
+{
+"id": "v-spell",
+"base": "spell",
+"past": "spelt / spelled",
+"pp": "spelt / spelled",
+"ar": "يتهجّى",
+"group": "both",
+"level": "A1",
+"ipa": [
+"spɛl",
+"spɛld",
+"spɛld"
+]
+},
+{
+"id": "v-spill",
+"base": "spill",
+"past": "spilt / spilled",
+"pp": "spilt / spilled",
+"ar": "يدلق",
+"group": "both",
+"level": "B1",
+"ipa": [
+"spɪl",
+"spɪlt / spɪld",
+"spɪlt / spɪld"
+]
+},
+{
+"id": "v-lean",
+"base": "lean",
+"past": "leant / leaned",
+"pp": "leant / leaned",
+"ar": "يسند / يميل",
+"group": "both",
+"level": "B2",
+"ipa": [
+"lin",
+"ˈliənt / lind",
+"ˈliənt / lind"
+]
+},
+{
+"id": "v-leap",
+"base": "leap",
+"past": "leapt / leaped",
+"pp": "leapt / leaped",
+"ar": "يقفز",
+"group": "both",
+"level": "C1",
+"ipa": [
+"lip",
+"lɛpt / lɛpt",
+"lɛpt / lɛpt"
+]
+},
+{
+"id": "v-light",
+"base": "light",
+"past": "lit",
+"pp": "lit",
+"ar": "يولّع",
+"group": "abb",
+"level": "B1",
+"ipa": [
+"laɪt",
+"lɪt",
+"lɪt"
+]
+},
+{
+"id": "v-feed",
+"base": "feed",
+"past": "fed",
+"pp": "fed",
+"ar": "يأكّل",
+"group": "short-d",
+"level": "A2",
+"ipa": [
+"fid",
+"fɛd",
+"fɛd"
+]
+},
+{
+"id": "v-flee",
+"base": "flee",
+"past": "fled",
+"pp": "fled",
+"ar": "يهرب",
+"group": "short-d",
+"level": "C1",
+"ipa": [
+"fli",
+"flɛd",
+"flɛd"
+]
+},
+{
+"id": "v-bleed",
+"base": "bleed",
+"past": "bled",
+"pp": "bled",
+"ar": "ينزف",
+"group": "short-d",
+"level": "B2",
+"ipa": [
+"blid",
+"blɛd",
+"blɛd"
+]
+},
+{
+"id": "v-breed",
+"base": "breed",
+"past": "bred",
+"pp": "bred",
+"ar": "يربّي (حيوانات)",
+"group": "short-d",
+"level": "C1",
+"ipa": [
+"brid",
+"brɛd",
+"brɛd"
+]
+},
+{
+"id": "v-speed",
+"base": "speed",
+"past": "sped",
+"pp": "sped",
+"ar": "يسرع",
+"group": "short-d",
+"level": "B2",
+"ipa": [
+"spid",
+"spɛd",
+"spɛd"
+]
+},
+{
+"id": "v-creep",
+"base": "creep",
+"past": "crept",
+"pp": "crept",
+"ar": "يتسحّب",
+"group": "short-t",
+"level": "C1",
+"ipa": [
+"krip",
+"krɛpt",
+"krɛpt"
+]
+},
+{
+"id": "v-sweep",
+"base": "sweep",
+"past": "swept",
+"pp": "swept",
+"ar": "يكنس",
+"group": "short-t",
+"level": "B2",
+"ipa": [
+"swip",
+"swɛpt",
+"swɛpt"
+]
+},
+{
+"id": "v-weep",
+"base": "weep",
+"past": "wept",
+"pp": "wept",
+"ar": "يبكي بحرقة",
+"group": "short-t",
+"level": "C1",
+"ipa": [
+"wip",
+"wɛpt",
+"wɛpt"
+]
+},
+{
+"id": "v-kneel",
+"base": "kneel",
+"past": "knelt",
+"pp": "knelt",
+"ar": "يركع",
+"group": "short-t",
+"level": "C1",
+"ipa": [
+"nil",
+"nɛlt",
+"nɛlt"
+]
+},
+{
+"id": "v-slide",
+"base": "slide",
+"past": "slid",
+"pp": "slid",
+"ar": "يتزحلق",
+"group": "abb",
+"level": "B2",
+"ipa": [
+"slaɪd",
+"slɪd",
+"slɪd"
+]
+},
+{
+"id": "v-shine",
+"base": "shine",
+"past": "shone",
+"pp": "shone",
+"ar": "يلمع / تشرق",
+"group": "abb",
+"level": "B1",
+"ipa": [
+"ʃaɪn",
+"ʃoʊn",
+"ʃoʊn"
+]
+},
+{
+"id": "v-spit",
+"base": "spit",
+"past": "spat",
+"pp": "spat",
+"ar": "يتف",
+"group": "abb",
+"level": "C1",
+"ipa": [
+"spɪt",
+"spæt",
+"spæt"
+]
+},
+{
+"id": "v-hurt",
+"base": "hurt",
+"past": "hurt",
+"pp": "hurt",
+"ar": "يوجع / يأذي",
+"group": "same",
+"level": "A2",
+"ipa": [
+"hɝt",
+"hɝt",
+"hɝt"
+]
+},
+{
+"id": "v-cost",
+"base": "cost",
+"past": "cost",
+"pp": "cost",
+"ar": "يتكلف",
+"group": "same",
+"level": "A2",
+"ipa": [
+"kɑst",
+"kɑst",
+"kɑst"
+]
+},
+{
+"id": "v-shut",
+"base": "shut",
+"past": "shut",
+"pp": "shut",
+"ar": "يقفل",
+"group": "same",
+"level": "B1",
+"ipa": [
+"ʃʌt",
+"ʃʌt",
+"ʃʌt"
+]
+},
+{
+"id": "v-quit",
+"base": "quit",
+"past": "quit",
+"pp": "quit",
+"ar": "يبطّل / يستقيل",
+"group": "same",
+"level": "B1",
+"ipa": [
+"kwɪt",
+"kwɪt",
+"kwɪt"
+]
+},
+{
+"id": "v-spread",
+"base": "spread",
+"past": "spread",
+"pp": "spread",
+"ar": "ينشر / يفرد",
+"group": "same",
+"level": "B1",
+"ipa": [
+"sprɛd",
+"sprɛd",
+"sprɛd"
+]
+},
+{
+"id": "v-split",
+"base": "split",
+"past": "split",
+"pp": "split",
+"ar": "يقسم / يشق",
+"group": "same",
+"level": "B2",
+"ipa": [
+"splɪt",
+"splɪt",
+"splɪt"
+]
+},
+{
+"id": "v-burst",
+"base": "burst",
+"past": "burst",
+"pp": "burst",
+"ar": "ينفجر",
+"group": "same",
+"level": "B2",
+"ipa": [
+"bɝst",
+"bɝst",
+"bɝst"
+]
+},
+{
+"id": "v-bet",
+"base": "bet",
+"past": "bet",
+"pp": "bet",
+"ar": "يراهن",
+"group": "same",
+"level": "B2",
+"ipa": [
+"bɛt",
+"bɛt",
+"bɛt"
+]
+},
+{
+"id": "v-fit",
+"base": "fit",
+"past": "fit (UK: fitted)",
+"pp": "fit (UK: fitted)",
+"ar": "يقيس / ييجي مظبوط",
+"group": "same",
+"level": "B1",
+"ipa": [
+"fɪt",
+"fɪt",
+"fɪt"
+]
+},
+{
+"id": "v-upset",
+"base": "upset",
+"past": "upset",
+"pp": "upset",
+"ar": "يزعّل",
+"group": "same",
+"level": "B1",
+"ipa": [
+"əpˈsɛt",
+"əpˈsɛt",
+"əpˈsɛt"
+]
+},
+{
+"id": "v-broadcast",
+"base": "broadcast",
+"past": "broadcast",
+"pp": "broadcast",
+"ar": "يذيع",
+"group": "same",
+"level": "B2",
+"ipa": [
+"ˈbrɔdˌkæst",
+"ˈbrɔdˌkæst",
+"ˈbrɔdˌkæst"
+]
+},
+{
+"id": "v-forecast",
+"base": "forecast",
+"past": "forecast",
+"pp": "forecast",
+"ar": "يتوقع (الطقس)",
+"group": "same",
+"level": "B2",
+"ipa": [
+"ˈfɔrˌkæst",
+"ˈfɔrˌkæst",
+"ˈfɔrˌkæst"
+]
+},
+{
+"id": "v-cast",
+"base": "cast",
+"past": "cast",
+"pp": "cast",
+"ar": "يرمي / يختار ممثلين",
+"group": "same",
+"level": "C1",
+"ipa": [
+"kæst",
+"kæst",
+"kæst"
+]
+},
+{
+"id": "v-thrust",
+"base": "thrust",
+"past": "thrust",
+"pp": "thrust",
+"ar": "يدفع بقوة",
+"group": "same",
+"level": "C2",
+"ipa": [
+"θrʌst",
+"θrʌst",
+"θrʌst"
+]
+},
+{
+"id": "v-shed",
+"base": "shed",
+"past": "shed",
+"pp": "shed",
+"ar": "يفقد / يتخلص من",
+"group": "same",
+"level": "C1",
+"ipa": [
+"ʃɛd",
+"ʃɛd",
+"ʃɛd"
+]
+},
+{
+"id": "v-slit",
+"base": "slit",
+"past": "slit",
+"pp": "slit",
+"ar": "يشق",
+"group": "same",
+"level": "C2",
+"ipa": [
+"slɪt",
+"slɪt",
+"slɪt"
+]
+},
+{
+"id": "v-bind",
+"base": "bind",
+"past": "bound",
+"pp": "bound",
+"ar": "يربط",
+"group": "ind-ound",
+"level": "C1",
+"ipa": [
+"baɪnd",
+"baʊnd",
+"baʊnd"
+]
+},
+{
+"id": "v-wind-turn",
+"base": "wind (turn)",
+"past": "wound",
+"pp": "wound",
+"ar": "يلف / يملا (الساعة)",
+"group": "ind-ound",
+"level": "C1",
+"ipa": [
+"waɪnd",
+"waʊnd",
+"waʊnd"
+]
+},
+{
+"id": "v-grind",
+"base": "grind",
+"past": "ground",
+"pp": "ground",
+"ar": "يطحن",
+"group": "ind-ound",
+"level": "C1",
+"ipa": [
+"ɡraɪnd",
+"ɡraʊnd",
+"ɡraʊnd"
+]
+},
+{
+"id": "v-overcome",
+"base": "overcome",
+"past": "overcame",
+"pp": "overcome",
+"ar": "يتغلب على",
+"group": "aba",
+"level": "B2",
+"ipa": [
+"ˈoʊvɚˌkʌm",
+"ˈoʊvɚˈkeɪm",
+"ˈoʊvɚˌkʌm"
+]
+},
+{
+"id": "v-undergo",
+"base": "undergo",
+"past": "underwent",
+"pp": "undergone",
+"ar": "يمر بـ (عملية)",
+"group": "special",
+"level": "C1",
+"ipa": [
+"ˌʌndɚˈɡoʊ",
+"ˌʌndɚˈwɛnt",
+"ˌʌndɚˈɡɔn"
+]
+},
+{
+"id": "v-undertake",
+"base": "undertake",
+"past": "undertook",
+"pp": "undertaken",
+"ar": "يتولى / يتعهد",
+"group": "ook-aken",
+"level": "C1",
+"ipa": [
+"ˈʌndɚˌteɪk",
+"ˌʌndɚˈtʊk",
+"ˈʌndɚˌteɪkən"
+]
+},
+{
+"id": "v-overtake",
+"base": "overtake",
+"past": "overtook",
+"pp": "overtaken",
+"ar": "يتخطى (عربية)",
+"group": "ook-aken",
+"level": "B2",
+"ipa": [
+"ˈoʊvɚˌteɪk",
+"ˌoʊvɚˈtʊk",
+"ˈoʊvɚˌteɪkən"
+]
+},
+{
+"id": "v-withstand",
+"base": "withstand",
+"past": "withstood",
+"pp": "withstood",
+"ar": "يتحمّل / يصمد",
+"group": "abb",
+"level": "C1",
+"ipa": [
+"wɪθˈstænd",
+"wɪθˈstʊd",
+"wɪθˈstʊd"
+]
+},
+{
+"id": "v-uphold",
+"base": "uphold",
+"past": "upheld",
+"pp": "upheld",
+"ar": "يؤيد / يحافظ على",
+"group": "abb",
+"level": "C2",
+"ipa": [
+"əpˈhoʊld",
+"əpˈhɛld",
+"əpˈhɛld"
+]
+},
+{
+"id": "v-foresee",
+"base": "foresee",
+"past": "foresaw",
+"pp": "foreseen",
+"ar": "يتنبأ",
+"group": "special",
+"level": "C1",
+"ipa": [
+"fɔrˈsi",
+"ˌfɔrˈsɔ",
+"ˌfɔrˈsin"
+]
+},
+{
+"id": "v-outgrow",
+"base": "outgrow",
+"past": "outgrew",
+"pp": "outgrown",
+"ar": "يكبر على",
+"group": "ew-own",
+"level": "C1",
+"ipa": [
+"ˌaʊtˈɡroʊ",
+"ˌaʊtˈɡru",
+"ˌaʊtˈɡroʊn"
+]
+},
+{
+"id": "v-overhear",
+"base": "overhear",
+"past": "overheard",
+"pp": "overheard",
+"ar": "يسمع صدفة",
+"group": "abb",
+"level": "B2",
+"ipa": [
+"ˈoʊvɚˈhir",
+"ˈoʊvɚˈhɝd",
+"ˈoʊvɚˈhɝd"
+]
+},
+{
+"id": "v-misunderstand",
+"base": "misunderstand",
+"past": "misunderstood",
+"pp": "misunderstood",
+"ar": "يفهم غلط",
+"group": "abb",
+"level": "B1",
+"ipa": [
+"ˌmɪsəndɚˈstænd",
+"ˌmɪsəndɚˈstʊd",
+"ˌmɪsəndɚˈstʊd"
+]
+},
+{
+"id": "v-rebuild",
+"base": "rebuild",
+"past": "rebuilt",
+"pp": "rebuilt",
+"ar": "يعيد بناء",
+"group": "end-ent",
+"level": "B2",
+"ipa": [
+"riˈbɪld",
+"riˈbɪlt",
+"riˈbɪlt"
+]
+},
+{
+"id": "v-rewrite",
+"base": "rewrite",
+"past": "rewrote",
+"pp": "rewritten",
+"ar": "يعيد كتابة",
+"group": "i-o-en",
+"level": "B1",
+"ipa": [
+"riˈraɪt",
+"riˈroʊt",
+"riˈrɪtən"
+]
+},
+{
+"id": "v-retell",
+"base": "retell",
+"past": "retold",
+"pp": "retold",
+"ar": "يعيد حكي",
+"group": "ell-old",
+"level": "B2",
+"ipa": [
+"riˈtɛl",
+"",
+""
+]
+},
+{
+"id": "v-mislead",
+"base": "mislead",
+"past": "misled",
+"pp": "misled",
+"ar": "يضلّل",
+"group": "short-d",
+"level": "C1",
+"ipa": [
+"mɪˈslid",
+"mɪˈslɛd",
+"mɪˈslɛd"
+]
+},
+{
+"id": "v-oversleep",
+"base": "oversleep",
+"past": "overslept",
+"pp": "overslept",
+"ar": "ينام زيادة (ويتأخر)",
+"group": "short-t",
+"level": "B1",
+"ipa": [
+"ˌoʊvɚˈslip",
+"ˌoʊvɚˈslɛpt",
+"ˌoʊvɚˈslɛpt"
+]
+},
+{
+"id": "v-stride",
+"base": "stride",
+"past": "strode",
+"pp": "stridden",
+"ar": "يمشي بخطوات واسعة",
+"group": "i-o-en",
+"level": "C2",
+"ipa": [
+"straɪd",
+"stroʊd",
+""
+]
+},
+{
+"id": "v-strive",
+"base": "strive",
+"past": "strove / strived",
+"pp": "striven / strived",
+"ar": "يسعى جاهداً",
+"group": "i-o-en",
+"level": "C1",
+"ipa": [
+"straɪv",
+"stroʊv",
+"ˈstrɪvən"
+]
+},
+{
+"id": "v-arise",
+"base": "arise",
+"past": "arose",
+"pp": "arisen",
+"ar": "ينشأ / يظهر",
+"group": "i-o-en",
+"level": "C1",
+"ipa": [
+"ɚˈaɪz",
+"ɚˈoʊz",
+"ɚˈɪzən"
+]
+},
+{
+"id": "v-awake",
+"base": "awake",
+"past": "awoke",
+"pp": "awoken",
+"ar": "يصحى",
+"group": "o-oken",
+"level": "B2",
+"ipa": [
+"əˈweɪk",
+"əˈwoʊk",
+""
+]
+},
+{
+"id": "v-dive",
+"base": "dive",
+"past": "dived (US: dove)",
+"pp": "dived",
+"ar": "يغطس",
+"group": "both",
+"level": "B1",
+"ipa": [
+"daɪv",
+"daɪvd",
+"daɪvd"
+]
+},
+{
+"id": "v-prove",
+"base": "prove",
+"past": "proved",
+"pp": "proven / proved",
+"ar": "يثبت",
+"group": "both",
+"level": "B1",
+"ipa": [
+"pruv",
+"pruvd",
+"ˈpruvən / pruvd"
+]
+},
+{
+"id": "v-sew",
+"base": "sew",
+"past": "sewed",
+"pp": "sewn / sewed",
+"ar": "يخيّط",
+"group": "both",
+"level": "B2",
+"ipa": [
+"soʊ",
+"soʊd",
+"soʊn / soʊd"
+]
+},
+{
+"id": "v-mow",
+"base": "mow",
+"past": "mowed",
+"pp": "mown / mowed",
+"ar": "يقص (النجيلة)",
+"group": "both",
+"level": "C1",
+"ipa": [
+"moʊ",
+"moʊd",
+"moʊd"
+]
+},
+{
+"id": "v-swell",
+"base": "swell",
+"past": "swelled",
+"pp": "swollen / swelled",
+"ar": "يورم",
+"group": "both",
+"level": "C1",
+"ipa": [
+"swɛl",
+"swɛld",
+"ˈswoʊlən / swɛld"
+]
+},
+{
+"id": "v-lie-say-false-things",
+"base": "lie (say false things)",
+"past": "lied",
+"pp": "lied",
+"ar": "يكذب",
+"group": "regular",
+"level": "B1",
+"ipa": [
+"laɪ",
+"laɪd",
+"laɪd"
+]
+},
+{
+"id": "v-hang-execute",
+"base": "hang (execute)",
+"past": "hanged",
+"pp": "hanged",
+"ar": "يعدم شنقاً",
+"group": "regular",
+"level": "C1",
+"ipa": [
+"hæŋ",
+"hæŋd",
+"hæŋd"
+]
+}
+]
+}
